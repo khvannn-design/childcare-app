@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="PAGE-TRANG-KHI">
+        <div class="ellipse"></div>
+
+        <div class="group">
+            <div class="rectangle"></div>
+            <div class="div"></div>
+            <div class="rectangle-2"></div>
+        </div>
+
+        <div class="text-wrapper">SỔ TAY SỨC KHỎE</div>
+        <p class="p">Bước 1/3 - Thêm thông tin cơ bản của bé</p>
+
+        <div class="avatar">
+            <div class="i-avatar">
+                <div class="mage-exchange-a">
+                    <div class="group-2">
+                        <img class="vector" src="img/vector.svg" />
+                        <img class="img" src="/src/assets/images/avatar.png" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="group-3">
+            <p class="text-wrapper-2">
+                Thông cơ bản không thể chỉnh sửa sau khi tạo. Bố mẹ hãy kiểm tra kỹ trước khi tiếp tục nhé!
+            </p>
+
+            <span class="password-info-icon">
+                !
+            </span>
+        </div>
+
+        <div class="group-5">
+            <div class="frame-wrapper">
+                <div class="frame">
+                    <div class="text-wrapper-3">Thoát</div>
+                </div>
+            </div>
+
+            <div class="frame-wrapper">
+                <div class="div-wrapper">
+                    <div class="text-wrapper-4">Lưu</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="thng-tin-c-bn">
+            <div class="group-6">
+                <div class="text-wrapper-5">Ngày Sinh *</div>
+
+                <!-- Ô hiển thị ngày sinh -->
+                <input type="text" class="birth-date-input" placeholder="DD/MM/YYYY" />
+
+                <div class="rectangle-3"></div>
+
+                <!-- Nút icon lịch -->
+                <button type="button" class="calendar-button" id="calendarButton">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8" />
+                        <path d="M16 3V7M8 3V7M3 10H21" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" />
+                        <path d="M8 14H8.01M12 14H12.01M16 14H16.01M8 17H8.01M12 17H12.01" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </button>
+
+                <!-- Input lịch thật, ẩn khỏi giao diện -->
+                <input type="date" id="birthDatePicker" class="birth-date-picker" />
+            </div>
+
+            <div class="group-7">
+                <div class="text-wrapper-7">Họ và tên *</div>
+
+                <div class="group-8">
+                    <div class="rectangle-4"></div>
+                    <input type="text" class="name-input" placeholder="Nhập họ và tên bé" />
+                </div>
+            </div>
+
+            <div class="group-9">
+                <div class="text-wrapper-9">Giới Tính *</div>
+
+                <div class="gender-dropdown">
+                    <div class="group-10" id="genderDropdown">
+                        <div class="text-wrapper-10" id="genderSelected">
+                            Chọn
+                        </div>
+
+                        <svg class="gender-arrow" id="genderArrow" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9L12 15L18 9" stroke="#730364" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+
+                    <div class="gender-list" id="genderList">
+                        <div class="gender-item" data-value="Nam">Nam</div>
+                        <div class="gender-item" data-value="Nữ">Nữ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Lịch tiêm</title>
+
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="TRANG-LCH-TIM">
+
+
+        <!-- THANH TIÊU ĐỀ -->
+        <header class="thanh-u-trang">
+            <nav class="iu-hng-chi-tit" aria-label="Điều hướng">
+                <button class="quay-li" type="button" aria-label="Quay lại">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24px" height="24px"
+                        fill="#730364" aria-hidden="true">
+                        <path d="M16,22L6,12L16,2l1.78,1.77L9.55,12l8.23,8.23L16,22Z" />
+                    </svg>
+                </button>
+
+                <div class="ba-n-v-ngy">
+                    <h1 class="t-n-m-n-h-nh">Lịch tiêm</h1>
+                </div>
+            </nav>
+        </header>
+
+
+        <div class="vng-ni-dung-clip">
+            <div class="ni-dung-y">
+
+                <!-- HỒ SƠ BÉ MINH HỌA -->
+                <section class="h-s-b-minh-ha" aria-labelledby="profile-name">
+                    <div class="nh-i-din-b">
+                        <img class="img" src="/src/assets/images/avatar.png" alt="Ảnh đại diện của bé" />
+                    </div>
+
+                    <div class="thng-tin-b">
+                        <h2 class="t-n-b" id="profile-name">Minh An</h2>
+                        <p class="n-i-dung">Sinh 25/05/2026 · 5 tháng 24 ngày</p>
+                        <p class="text-wrapper">Dữ liệu minh họa · tại 18/11/2026</p>
+                    </div>
+                </section>
+
+                <!-- BỘ LỌC TRẠNG THÁI -->
+                <section class="b-lc-trng-thi" aria-label="Lọc trạng thái lịch tiêm">
+                    <div class="cc-trng-thi" role="group" aria-label="Trạng thái">
+
+                        <button class="la-chn-b-lc" type="button" aria-pressed="true">
+                            <span class="nh-n-b-l-c">Tất cả</span>
+                        </button>
+
+                        <button class="nh-n-b-l-c-wrapper" type="button" aria-pressed="false">
+                            <span class="div">Chưa đến hạn</span>
+                        </button>
+
+                        <button class="nh-n-b-l-c-wrapper" type="button" aria-pressed="false">
+                            <span class="div">Sắp tới hạn</span>
+                        </button>
+
+                        <button class="nh-n-b-l-c-wrapper" type="button" aria-pressed="false">
+                            <span class="div">Đã tiêm</span>
+                        </button>
+
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- THÔNG TIN XÁC NHẬN -->
+            <aside class="lu-ngun" aria-label="Thông tin xác nhận">
+                <span class="info" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                        fill="#730364">
+                        <path
+                            d="M10.53,13.79q0.22-0.21 0.22-0.53t-0.21-0.54T10,12.5T9.47,12.71T9.25,13.25t0.21,0.54T10,14t0.54-0.21ZM9.25,11h1.5V6H9.25v5Zm0.76,7Q8.35,18 6.9,17.38T4.34,15.66T2.63,13.11T2,9.99T2.63,6.89T4.34,4.34T6.89,2.63T10.01,2t3.11,0.63t2.54,1.72t1.72,2.55T18,9.99T17.38,13.1t-1.72,2.55t-2.55,1.72T10.01,18ZM10,16.5q2.71,0 4.6-1.9T16.5,10T14.6,5.4T10,3.5T5.4,5.4T3.5,10t1.9,4.6T10,16.5ZM10,10Z" />
+                    </svg>
+                </span>
+
+                <p class="p">Bố mẹ nên đến cơ sở tiêm chủng để xác nhận</p>
+            </aside>
+
+            <!-- LỊCH TIÊM CHỦNG -->
+            <section class="component" aria-label="Lịch tiêm chủng">
+
+                <!-- KIỂU HIỂN THỊ -->
+                <div class="ch-hin-th" role="tablist" aria-label="Kiểu hiển thị">
+
+                    <button class="ch" type="button" role="tab" aria-selected="true">
+                        <span class="nh-n-ch">Danh sách</span>
+                    </button>
+
+                    <button class="nh-n-ch-wrapper" type="button" role="tab" aria-selected="false" tabindex="-1">
+                        <span class="nh-n-ch-2">Lịch tháng</span>
+                    </button>
+
+                </div>
+
+                <!-- DANH SÁCH LỊCH TIÊM -->
+                <div class="timeline-lch-tim">
+
+                    <!-- SƠ SINH -->
+                    <section class="mc-lch-tim" aria-labelledby="month-newborn">
+                        <h2 class="th-ng-tu-i-trong-d" id="month-newborn">Sơ sinh</h2>
+
+                        <article class="mi-tim-minh-ha">
+                            <div class="frame" aria-hidden="true">
+                                <span class="shield">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px"
+                                        width="18px" fill="#730364">
+                                        <path
+                                            d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                                    </svg>
+                                </span>
+                            </div>
+
+                            <div class="frame-2">
+                                <h3 class="s-sinh-lao-BCG">Lao (BCG) · mũi 1</h3>
+                                <p class="ph-ng-b-nh-lao">Dự kiến 25/05/2026</p>
+                            </div>
+
+                            <span class="pill-done">
+                                <span class="text-wrapper-2">Đã tiêm</span>
+                            </span>
+
+                            <button class="chevron-right" type="button" aria-label="Xem Lao (BCG), mũi 1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                    fill="#730364">
+                                    <path d="M10.88,10L6.94,6.06L8,5l5,5L8,15L6.94,13.94L10.88,10Z" />
+                                </svg>
+                            </button>
+                        </article>
+                    </section>
+
+                    <!-- 2 THÁNG -->
+                    <section class="mc-lch-tim" aria-labelledby="month-two">
+                        <h2 class="th-ng-tu-i-trong-d" id="month-two">2 tháng</h2>
+
+                        <article class="mi-tim-minh-ha">
+                            <div class="frame" aria-hidden="true">
+                                <span class="shield">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px"
+                                        width="18px" fill="#730364">
+                                        <path
+                                            d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                                    </svg>
+                                </span>
+                            </div>
+
+                            <div class="frame-2">
+                                <h3 class="s-sinh-lao-BCG">Viêm gan B · mũi 1</h3>
+                                <p class="ph-ng-b-nh-lao">Dự kiến 25/07/2026</p>
+                            </div>
+
+                            <span class="pill-done">
+                                <span class="text-wrapper-2">Đã tiêm</span>
+                            </span>
+
+                            <button class="chevron-right" type="button" aria-label="Xem Viêm gan B, mũi 1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                    fill="#730364">
+                                    <path d="M10.88,10L6.94,6.06L8,5l5,5L8,15L6.94,13.94L10.88,10Z" />
+                                </svg>
+                            </button>
+                        </article>
+                    </section>
+
+                    <!-- 3 THÁNG -->
+                    <section class="mc-lch-tim" aria-labelledby="month-three">
+                        <h2 class="th-ng-tu-i-trong-d" id="month-three">3 tháng</h2>
+
+                        <article class="mi-tim-minh-ha">
+                            <div class="frame" aria-hidden="true">
+                                <span class="shield">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px"
+                                        width="18px" fill="#730364">
+                                        <path
+                                            d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                                    </svg>
+                                </span>
+                            </div>
+
+                            <div class="frame-2">
+                                <h3 class="s-sinh-lao-BCG">6 trong 1 · lần 1</h3>
+                                <p class="ph-ng-b-nh-lao">Dự kiến 25/08/2026</p>
+                            </div>
+
+                            <span class="pill-done">
+                                <span class="text-wrapper-2">Đã tiêm</span>
+                            </span>
+
+                            <button class="chevron-right" type="button" aria-label="Xem 6 trong 1, lần 1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                    fill="#730364">
+                                    <path d="M10.88,10L6.94,6.06L8,5l5,5L8,15L6.94,13.94L10.88,10Z" />
+                                </svg>
+                            </button>
+                        </article>
+                    </section>
+
+                    <!-- 4 THÁNG -->
+                    <section class="mc-lch-tim" aria-labelledby="month-four">
+                        <h2 class="th-ng-tu-i-trong-d" id="month-four">4 tháng</h2>
+
+                        <article class="mi-tim-minh-ha">
+                            <div class="frame" aria-hidden="true">
+                                <span class="shield">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px"
+                                        width="18px" fill="#730364">
+                                        <path
+                                            d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                                    </svg>
+                                </span>
+                            </div>
+
+                            <div class="frame-2">
+                                <h3 class="s-sinh-lao-BCG">6 trong 1 · lần 2</h3>
+                                <p class="ph-ng-b-nh-lao">Dự kiến 25/09/2026</p>
+                            </div>
+
+                            <span class="pill-done">
+                                <span class="text-wrapper-2">Đã tiêm</span>
+                            </span>
+
+                            <button class="chevron-right" type="button" aria-label="Xem 6 trong 1, lần 2">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                    fill="#730364">
+                                    <path d="M10.88,10L6.94,6.06L8,5l5,5L8,15L6.94,13.94L10.88,10Z" />
+                                </svg>
+                            </button>
+                        </article>
+                    </section>
+
+                    <!-- 5 THÁNG -->
+                    <section class="mc-lch-tim" aria-labelledby="month-five">
+                        <h2 class="th-ng-tu-i-trong-d" id="month-five">5 tháng</h2>
+
+                        <article class="mi-tim-minh-ha">
+                            <div class="frame" aria-hidden="true">
+                                <span class="shield">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px"
+                                        width="18px" fill="#730364">
+                                        <path
+                                            d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                                    </svg>
+                                </span>
+                            </div>
+
+                            <div class="frame-2">
+                                <h3 class="s-sinh-lao-BCG">Rota · lần 1</h3>
+                                <p class="ph-ng-b-nh-lao">Dự kiến 10/11/2026</p>
+                            </div>
+
+                            <span class="div-wrapper">
+                                <span class="text-wrapper-3">Đến hạn</span>
+                            </span>
+
+                            <button class="chevron-right" type="button" aria-label="Xem Rota, lần 1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                    fill="#730364">
+                                    <path d="M10.88,10L6.94,6.06L8,5l5,5L8,15L6.94,13.94L10.88,10Z" />
+                                </svg>
+                            </button>
+                        </article>
+                    </section>
+
+                    <!-- 6 THÁNG -->
+                    <section class="mc-lch-tim" aria-labelledby="month-six">
+                        <h2 class="th-ng-tu-i-trong-d" id="month-six">6 tháng</h2>
+
+                        <article class="mi-tim-minh-ha">
+                            <div class="frame" aria-hidden="true">
+                                <span class="shield">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px"
+                                        width="18px" fill="#730364">
+                                        <path
+                                            d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                                    </svg>
+                                </span>
+                            </div>
+
+                            <div class="frame-2">
+                                <h3 class="s-sinh-lao-BCG">6 trong 1 · lần 3</h3>
+                                <p class="ph-ng-b-nh-lao">Dự kiến 25/11/2026</p>
+                            </div>
+
+                            <span class="pill-done-2">
+                                <span class="text-wrapper-4">Sắp tới</span>
+                            </span>
+
+                            <button class="chevron-right" type="button" aria-label="Xem 6 trong 1, lần 3">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                    fill="#730364">
+                                    <path d="M10.88,10L6.94,6.06L8,5l5,5L8,15L6.94,13.94L10.88,10Z" />
+                                </svg>
+                            </button>
+                        </article>
+                    </section>
+
+                    <!-- 9 THÁNG -->
+                    <section class="mc-lch-tim" aria-labelledby="month-nine">
+                        <h2 class="th-ng-tu-i-trong-d" id="month-nine">9 tháng</h2>
+
+                        <article class="mi-tim-minh-ha">
+                            <div class="frame" aria-hidden="true">
+                                <span class="shield">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px"
+                                        width="18px" fill="#730364">
+                                        <path
+                                            d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                                    </svg>
+                                </span>
+                            </div>
+
+                            <div class="frame-2">
+                                <h3 class="s-sinh-lao-BCG">Sởi · mũi 1</h3>
+                                <p class="ph-ng-b-nh-lao">Dự kiến 25/02/2027</p>
+                            </div>
+
+                            <span class="pill-done-3">
+                                <span class="text-wrapper-5">Chưa đến hạn</span>
+                            </span>
+
+                            <button class="chevron-right" type="button" aria-label="Xem Sởi, mũi 1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                    fill="#730364">
+                                    <path d="M10.88,10L6.94,6.06L8,5l5,5L8,15L6.94,13.94L10.88,10Z" />
+                                </svg>
+                            </button>
+                        </article>
+                    </section>
+
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>

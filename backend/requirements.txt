@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic-settings
+PyJWT
+pwdlib[argon2]
+email-validator
+google-genai
+pandas
+openpyxl

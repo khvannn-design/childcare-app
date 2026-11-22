@@ -1,0 +1,107 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+
+/* ========================================
+   RESET CHUNG
+======================================== */
+
+* {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+}
+
+button:focus-visible {
+    outline: 2px solid #4a90e2 !important;
+    outline: -webkit-focus-ring-color auto 5px !important;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ========================================
+   FONT
+======================================== */
+
+@font-face {
+    font-family: "Montserrat-Regular";
+    src: local("Montserrat-Regular");
+}
+
+@font-face {
+    font-family: "Montserrat-Light";
+    src: local("Montserrat-Light");
+}
+
+@font-face {
+    font-family: "Montserrat-Bold";
+    src: local("Montserrat-Bold");
+}
+
+/* ========================================
+   CƠ CHẾ CUỘN CHUNG
+======================================== */
+
+html {
+    height: auto;
+    min-height: 100%;
+    overflow-x: clip;
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+}
+
+body {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    overflow: visible;
+    background: #ffffff;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* ========================================
+   KHUNG ỨNG DỤNG
+======================================== */
+
+#app {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    height: auto;
+    margin: 0 auto;
+    overflow: visible;
+    background: #ffffff;
+}
+
+/* Các trang nằm trong khung ứng dụng */
+#app>* {
+    width: 100%;
+}
+
+/* ========================================
+   DESKTOP: GIỮ KHUNG ĐIỆN THOẠI 430PX
+======================================== */
+
+@media (min-width: 600px) {
+    body {
+        background: #eeeeee;
+    }
+
+    #app {
+        width: 430px;
+        max-width: 430px;
+        min-height: 100vh;
+        margin: 0 auto;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+    }
+}

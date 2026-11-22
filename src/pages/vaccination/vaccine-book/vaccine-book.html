@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Sổ tiêm chủng</title>
+
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="TRANG-s-TIM-CHNG">
+
+        <!-- THANH ĐIỀU HƯỚNG -->
+        <header class="iu-hng-chi-tit">
+            <button class="quay-li" type="button" aria-label="Quay lại">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#730364">
+                    <path d="M10,22L0,12L10,2l1.78,1.77L3.55,12l8.23,8.23L10,22Z" />
+                </svg>
+            </button>
+
+            <div class="ba-n-v-ngy">
+                <h1 class="t-n-m-n-h-nh">Sổ tiêm chủng</h1>
+            </div>
+        </header>
+
+        <!-- KHU VỰC NỘI DUNG -->
+        <main class="vng-ni-dung-clip">
+            <div class="ni-dung-y">
+
+                <!-- HỒ SƠ BÉ MINH HỌA -->
+                <section class="h-s-b-minh-ha" aria-labelledby="profile-name">
+                    <div class="nh-i-din-b">
+                        <img class="img" src="/src/assets/images/avatar.png" alt="Ảnh đại diện của bé" />
+                    </div>
+
+                    <div class="thng-tin-b">
+                        <h2 class="t-n-b" id="profile-name">Minh An</h2>
+                        <p class="n-i-dung">Sinh 25/05/2026 · 5 tháng 24 ngày</p>
+                    </div>
+                </section>
+
+                <!-- TỔNG QUAN LỊCH TIÊM -->
+                <section class="tng-quan-d-liu-mu" aria-label="Tổng quan lịch tiêm">
+                    <div class="ch-s-tng-quan">
+                        <div class="s-m-i">04</div>
+                        <div class="n-i-dung-2">Đã tiêm</div>
+                    </div>
+
+                    <div class="ch-s-tng-quan-2">
+                        <div class="s-m-i">03</div>
+                        <div class="n-i-dung-2">Còn lại</div>
+                    </div>
+
+                    <div class="ch-s-tng-quan-3">
+                        <div class="s-m-i">01</div>
+                        <div class="n-i-dung-2">Tạm hoãn</div>
+                    </div>
+                </section>
+
+                <!-- TIÊU ĐỀ LỊCH SỬ TIÊM CHỦNG -->
+                <section class="tiu-mc" aria-labelledby="lich-su-tiem-chung">
+                    <h2 class="ti-u" id="lich-su-tiem-chung">Lịch sử tiêm chủng</h2>
+                </section>
+
+                <!-- CÁC BẢN GHI TIÊM CHỦNG -->
+                <section class="cc-bn-ghi-minh-ha" aria-label="Các mũi tiêm đã thực hiện">
+
+                    <!-- MŨI TIÊM 6 TRONG 1 · LẦN 2 -->
+                    <article class="th-thng-tin">
+                        <button class="thng-tin-bn-ghi" type="button" aria-label="Xem chi tiết 6 trong 1, lần 2">
+                            <span class="div">
+                                <span class="p">6 trong 1 · Lần 2</span>
+                                <span class="n-i-dung-3">Ngày tiêm thực tế: 25/09/2026</span>
+                            </span>
+                        </button>
+
+                        <div class="c-s-v-trng-thi">
+                            <div class="trng-thi">
+                                <span class="text-wrapper-2">Đã tiêm</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- MŨI TIÊM 6 TRONG 1 · LẦN 1 -->
+                    <article class="th-thng-tin">
+                        <button class="thng-tin-bn-ghi" type="button" aria-label="Xem chi tiết 6 trong 1, lần 1">
+                            <span class="div">
+                                <span class="p">6 trong 1 · Lần 1</span>
+                                <span class="n-i-dung-3">Ngày tiêm thực tế: 25/08/2026</span>
+                            </span>
+                        </button>
+
+                        <div class="c-s-v-trng-thi">
+                            <div class="trng-thi">
+                                <span class="text-wrapper-2">Đã tiêm</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- MŨI TIÊM VIÊM GAN B -->
+                    <article class="th-thng-tin">
+                        <button class="thng-tin-bn-ghi" type="button" aria-label="Xem chi tiết Viêm gan B, mũi 1">
+                            <span class="div">
+                                <span class="p">Viêm gan B · Mũi 1</span>
+                                <span class="n-i-dung-3">Ngày tiêm thực tế: 25/07/2026</span>
+                            </span>
+                        </button>
+
+                        <div class="c-s-v-trng-thi">
+                            <div class="trng-thi">
+                                <span class="text-wrapper-2">Đã tiêm</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- MŨI TIÊM LAO BCG -->
+                    <article class="th-thng-tin">
+                        <button class="thng-tin-bn-ghi" type="button" aria-label="Xem chi tiết Lao BCG, mũi 1">
+                            <span class="div">
+                                <span class="p">Lao (BCG) · Mũi 1</span>
+                                <span class="n-i-dung-3">Ngày tiêm thực tế: 25/05/2026</span>
+                            </span>
+                        </button>
+
+                        <div class="c-s-v-trng-thi">
+                            <div class="trng-thi">
+                                <span class="text-wrapper-2">Đã tiêm</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </section>
+
+                <!-- LƯU Ý -->
+                <aside class="lu-d-liu" aria-label="Lưu ý">
+                    <div class="vector-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                            fill="#730364">
+                            <path
+                                d="M10.53,13.79q0.22-0.21 0.22-0.53t-0.21-0.54T10,12.5T9.47,12.71T9.25,13.25t0.21,0.54T10,14t0.54-0.21ZM9.25,11h1.5V6H9.25v5Zm0.76,7Q8.35,18 6.9,17.38T4.34,15.66T2.63,13.11T2,9.99T2.63,6.89T4.34,4.34T6.89,2.63T10.01,2t3.11,0.63t2.54,1.72t1.72,2.55T18,9.99T17.38,13.1t-1.72,2.55t-2.55,1.72T10.01,18ZM10,16.5q2.71,0 4.6-1.9T16.5,10T14.6,5.4T10,3.5T5.4,5.4T3.5,10t1.9,4.6T10,16.5ZM10,10Z" />
+                        </svg>
+                    </div>
+
+                    <p class="n-i-dung-4">Thông tin tham khảo, cần xác nhận với cơ sở y tế</p>
+                </aside>
+
+            </div>
+        </main>
+
+        <!-- CHÂN TRANG -->
+        <footer class="hnh-ng-cui-trang" aria-hidden="true"></footer>
+
+    </div>
+</body>
+
+</html>

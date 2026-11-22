@@ -1,0 +1,841 @@
+﻿allergen_id,menu_id,ingredient_name,allergen_name,avoid_target,parent_advice
+1,MN0011,Cá lóc,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+2,MN0012,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+3,MN0025,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+4,MN0026,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+5,MN0039,Cá lóc,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+6,MN0040,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+7,MN0053,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+8,MN0054,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+9,MN0067,Cá lóc,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+10,MN0068,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+11,MN0081,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+12,MN0082,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+13,MN0095,Cá lóc,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+14,MN0096,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+15,MN0109,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+16,MN0110,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+17,MN0123,Cá lóc,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+18,MN0124,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+19,MN0137,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+20,MN0138,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+21,MN0143,Trứng gà chín,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+22,MN0144,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+23,MN0147,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+24,MN0150,Cá lóc,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+25,MN0152,Tôm đã bóc vỏ,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+26,MN0153,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+27,MN0154,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+28,MN0155,Sữa chua nguyên chất tiệt trùng,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+29,MN0156,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+30,MN0161,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+31,MN0165,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+32,MN0166,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+33,MN0167,Trứng chín,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+34,MN0168,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+35,MN0171,Trứng gà chín,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+36,MN0172,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+37,MN0175,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+38,MN0178,Cá lóc,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+39,MN0180,Tôm đã bóc vỏ,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+40,MN0181,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+41,MN0182,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+42,MN0183,Sữa chua nguyên chất tiệt trùng,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+43,MN0184,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+44,MN0189,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+45,MN0193,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+46,MN0194,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+47,MN0195,Trứng chín,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+48,MN0196,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+49,MN0199,Trứng gà chín,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+50,MN0200,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+51,MN0203,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+52,MN0206,Cá lóc,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+53,MN0208,Tôm đã bóc vỏ,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+54,MN0209,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+55,MN0210,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+56,MN0211,Sữa chua nguyên chất tiệt trùng,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+57,MN0212,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+58,MN0217,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+59,MN0221,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+60,MN0222,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+61,MN0223,Trứng chín,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+62,MN0224,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+63,MN0227,Trứng gà chín,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+64,MN0228,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+65,MN0231,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+66,MN0234,Cá lóc,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+67,MN0236,Tôm đã bóc vỏ,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+68,MN0237,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+69,MN0238,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+70,MN0239,Sữa chua nguyên chất tiệt trùng,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+71,MN0240,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+72,MN0245,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+73,MN0249,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+74,MN0250,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+75,MN0251,Trứng chín,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+76,MN0252,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+77,MN0255,Trứng gà chín,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+78,MN0256,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+79,MN0259,Đậu hũ non,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+80,MN0262,Cá lóc,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+81,MN0264,Tôm đã bóc vỏ,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+82,MN0265,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+83,MN0266,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+84,MN0267,Sữa chua nguyên chất tiệt trùng,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+85,MN0268,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+86,MN0273,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+87,MN0277,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+88,MN0278,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+89,MN0279,Trứng chín,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+90,MN0280,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+91,MN0283,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+92,MN0285,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+93,MN0286,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+94,MN0287,Đậu xanh,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+95,MN0288,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+96,MN0289,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+97,MN0292,Nui đã luộc,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+98,MN0293,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+99,MN0293,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+100,MN0294,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+101,MN0295,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+102,MN0298,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+103,MN0301,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+104,MN0304,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+105,MN0306,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+106,MN0307,Nui đã luộc,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+107,MN0308,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+108,MN0311,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+109,MN0313,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+110,MN0314,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+111,MN0315,Đậu xanh,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+112,MN0316,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+113,MN0317,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+114,MN0320,Nui đã luộc,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+115,MN0321,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+116,MN0321,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+117,MN0322,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+118,MN0323,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+119,MN0326,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+120,MN0329,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+121,MN0332,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+122,MN0334,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+123,MN0335,Nui đã luộc,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+124,MN0336,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+125,MN0339,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+126,MN0341,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+127,MN0342,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+128,MN0343,Đậu xanh,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+129,MN0344,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+130,MN0345,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+131,MN0348,Nui đã luộc,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+132,MN0349,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+133,MN0349,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+134,MN0350,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+135,MN0351,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+136,MN0354,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+137,MN0357,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+138,MN0360,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+139,MN0362,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+140,MN0363,Nui đã luộc,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+141,MN0364,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+142,MN0367,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+143,MN0369,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+144,MN0370,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+145,MN0371,Đậu xanh,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+146,MN0372,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+147,MN0373,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+148,MN0376,Nui đã luộc,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+149,MN0377,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+150,MN0377,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+151,MN0378,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+152,MN0379,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+153,MN0382,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+154,MN0385,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+155,MN0388,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+156,MN0390,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+157,MN0391,Nui đã luộc,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+158,MN0392,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+159,MN0395,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+160,MN0397,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+161,MN0398,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+162,MN0399,Đậu xanh,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+163,MN0400,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+164,MN0401,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+165,MN0404,Nui đã luộc,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+166,MN0405,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+167,MN0405,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+168,MN0406,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+169,MN0407,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+170,MN0410,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+171,MN0413,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+172,MN0416,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+173,MN0418,Trứng nhỏ,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+174,MN0419,Nui đã luộc,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+175,MN0420,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+176,MN0421,Át bánh mì mềm,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+177,MN0421,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+178,MN0421,Sữa,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+179,MN0424,Nui chín,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+180,MN0425,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+181,MN0426,Cá hồi chín,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+182,MN0428,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+183,MN0429,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+184,MN0432,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+185,MN0433,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+186,MN0434,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+187,MN0435,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+188,MN0439,Bột mì,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+189,MN0439,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+190,MN0440,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+191,MN0443,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+192,MN0443,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+193,MN0445,Nui chín,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+194,MN0446,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+195,MN0447,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+196,MN0448,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+197,MN0449,Át bánh mì mềm,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+198,MN0449,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+199,MN0449,Sữa,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+200,MN0452,Nui chín,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+201,MN0453,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+202,MN0454,Cá hồi chín,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+203,MN0456,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+204,MN0457,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+205,MN0460,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+206,MN0461,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+207,MN0462,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+208,MN0463,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+209,MN0467,Bột mì,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+210,MN0467,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+211,MN0468,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+212,MN0471,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+213,MN0471,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+214,MN0473,Nui chín,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+215,MN0474,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+216,MN0475,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+217,MN0476,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+218,MN0477,Át bánh mì mềm,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+219,MN0477,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+220,MN0477,Sữa,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+221,MN0480,Nui chín,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+222,MN0481,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+223,MN0482,Cá hồi chín,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+224,MN0484,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+225,MN0485,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+226,MN0488,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+227,MN0489,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+228,MN0490,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+229,MN0491,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+230,MN0495,Bột mì,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+231,MN0495,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+232,MN0496,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+233,MN0499,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+234,MN0499,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+235,MN0501,Nui chín,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+236,MN0502,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+237,MN0503,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+238,MN0504,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+239,MN0505,Át bánh mì mềm,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+240,MN0505,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+241,MN0505,Sữa,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+242,MN0508,Nui chín,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+243,MN0509,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+244,MN0510,Cá hồi chín,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+245,MN0512,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+246,MN0513,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+247,MN0516,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+248,MN0517,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+249,MN0518,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+250,MN0519,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+251,MN0523,Bột mì,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+252,MN0523,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+253,MN0524,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+254,MN0527,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+255,MN0527,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+256,MN0529,Nui chín,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+257,MN0530,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+258,MN0531,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+259,MN0532,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+260,MN0533,Át bánh mì mềm,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+261,MN0533,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+262,MN0533,Sữa,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+263,MN0536,Nui chín,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+264,MN0537,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+265,MN0538,Cá hồi chín,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+266,MN0540,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+267,MN0541,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+268,MN0544,Tôm,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+269,MN0545,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+270,MN0546,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."
+271,MN0547,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+272,MN0551,Bột mì,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+273,MN0551,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+274,MN0552,Sữa chua nguyên chất,Sữa bò,Trẻ đã được chẩn đoán dị ứng protein sữa bò hoặc từng có phản ứng với sản phẩm từ sữa bò.,"1. Kiểm tra tiền sử dị ứng protein sữa bò của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của sữa, sữa chua và các sản phẩm có nguồn gốc từ sữa.
+3. Nếu bé đã được xác định dị ứng sữa bò, không tự ý thay thế bằng sữa không phù hợp và tham khảo ý kiến bác sĩ."
+275,MN0555,Cá basa,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+276,MN0555,Cà chua,"Trái cây, rau củ có vị chua",Trẻ có tiền sử phản ứng với cà chua hoặc cần hạn chế thực phẩm có vị chua theo hướng dẫn của người chăm sóc hoặc bác sĩ.,"1. Kiểm tra khả năng dung nạp của bé đối với loại trái cây hoặc rau củ có vị chua.
+2. Theo dõi tình trạng kích ứng quanh miệng hoặc khó chịu tiêu hóa sau khi bé sử dụng.
+3. Nếu bé từng có phản ứng bất thường, ngừng cho ăn và tham khảo ý kiến bác sĩ để xác định nguyên nhân."
+277,MN0557,Nui chín,Lúa mì,Trẻ đã được chẩn đoán dị ứng lúa mì hoặc có chỉ định tránh lúa mì.,"1. Kiểm tra tiền sử dị ứng lúa mì của bé trước khi lựa chọn món ăn.
+2. Đọc kỹ thành phần của bột mì, bánh mì, nui và các sản phẩm chế biến từ lúa mì.
+3. Nếu bé đã được xác định dị ứng lúa mì, tránh sử dụng món ăn chứa thành phần này và tham khảo ý kiến bác sĩ."
+278,MN0558,Trứng,Trứng gà,Trẻ đã được chẩn đoán dị ứng trứng gà hoặc từng có phản ứng với trứng gà.,"1. Kiểm tra tiền sử dị ứng trứng gà của bé trước khi lựa chọn món ăn.
+2. Kiểm tra các thành phần của món ăn, đặc biệt là trứng có trong nguyên liệu chế biến.
+3. Nếu bé đã được xác định dị ứng trứng gà, không cho bé sử dụng món ăn chứa thành phần này và tham khảo hướng dẫn của bác sĩ."
+279,MN0559,Cá hồi,Hải sản,Trẻ đã được chẩn đoán dị ứng với loại cá hoặc động vật giáp xác có trong món ăn.,"1. Xác định loại hải sản cụ thể có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra kỹ nguyên liệu chế biến, đặc biệt là cá, tôm và các sản phẩm từ hải sản.
+3. Nếu bé đã được xác định dị ứng với nguyên liệu này, không cho bé sử dụng món ăn và tham khảo hướng dẫn của bác sĩ."
+280,MN0560,Đậu hũ,Đậu,"Trẻ đã được chẩn đoán dị ứng đậu nành, đậu xanh hoặc loại đậu tương ứng với nguyên liệu.","1. Xác định loại đậu có trong món ăn và kiểm tra tiền sử dị ứng của bé.
+2. Kiểm tra các sản phẩm chế biến từ đậu, đặc biệt là đậu hũ và các sản phẩm từ đậu nành.
+3. Nếu bé đã được xác định dị ứng với loại đậu này, tránh cho bé sử dụng và tham khảo ý kiến bác sĩ."

@@ -1,0 +1,738 @@
+.PAGE-TRANG-KHI3 {
+    background-color: #ffffff;
+    width: 100%;
+    min-width: 430px;
+    min-height: 932px;
+    position: relative;
+}
+
+.PAGE-TRANG-KHI3 .ellipse {
+    position: absolute;
+    top: 175px;
+    left: 132px;
+    width: 163px;
+    height: 163px;
+    background-color: #ffffff;
+    border-radius: 81.5px;
+    border: 1px solid;
+    border-color: #73036457;
+}
+
+.PAGE-TRANG-KHI3 .group {
+    position: absolute;
+    top: 139px;
+    left: 27px;
+    width: 377px;
+    height: 4px;
+    display: flex;
+    gap: 6px;
+}
+
+.PAGE-TRANG-KHI3 .rectangle {
+    width: 122px;
+    height: 4px;
+    background-color: #730364;
+    border-radius: 50px;
+}
+
+.PAGE-TRANG-KHI3 .div {
+    width: 121px;
+    height: 4px;
+    background-color: #73036433;
+    border-radius: 50px;
+}
+
+.PAGE-TRANG-KHI3 .rectangle-2 {
+    width: 122px;
+    height: 4px;
+    background-color: #73036433;
+    border-radius: 50px;
+}
+
+.PAGE-TRANG-KHI3 .text-wrapper {
+    position: absolute;
+    top: 81px;
+    left: 27px;
+    width: 263px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-TRANG-KHI3 .p {
+    position: absolute;
+    top: 114px;
+    left: 27px;
+    width: 288px;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-TRANG-KHI3 .avatar {
+    position: absolute;
+    top: 183px;
+    left: 140px;
+    width: 147px;
+    height: 147px;
+    background-image: url(./src/assets/images/avatar.png);
+    background-size: cover;
+    background-position: 50% 50%;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+.PAGE-TRANG-KHI3 .mage-exchange-a {
+    position: relative;
+    width: 57.14%;
+    height: 57.14%;
+    top: 21.43%;
+    left: 21.43%;
+}
+
+.PAGE-TRANG-KHI3 .group-2 {
+    position: relative;
+    width: 70.59%;
+    height: 75%;
+    top: 12.5%;
+    left: 14.7%;
+}
+
+.PAGE-TRANG-KHI3 .vector {
+    position: absolute;
+    width: 105.55%;
+    height: 87.59%;
+    top: 12.41%;
+    left: -5.55%;
+}
+
+.PAGE-TRANG-KHI3 .img {
+    position: absolute;
+    width: 105.56%;
+    height: 105.23%;
+    top: -5.23%;
+    left: -5.56%;
+}
+
+.PAGE-TRANG-KHI3 .group-3 {
+    position: absolute !important;
+    top: 990px !important;
+    left: 25px;
+    width: 380px;
+    height: 29px;
+}
+
+.PAGE-TRANG-KHI3 .password-info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 14px;
+    height: 14px;
+
+    border: 2px solid #730364;
+    border-radius: 50%;
+
+    color: #730364;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.PAGE-TRANG-KHI3 .text-wrapper-2 {
+    position: absolute;
+    top: 0;
+    left: 19px;
+    width: 359px;
+    font-family: "Montserrat-Light", Helvetica;
+    font-weight: 300;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-KHI3 .group-4 {
+    position: absolute !important;
+    top: 1020px !important;
+    width: 378px;
+    height: 64px;
+    left: 25px;
+    display: flex;
+    gap: 136px;
+}
+
+.PAGE-TRANG-KHI3 .frame-wrapper {
+    width: 121px;
+    display: flex;
+}
+
+.PAGE-TRANG-KHI3 .frame {
+    border: 1px solid;
+    border-color: #730364;
+    width: 121px;
+    height: 64px;
+    display: flex;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.PAGE-TRANG-KHI3 .text-wrapper-3 {
+    margin-top: 21px;
+    width: 78px;
+    height: 21px;
+    margin-left: 21px;
+    font-family: "Montserrat", Helvetica;
+    font-weight: 500;
+    color: #730364;
+    font-size: 15px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-KHI3 .div-wrapper {
+    background-color: #730364;
+    width: 121px;
+    height: 64px;
+    display: flex;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.PAGE-TRANG-KHI3 .text-wrapper-4 {
+    margin-top: 23px;
+    width: 96px;
+    height: 18px;
+    margin-left: 12px;
+    font-family: "Montserrat", Helvetica;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 15px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-TRANG-KHI3 .group-5 {
+    position: absolute;
+    width: 89.30%;
+    height: 46.34%;
+    top: 40%;
+    left: 5%;
+}
+
+.PAGE-TRANG-KHI3 .text-wrapper-5 {
+    position: absolute;
+    width: 51.82%;
+    height: 2.96%;
+    top: 0;
+    left: 0;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-TRANG-KHI3 .khc {
+    position: absolute;
+    top: 165px;
+    left: 3px;
+    width: 379px;
+    height: 162px;
+}
+
+.PAGE-TRANG-KHI3 .nt-bm {
+    width: 29.43%;
+    height: 8.55%;
+    top: 5.10%;
+    left: 0;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .n-t-b-m {
+    position: absolute;
+    width: 76.67%;
+    height: 34.62%;
+    top: 32.69%;
+    left: 12.67%;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 15px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-KHI3 .n-t-b-m-wrapper {
+    width: 29.43%;
+    height: 8.55%;
+    top: 16.12%;
+    left: 0;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .nt-bm-2 {
+    width: 29.43%;
+    height: 8.55%;
+    top: 16.12%;
+    left: 69.27%;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .nt-bm-3 {
+    width: 29.43%;
+    height: 8.55%;
+    top: 16.12%;
+    left: 34.64%;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .nt-bm-4 {
+    width: 64.06%;
+    height: 8.55%;
+    top: 27.14%;
+    left: 0;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .nt-bm-5 {
+    width: 30.21%;
+    height: 8.55%;
+    top: 5.10%;
+    left: 34.38%;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .nt-bm-6 {
+    width: 30.21%;
+    height: 8.55%;
+    top: 5.10%;
+    left: 68.75%;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .khc {
+    position: absolute;
+    top: 165px;
+    left: 3px;
+    width: 379px;
+    height: 162px;
+}
+
+.PAGE-TRANG-KHI3 .nt-bm-7 {
+    width: 29.82%;
+    height: 32.10%;
+    top: 0;
+    left: 69.13%;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .thm {
+    position: absolute;
+    width: 100%;
+    height: 58.64%;
+    top: 41.36%;
+    left: 0;
+    border-radius: 20px;
+    border: 1px solid;
+    border-color: #73036457;
+}
+
+.PAGE-TRANG-KHI3 .text-wrapper-6 {
+    position: absolute;
+    width: 92.44%;
+    height: 16.36%;
+    top: 18.18%;
+    left: 4.65%;
+    font-family: "Montserrat-Light", Helvetica;
+    font-weight: 300;
+    color: #73036457;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-TRANG-KHI3 .khc-2 {
+    position: absolute;
+    top: 446px;
+    left: 3px;
+    width: 379px;
+    height: 162px;
+}
+
+.PAGE-TRANG-KHI3 .group-6 {
+    position: absolute;
+    width: 89.30%;
+    height: 46.34%;
+    top: 78%;
+    left: 5%;
+}
+
+.PAGE-TRANG-KHI3 .nt-bm-8 {
+    width: 29.82%;
+    height: 34.21%;
+    top: 20.39%;
+    left: 70.18%;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .nt-bm-9 {
+    width: 64.91%;
+    height: 34.21%;
+    top: 21.71%;
+    left: 0;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .nt-bm-10 {
+    width: 64.91%;
+    height: 34.21%;
+    top: 65.79%;
+    left: 0;
+    position: absolute;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI3 .group-7 {
+    position: absolute;
+    width: 34.45%;
+    height: 11.84%;
+    top: 0;
+    left: 0;
+    display: flex;
+}
+
+.PAGE-TRANG-KHI3 .text-wrapper-7 {
+    flex: 1;
+    width: 128.56px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-KHI3 .group-8 {
+    position: absolute;
+    width: 88.37%;
+    height: 2.21%;
+    top: 73.86%;
+    left: 6.28%;
+}
+
+.PAGE-TRANG-KHI3 .text-wrapper-8 {
+    position: absolute;
+    width: 94.47%;
+    height: 100%;
+    top: 0;
+    left: 5.00%;
+    font-family: "Montserrat-Light", Helvetica;
+    font-weight: 300;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-KHI3 .group-9 {
+    position: absolute;
+    width: 4.21%;
+    height: 51.72%;
+    top: 3.45%;
+    left: 0;
+}
+
+.PAGE-TRANG-KHI3 .vector-2 {
+    position: absolute;
+    width: 56.25%;
+    height: 75.00%;
+    top: 25.00%;
+    left: 43.75%;
+}
+
+.PAGE-TRANG-KHI3 .vector-3 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+/* ================================
+   FIX KÍCH THƯỚC CÁC NÚT DỊ ỨNG
+================================ */
+
+/* Trứng gà */
+.PAGE-TRANG-KHI3 .nt-bm {
+    width: 113px;
+    height: 52px;
+    top: 28px;
+    left: 0;
+    box-sizing: border-box;
+}
+
+/* Hải sản */
+.PAGE-TRANG-KHI3 .n-t-b-m-wrapper {
+    width: 113px;
+    height: 52px;
+    top: 96px;
+    left: 0;
+    box-sizing: border-box;
+}
+
+/* Lúa mì */
+.PAGE-TRANG-KHI3 .nt-bm-2 {
+    width: 113px;
+    height: 52px;
+    top: 96px;
+    left: 265px;
+    box-sizing: border-box;
+}
+
+/* Đậu */
+.PAGE-TRANG-KHI3 .nt-bm-3 {
+    width: 113px;
+    height: 52px;
+    top: 96px;
+    left: 133px;
+    box-sizing: border-box;
+}
+
+/* Trái cây, rau củ có vị chua */
+.PAGE-TRANG-KHI3 .nt-bm-4 {
+    width: 246px;
+    height: 52px;
+    top: 165px;
+    left: 0;
+    box-sizing: border-box;
+}
+
+/* Sữa bò */
+.PAGE-TRANG-KHI3 .nt-bm-5 {
+    width: 116px;
+    height: 52px;
+    top: 28px;
+    left: 132px;
+    box-sizing: border-box;
+}
+
+/* Các loại hạt */
+.PAGE-TRANG-KHI3 .nt-bm-6 {
+    width: 116px;
+    height: 52px;
+    top: 28px;
+    left: 264px;
+    box-sizing: border-box;
+}
+
+
+/* ================================
+   FIX KÍCH THƯỚC CÁC NÚT BỆNH LÝ
+================================ */
+
+/* Sinh non */
+.PAGE-TRANG-KHI3 .nt-bm-8 {
+    width: 113px;
+    height: 52px;
+    top: 28px;
+    left: 266px;
+    box-sizing: border-box;
+}
+
+/* Bệnh tim bẩm sinh */
+.PAGE-TRANG-KHI3 .nt-bm-9 {
+    width: 246px;
+    height: 52px;
+    top: 28px;
+    left: 0;
+    box-sizing: border-box;
+}
+
+/* Thiếu men G6PD */
+.PAGE-TRANG-KHI3 .nt-bm-10 {
+    width: 246px;
+    height: 52px;
+    top: 92px;
+    left: 0;
+    box-sizing: border-box;
+}
+
+/* ================================= */
+/* NÚT CHỌN - STEP 3 */
+/* ================================= */
+
+/* Trạng thái được chọn */
+.PAGE-TRANG-KHI3 .group-5 .selected,
+.PAGE-TRANG-KHI3 .group-6 .selected {
+    background-color: #730364 !important;
+    border-color: #730364 !important;
+}
+
+/* Chữ trắng khi được chọn */
+.PAGE-TRANG-KHI3 .group-5 .selected .n-t-b-m,
+.PAGE-TRANG-KHI3 .group-6 .selected .n-t-b-m {
+    color: #ffffff !important;
+}
+
+/* Con trỏ khi di chuột */
+.PAGE-TRANG-KHI3 .group-5 .nt-bm,
+.PAGE-TRANG-KHI3 .group-5 .n-t-b-m-wrapper,
+.PAGE-TRANG-KHI3 .group-5 .nt-bm-2,
+.PAGE-TRANG-KHI3 .group-5 .nt-bm-3,
+.PAGE-TRANG-KHI3 .group-5 .nt-bm-4,
+.PAGE-TRANG-KHI3 .group-5 .nt-bm-5,
+.PAGE-TRANG-KHI3 .group-5 .nt-bm-6,
+.PAGE-TRANG-KHI3 .group-6 .nt-bm-8,
+.PAGE-TRANG-KHI3 .group-6 .nt-bm-9,
+.PAGE-TRANG-KHI3 .group-6 .nt-bm-10 {
+    cursor: pointer;
+}
+
+/* ================================= */
+/* HAI Ô NHẬP KHÁC */
+/* ================================= */
+
+.PAGE-TRANG-KHI3 .thm {
+    box-sizing: border-box;
+}
+
+/* Viền tím khi đang nhập */
+.PAGE-TRANG-KHI3 .thm:focus-within {
+    border: 1.5px solid #730364 !important;
+}
+
+/* Viền vẫn tím sau khi nhập */
+.PAGE-TRANG-KHI3 .thm:has(input:not(:placeholder-shown)) {
+    border: 1.5px solid #730364 !important;
+}
+
+/* Chữ trong input */
+.PAGE-TRANG-KHI3 .allergy-other-input,
+.PAGE-TRANG-KHI3 .condition-other-input {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+    color: #730364;
+    padding: 0 12px 45px;
+}
+
+/* Placeholder */
+.PAGE-TRANG-KHI3 .allergy-other-input::placeholder,
+.PAGE-TRANG-KHI3 .condition-other-input::placeholder {
+    color: #73036457;
+    opacity: 1;
+}
+
+/* Đảm bảo input có thể click và nhập */
+.PAGE-TRANG-KHI3 .khc-2 .thm {
+    position: relative;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+.PAGE-TRANG-KHI3 .condition-other-input {
+    position: relative;
+    z-index: 11;
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: auto;
+    cursor: text;
+    outline: none;
+}
+
+.PAGE-TRANG-KHI3 .khc {
+    pointer-events: none;
+}
+
+.PAGE-TRANG-KHI3 .khc .nt-bm-7,
+.PAGE-TRANG-KHI3 .khc .thm {
+    pointer-events: auto;
+}
+
+.PAGE-TRANG-KHI3 .group-4 {
+    z-index: 20;
+    pointer-events: auto;
+}
+
+.PAGE-TRANG-KHI3 .group-4 .frame-wrapper,
+.PAGE-TRANG-KHI3 .group-4 .div-wrapper {
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+/* ===================================== */
+/* STEP 3 - CHO PHÉP CUỘN DỌC */
+/* ===================================== */
+
+.PAGE-TRANG-KHI3 {
+    min-height: 932px;
+    height: 100dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    overscroll-behavior-y: contain;
+}
+
+/* Ẩn thanh cuộn nhưng vẫn cho phép cuộn */
+.PAGE-TRANG-KHI3::-webkit-scrollbar {
+    display: none;
+}
+
+.PAGE-TRANG-KHI3 {
+    scrollbar-width: none;
+}

@@ -1,0 +1,1191 @@
+/* ================================
+   TRANG LỊCH TIÊM
+================================ */
+
+.TRANG-LCH-TIM {
+    width: 100%;
+    min-width: 0;
+    min-height: 1124px;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+/* ================================
+   THANH TIÊU ĐỀ
+================================ */
+
+.TRANG-LCH-TIM .thanh-u-trang {
+    display: flex;
+    flex-direction: column;
+    height: 78px;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 25px 25px 20px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.TRANG-LCH-TIM .iu-hng-chi-tit {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    width: 100%;
+    position: relative;
+}
+
+.TRANG-LCH-TIM .quay-li {
+    display: flex;
+    width: 24px;
+    height: 24px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    position: relative;
+    flex: 0 0 24px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.TRANG-LCH-TIM .quay-li svg {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.TRANG-LCH-TIM .ba-n-v-ngy {
+    display: block;
+    width: auto;
+    margin: 0;
+    position: relative;
+    flex: 0 1 auto;
+    text-align: left;
+}
+
+.TRANG-LCH-TIM .t-n-m-n-h-nh {
+    display: block;
+    width: auto;
+    margin: 0;
+    position: relative;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #730364;
+    text-align: left;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+/* ================================
+   VÙNG NỘI DUNG
+================================ */
+
+.TRANG-LCH-TIM .vng-ni-dung-clip {
+    width: 100%;
+    height: 1024px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.TRANG-LCH-TIM .ni-dung-y {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 8px 16px 24px;
+    position: relative;
+    align-self: stretch;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+}
+
+/* ================================
+   THÔNG TIN BÉ
+================================ */
+
+.TRANG-LCH-TIM .h-s-b-minh-ha {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    position: relative;
+    align-self: stretch;
+    flex: 0 0 auto;
+    background-color: #fff0f9;
+    border-radius: 24px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.TRANG-LCH-TIM .nh-i-din-b {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    min-height: 52px;
+    position: relative;
+    flex: 0 0 52px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.TRANG-LCH-TIM .nh-i-din-b img.img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    display: block;
+    position: static;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+}
+
+.TRANG-LCH-TIM .thng-tin-b {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+.TRANG-LCH-TIM .t-n-b {
+    width: fit-content;
+    position: relative;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-LCH-TIM .n-i-dung {
+    width: 100%;
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: 17px;
+}
+
+.TRANG-LCH-TIM .text-wrapper {
+    width: 100%;
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    color: #8a617f;
+    letter-spacing: 0;
+    line-height: 15.5px;
+}
+
+/* ================================
+   BỘ LỌC TRẠNG THÁI
+================================ */
+
+.TRANG-LCH-TIM .b-lc-trng-thi {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    position: relative;
+    align-self: stretch;
+    flex: 0 0 auto;
+}
+
+.TRANG-LCH-TIM .cc-trng-thi {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    position: relative;
+    align-self: stretch;
+    flex: 0 0 auto;
+}
+
+.TRANG-LCH-TIM .la-chn-b-lc {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 12px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ffd9ef;
+    border: none;
+    border-radius: 99px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.TRANG-LCH-TIM .nh-n-b-l-c {
+    width: fit-content;
+    position: relative;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-LCH-TIM .nh-n-b-l-c-wrapper {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #eedce9;
+    border-radius: 99px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.TRANG-LCH-TIM .cc-trng-thi .div {
+    width: fit-content;
+    position: relative;
+    margin-top: -1px;
+    font-family: "Montserrat-Medium", Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+/* ================================
+   LƯU Ý
+================================ */
+
+.TRANG-LCH-TIM .lu-ngun {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #fff0f9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.TRANG-LCH-TIM .info {
+    width: 16px;
+    height: 16px;
+    position: relative;
+    flex: 0 0 16px;
+}
+
+.TRANG-LCH-TIM .lu-ngun .vector {
+    width: 96.98%;
+    height: 96.98%;
+    position: absolute;
+    top: 3.02%;
+    left: 3.02%;
+}
+
+.TRANG-LCH-TIM .p {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    margin-top: -1px;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    color: #8a617f;
+    letter-spacing: 0;
+    line-height: 17px;
+}
+
+/* ================================
+   KHU VỰC DANH SÁCH / LỊCH THÁNG
+================================ */
+
+.TRANG-LCH-TIM .component {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 19px;
+    padding: 26px 15px;
+    position: relative;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+}
+
+/* Thanh chuyển chế độ */
+
+.TRANG-LCH-TIM .ch-hin-th {
+    width: 100%;
+    height: 42.44px;
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 4px;
+    position: relative;
+    align-self: stretch;
+    background-color: #fff0f9;
+    border-radius: 16px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.TRANG-LCH-TIM .ch {
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex: 1;
+    margin-bottom: -1.56px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.TRANG-LCH-TIM .nh-n-ch {
+    width: fit-content;
+    position: relative;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-LCH-TIM .nh-n-ch-wrapper {
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex: 1;
+    margin-bottom: -1.56px;
+    background-color: #fff0f9;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.TRANG-LCH-TIM .nh-n-ch-2 {
+    width: fit-content;
+    position: relative;
+    font-family: "Montserrat-Medium", Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+/* ================================
+   DANH SÁCH LỊCH TIÊM
+================================ */
+
+.TRANG-LCH-TIM .timeline-lch-tim {
+    width: 100%;
+    height: 704px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    position: relative;
+    align-self: stretch;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .mc-lch-tim {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    position: relative;
+    align-self: stretch;
+    flex: 0 0 auto;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .th-ng-tu-i-trong-d {
+    width: fit-content;
+    position: relative;
+    margin-top: -1px;
+    font-family: "Montserrat-SemiBold", Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: #8a617f;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .mi-tim-minh-ha {
+    width: 100%;
+    height: 76px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    position: relative;
+    align-self: stretch;
+    background-color: #ffffff;
+    border-radius: 20px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+/* Icon mũi tiêm */
+
+.TRANG-LCH-TIM .timeline-lch-tim .frame {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex: 0 0 36px;
+    background-color: #ffd9ef;
+    border-radius: 12px;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .shield {
+    width: 18px;
+    height: 18px;
+    position: relative;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .img {
+    width: 88.89%;
+    height: 97.23%;
+    position: absolute;
+    top: 2.77%;
+    left: 11.11%;
+}
+
+/* Nội dung mũi tiêm */
+
+.TRANG-LCH-TIM .timeline-lch-tim .frame-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .s-sinh-lao-BCG {
+    width: 100%;
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .ph-ng-b-nh-lao {
+    width: 100%;
+    position: relative;
+    align-self: stretch;
+    opacity: 0.8;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+/* Trạng thái đã tiêm */
+
+.TRANG-LCH-TIM .timeline-lch-tim .pill-done {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #11c31726;
+    border-radius: 999px;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .text-wrapper-2 {
+    width: fit-content;
+    position: relative;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #1c6d1e;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+/* Nút xem chi tiết */
+
+.TRANG-LCH-TIM .timeline-lch-tim .chevron-right {
+    width: 16px;
+    height: 16px;
+    position: relative;
+    flex: 0 0 16px;
+    opacity: 0.4;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .vector-2 {
+    width: 68.75%;
+    height: 81.25%;
+    position: absolute;
+    top: 18.75%;
+    left: 31.25%;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .vector-3 {
+    width: 88.89%;
+    height: 97.22%;
+    position: absolute;
+    top: 2.78%;
+    left: 11.11%;
+}
+
+/* Trạng thái sắp đến hạn */
+
+.TRANG-LCH-TIM .timeline-lch-tim .div-wrapper {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ff900026;
+    border-radius: 999px;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .text-wrapper-3 {
+    width: fit-content;
+    position: relative;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #bd4825;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+/* Trạng thái chưa đến hạn */
+
+.TRANG-LCH-TIM .timeline-lch-tim .pill-done-2 {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ff72c463;
+    border-radius: 999px;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .text-wrapper-4 {
+    width: fit-content;
+    position: relative;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+/* Trạng thái khác */
+
+.TRANG-LCH-TIM .timeline-lch-tim .pill-done-3 {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #f9e4ba;
+    border-radius: 999px;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .text-wrapper-5 {
+    width: fit-content;
+    position: relative;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #592004;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .pill-done-4 {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #f0c3c3;
+    border-radius: 999px;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .text-wrapper-6 {
+    width: fit-content;
+    position: relative;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #592004;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+/* ================================
+   THIẾT LẬP NÚT
+================================ */
+
+.TRANG-LCH-TIM button {
+    appearance: none;
+    -webkit-appearance: none;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    border: 0;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.TRANG-LCH-TIM button:focus-visible {
+    outline: 2px solid #730364;
+    outline-offset: 2px;
+}
+
+.TRANG-LCH-TIM .quay-li,
+.TRANG-LCH-TIM .chevron-right {
+    padding: 0;
+    background: transparent;
+}
+
+.TRANG-LCH-TIM .la-chn-b-lc,
+.TRANG-LCH-TIM .nh-n-b-l-c-wrapper,
+.TRANG-LCH-TIM .ch,
+.TRANG-LCH-TIM .nh-n-ch-wrapper {
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.TRANG-LCH-TIM .la-chn-b-lc[aria-pressed="false"],
+.TRANG-LCH-TIM .nh-n-b-l-c-wrapper[aria-pressed="true"] {
+    background-color: #ffd9ef;
+}
+
+.TRANG-LCH-TIM .la-chn-b-lc:hover,
+.TRANG-LCH-TIM .nh-n-b-l-c-wrapper:hover,
+.TRANG-LCH-TIM .ch:hover,
+.TRANG-LCH-TIM .nh-n-ch-wrapper:hover,
+.TRANG-LCH-TIM .chevron-right:hover {
+    filter: brightness(0.98);
+}
+
+/* ================================
+   LỊCH THÁNG - GIỮ PHONG CÁCH FIGMA
+================================ */
+
+.TRANG-LCH-TIM .component .lch-thng-minh-ha {
+    display: flex;
+    flex-direction: column;
+    width: 398px;
+    height: 395px;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px;
+    position: relative;
+    background-color: #fff0f9;
+    border-radius: 20px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* HEADER LỊCH THÁNG */
+
+.TRANG-LCH-TIM .component .lt-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.TRANG-LCH-TIM .component .lt-title {
+    position: relative;
+    width: fit-content;
+    margin: 0;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-LCH-TIM .component .lt-month-navigation {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.TRANG-LCH-TIM .component .lt-prev-month,
+.TRANG-LCH-TIM .component .lt-next-month {
+    display: flex;
+    flex-direction: column;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 0;
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #ffd9ef;
+    box-sizing: border-box;
+}
+
+.TRANG-LCH-TIM .component .lt-prev-month img,
+.TRANG-LCH-TIM .component .lt-next-month img {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+.TRANG-LCH-TIM .component .lt-month-label {
+    position: relative;
+    width: fit-content;
+    margin: 0;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+/* THỨ TRONG TUẦN */
+
+.TRANG-LCH-TIM .component .lt-weekdays {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.TRANG-LCH-TIM .component .lt-weekday {
+    display: flex;
+    flex-direction: column;
+    height: 24px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #8a617f;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+/* CÁC NGÀY */
+
+.TRANG-LCH-TIM .component .lt-days {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    grid-auto-rows: 36px;
+    gap: 4px;
+    align-self: stretch;
+    width: 100%;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.TRANG-LCH-TIM .component .lt-day {
+    display: flex;
+    flex-direction: column;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    position: relative;
+    min-width: 0;
+    padding: 0;
+    flex: 1;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #fff0f9;
+    box-sizing: border-box;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #8a617f;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-LCH-TIM .component .lt-day.lt-selected {
+    background-color: #e9dcf8;
+    border: 1px solid #9162b4;
+    color: #730364;
+}
+
+.TRANG-LCH-TIM .component .lt-dot {
+    position: relative;
+    width: 5px;
+    height: 5px;
+    background-color: #9162b4;
+    border-radius: 2.5px;
+    flex: 0 0 auto;
+}
+
+/* CHÚ GIẢI */
+
+.TRANG-LCH-TIM .component .lt-legend {
+    gap: 12px;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.TRANG-LCH-TIM .component .lt-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+    flex: 0 0 auto;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #8a617f;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-LCH-TIM .component .lt-legend-dot {
+    position: relative;
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    flex: 0 0 auto;
+}
+
+.TRANG-LCH-TIM .component .lt-upcoming {
+    background-color: #ff72c4;
+}
+
+.TRANG-LCH-TIM .component .lt-not-due {
+    background-color: #9162b4;
+}
+
+.TRANG-LCH-TIM .component .lt-done {
+    background-color: #64a96b;
+}
+
+/* NGÀY ĐƯỢC CHỌN */
+
+.TRANG-LCH-TIM .component .lt-selected-date {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #ffd9ef;
+    box-sizing: border-box;
+}
+
+.TRANG-LCH-TIM .component .lt-date-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-self: stretch;
+    width: 100%;
+    gap: 8px;
+}
+
+.TRANG-LCH-TIM .component .lt-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #f3f4f6;
+    border-radius: 999px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #6b7280;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-LCH-TIM .component .lt-date {
+    position: relative;
+    width: fit-content;
+    margin: 0;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-LCH-TIM .component .lt-description {
+    position: relative;
+    align-self: stretch;
+    margin: 0;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #8a617f;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: 17px;
+}
+
+/* ================================
+   TRẠNG THÁI HAI NÚT CHUYỂN TAB
+================================ */
+
+.TRANG-LCH-TIM .component .ch,
+.TRANG-LCH-TIM .component .nh-n-ch-wrapper {
+    cursor: pointer;
+    transition:
+        background-color 300ms cubic-bezier(0, 0, 0.2, 1),
+        color 300ms cubic-bezier(0, 0, 0.2, 1),
+        border-color 300ms cubic-bezier(0, 0, 0.2, 1),
+        box-shadow 300ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.TRANG-LCH-TIM .component .ch[aria-selected="true"],
+.TRANG-LCH-TIM .component .nh-n-ch-wrapper[aria-selected="true"] {
+    background-color: #730364;
+    border-color: #730364;
+    color: #ffffff;
+}
+
+.TRANG-LCH-TIM .component .ch[aria-selected="false"],
+.TRANG-LCH-TIM .component .nh-n-ch-wrapper[aria-selected="false"] {
+    background-color: #ffffff;
+    border-color: #ffd9ef;
+    color: #730364;
+}
+
+.TRANG-LCH-TIM .component .ch *,
+.TRANG-LCH-TIM .component .nh-n-ch-wrapper * {
+    transition: color 300ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.TRANG-LCH-TIM .component .ch[aria-selected="true"] *,
+.TRANG-LCH-TIM .component .nh-n-ch-wrapper[aria-selected="true"] * {
+    color: #ffffff;
+}
+
+/* ================================
+   HIỆU ỨNG CHUYỂN TAB
+   EASE OUT - 300MS
+================================ */
+
+.TRANG-LCH-TIM .component .timeline-lch-tim,
+.TRANG-LCH-TIM .component .lch-thng-minh-ha {
+    animation: tabFadeIn 300ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+@keyframes tabFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 430px) {
+    .TRANG-LCH-TIM {
+        min-width: 0;
+    }
+
+    .TRANG-LCH-TIM .thanh-u-trang,
+    .TRANG-LCH-TIM .vng-ni-dung-clip,
+    .TRANG-LCH-TIM .lu-ngun,
+    .TRANG-LCH-TIM .component {
+        width: 100%;
+    }
+
+    .TRANG-LCH-TIM .component .lch-thng-minh-ha {
+        width: 100%;
+    }
+
+    .TRANG-LCH-TIM .component {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+/* ================================
+   NỘI DUNG TỰ GIÃN THEO DỮ LIỆU
+   GIỮ NGUYÊN GIAO DIỆN FIGMA
+================================ */
+
+.TRANG-LCH-TIM {
+    height: auto;
+    min-height: 100vh;
+}
+
+.TRANG-LCH-TIM .vng-ni-dung-clip {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim {
+    height: auto;
+    min-height: 704px;
+    flex: 0 0 auto;
+}
+
+.TRANG-LCH-TIM .component {
+    height: auto;
+    min-height: 0;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .mi-tim-minh-ha {
+    flex: 0 0 76px;
+    min-width: 0;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .frame-2 {
+    overflow: hidden;
+}
+
+.TRANG-LCH-TIM .timeline-lch-tim .s-sinh-lao-BCG,
+.TRANG-LCH-TIM .timeline-lch-tim .ph-ng-b-nh-lao {
+    overflow-wrap: anywhere;
+}
+
+/* Lịch tháng tự co theo chiều rộng màn hình */
+.TRANG-LCH-TIM .component .lch-thng-minh-ha {
+    width: 100%;
+    height: auto;
+    min-height: 395px;
+    overflow: visible;
+}
+
+
+/* Ngày đã tiêm */
+.lt-day.lt-done {
+    background-color: #d9f5dc !important;
+    color: #1c6d1e !important;
+    border: 1px solid #11c317 !important;
+    font-weight: 700;
+}
+
+/* Ngày sắp tới hạn */
+.lt-day.lt-upcoming {
+    background-color: #ffd9ef !important;
+    color: #730364 !important;
+    border: none !important;
+    font-weight: 700;
+}
+
+/* Ngày được chọn */
+.lt-day.lt-selected {
+    outline: 2px solid #730364;
+    outline-offset: 2px;
+}
+
+/* Không sử dụng chấm tròn nữa */
+.lt-day .lt-dot {
+    display: none !important;
+}
+
+/* ================================
+   BỘ LỌC - TRẠNG THÁI ĐƯỢC CHỌN
+================================ */
+
+/* Nút lọc đang được chọn */
+.TRANG-LCH-TIM .cc-trng-thi button[aria-pressed="true"],
+.TRANG-LCH-TIM .cc-trng-thi .active {
+    background-color: #730364 !important;
+    border: 1px solid #730364 !important;
+    color: #ffffff !important;
+}
+
+/* Chữ bên trong nút đang được chọn */
+.TRANG-LCH-TIM .cc-trng-thi button[aria-pressed="true"] *,
+.TRANG-LCH-TIM .cc-trng-thi .active * {
+    color: #ffffff !important;
+}
+
+/* Nút không được chọn */
+.TRANG-LCH-TIM .cc-trng-thi button[aria-pressed="false"] {
+    background-color: #ffffff;
+    border: 1px solid #eedce9;
+    color: #730364;
+}

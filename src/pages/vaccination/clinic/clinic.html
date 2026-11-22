@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Cơ sở tiêm</title>
+</head>
+
+<body>
+    <div class="TRANG-c-s-TIM">
+
+        <header class="iu-hng-chi-tit">
+            <button class="quay-li" type="button" aria-label="Quay lại">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#730364">
+                    <path d="M10,22L0,12L10,2l1.78,1.77L3.55,12l8.23,8.23L10,22Z" />
+                </svg>
+            </button>
+
+            <div class="ba-n-v-ngy">
+                <h1 class="t-n-m-n-h-nh">Cơ sở tiêm</h1>
+            </div>
+        </header>
+
+        <main class="vng-ni-dung-clip">
+            <div class="ni-dung-y">
+
+                <!-- CHỌN KHU VỰC -->
+                <section class="clinic-location-section">
+
+                    <h2 class="clinic-location-title">
+                        Chọn khu vực
+                    </h2>
+
+                    <div class="clinic-location">
+
+                        <!-- TỈNH / THÀNH PHỐ -->
+                        <div class="clinic-location-field">
+                            <label for="clinic-province">
+                                Tỉnh/Thành phố
+                            </label>
+
+                            <select id="clinic-province" class="clinic-location-select">
+                                <option value="">Chọn tỉnh/thành phố</option>
+                            </select>
+                        </div>
+
+                        <!-- PHƯỜNG / XÃ -->
+                        <div class="clinic-location-field">
+                            <label for="clinic-ward">
+                                Phường/Xã
+                            </label>
+
+                            <select id="clinic-ward" class="clinic-location-select" disabled>
+                                <option value="">Chọn phường/xã</option>
+                            </select>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- TÌM KIẾM CƠ SỞ -->
+                <form class="tm-kim" role="search">
+
+                    <div class="search" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path
+                                d="M19.6,21l-6.3-6.3q-0.75,0.6-1.72,0.95T9.5,16q-2.72,0-4.61-1.89Q3,12.23 3,9.5Q3,6.77 4.89,4.89T9.5,3t4.61,1.89T16,9.5q0,1.1-0.35,2.07T14.7,13.3L21,19.6L19.6,21ZM9.5,14q1.88,0 3.19-1.31T14,9.5T12.69,6.31T9.5,5T6.31,6.31T5,9.5t1.31,3.19T9.5,14Z" />
+                        </svg>
+                    </div>
+
+                    <input class="n-i-dung" type="search" name="search"
+                        placeholder="Nhập tên cơ sở, địa chỉ, giờ hoạt động hoặc hotline" aria-label="Tìm kiếm cơ sở">
+
+                </form>
+
+                <!-- DANH SÁCH CƠ SỞ -->
+                <section aria-labelledby="facility-list-title">
+
+                    <div class="tiu-mc">
+                        <h2 class="ti-u" id="facility-list-title">
+                            Danh sách cơ sở
+                        </h2>
+                    </div>
+
+                    <!-- THẺ MẪU -->
+                    <article class="th-thng-tin">
+
+                        <header class="tn-c-s">
+
+                            <div class="biu-tng-c-s" aria-hidden="true">
+                                <div class="hospital">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px"
+                                        width="24px" fill="#730364">
+                                        <path
+                                            d="M10.75,16.75h2.5v-2.5h2.5v-2.5h-2.5V9.25h-2.5v2.5H8.25v2.5h2.5v2.5ZM4.5,20.5V9.25L12,3.62l7.5,5.63V20.5H4.5ZM6,19H18V10L12,5.5L6,10v9Zm6-6.75Z" />
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <h3 class="text-wrapper">
+                                Tên cơ sở tiêm
+                            </h3>
+
+                        </header>
+
+                        <div class="dng-thng-tin">
+                            <div class="nh-n">Địa chỉ</div>
+                            <p class="gi-tr">Địa chỉ cơ sở</p>
+                        </div>
+
+                        <div class="dng-thng-tin">
+                            <div class="nh-n">Giờ hoạt động</div>
+                            <time class="gi-tr">Chưa cập nhật</time>
+                        </div>
+
+                        <div class="dng-thng-tin">
+                            <div class="nh-n">Số Hotline</div>
+                            <a class="gi-tr" href="#">Chưa cập nhật</a>
+                        </div>
+
+                        <button class="xem-chi-tit" type="button">
+                            <span class="vin-hnh-ng" aria-hidden="true"></span>
+                            <span class="nh-n-h-nh-ng">
+                                Xem chi tiết
+                            </span>
+                        </button>
+
+                    </article>
+
+                </section>
+
+            </div>
+        </main>
+
+    </div>
+</body>
+
+</html>

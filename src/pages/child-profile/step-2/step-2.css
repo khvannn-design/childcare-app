@@ -1,0 +1,366 @@
+.PAGE-TRANG-KHI2 {
+    background-color: #ffffff;
+    width: 100%;
+    min-width: 430px;
+    min-height: 932px;
+    position: relative;
+}
+
+.PAGE-TRANG-KHI2 .ellipse {
+    position: absolute;
+    top: 175px;
+    left: 132px;
+    width: 163px;
+    height: 163px;
+    background-color: #ffffff;
+    border-radius: 81.5px;
+    border: 1px solid;
+    border-color: #73036457;
+}
+
+.PAGE-TRANG-KHI2 .group {
+    position: absolute;
+    top: 139px;
+    left: 27px;
+    width: 377px;
+    height: 4px;
+    display: flex;
+    gap: 6px;
+}
+
+.PAGE-TRANG-KHI2 .rectangle {
+    width: 122px;
+    height: 4px;
+    background-color: #730364;
+    border-radius: 50px;
+}
+
+.PAGE-TRANG-KHI2 .div {
+    width: 121px;
+    height: 4px;
+    background-color: #73036433;
+    border-radius: 50px;
+}
+
+.PAGE-TRANG-KHI2 .rectangle-2 {
+    width: 122px;
+    height: 4px;
+    background-color: #73036433;
+    border-radius: 50px;
+}
+
+.PAGE-TRANG-KHI2 .text-wrapper {
+    position: absolute;
+    top: 81px;
+    left: 27px;
+    width: 263px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-TRANG-KHI2 .p {
+    position: absolute;
+    top: 114px;
+    left: 27px;
+    width: 288px;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-TRANG-KHI2 .avatar {
+    position: absolute;
+    top: 183px;
+    left: 140px;
+    width: 147px;
+    height: 147px;
+    background-image: url(./src/assets/images/avatar.png);
+    background-size: cover;
+    background-position: 50% 50%;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+.PAGE-TRANG-KHI2 .mage-exchange-a {
+    position: relative;
+    width: 57.14%;
+    height: 57.14%;
+    top: 21.43%;
+    left: 21.43%;
+}
+
+.PAGE-TRANG-KHI2 .group-2 {
+    position: relative;
+    width: 70.59%;
+    height: 75%;
+    top: 12.5%;
+    left: 14.7%;
+}
+
+.PAGE-TRANG-KHI2 .vector {
+    position: absolute;
+    width: 105.55%;
+    height: 87.59%;
+    top: 12.41%;
+    left: -5.55%;
+}
+
+.PAGE-TRANG-KHI2 .img {
+    position: absolute;
+    width: 105.56%;
+    height: 105.23%;
+    top: -5.23%;
+    left: -5.56%;
+}
+
+.PAGE-TRANG-KHI2 .group-3 {
+    position: absolute !important;
+    top: 440px !important;
+    left: 26px;
+    width: 380px;
+    height: 29px;
+}
+
+.PAGE-TRANG-KHI2 .password-info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 14px;
+    height: 14px;
+
+    border: 2px solid #730364;
+    border-radius: 50%;
+
+    color: #730364;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.PAGE-TRANG-KHI2 .text-wrapper-2 {
+    position: absolute;
+    top: 0;
+    left: 19px;
+    width: 359px;
+    font-family: "Montserrat-Light", Helvetica;
+    font-weight: 300;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-KHI2 .group-4 {
+    position: absolute;
+    width: 4.21%;
+    height: 51.72%;
+    top: 3.45%;
+    left: 0;
+}
+
+.PAGE-TRANG-KHI2 .vector-2 {
+    position: absolute;
+    width: 56.25%;
+    height: 75%;
+    top: 25%;
+    left: 43.75%;
+}
+
+.PAGE-TRANG-KHI2 .vector-3 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.PAGE-TRANG-KHI2 .group-5 {
+    position: absolute !important;
+    top: 480px !important;
+    width: 378px;
+    height: 64px;
+    left: 26px;
+    display: flex;
+    gap: 136px;
+}
+
+.PAGE-TRANG-KHI2 .frame-wrapper {
+    width: 121px;
+    display: flex;
+}
+
+.PAGE-TRANG-KHI2 .frame {
+    border: 1px solid;
+    border-color: #730364;
+    width: 121px;
+    height: 64px;
+    display: flex;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.PAGE-TRANG-KHI2 .text-wrapper-3 {
+    margin-top: 21px;
+    width: 78px;
+    height: 21px;
+    margin-left: 21px;
+    font-family: "Montserrat", Helvetica;
+    font-weight: 500;
+    color: #730364;
+    font-size: 15px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-KHI2 .div-wrapper {
+    background-color: #730364;
+    width: 121px;
+    height: 64px;
+    display: flex;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.PAGE-TRANG-KHI2 .text-wrapper-4 {
+    margin-top: 23px;
+    width: 96px;
+    height: 18px;
+    margin-left: 12px;
+    font-family: "Montserrat", Helvetica;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 15px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+
+.PAGE-TRANG-KHI2 .chi-so-the-trang {
+    position: absolute;
+    top: 342px;
+    left: 24px;
+    width: 378px;
+    height: 171px;
+}
+
+/* Hai nhóm */
+.PAGE-TRANG-KHI2 .group-7,
+.PAGE-TRANG-KHI2 .group-9 {
+    position: absolute;
+    top: 0;
+    width: 165px;
+    height: 80px;
+}
+
+.PAGE-TRANG-KHI2 .group-7 {
+    left: 0;
+}
+
+.PAGE-TRANG-KHI2 .group-9 {
+    left: 190px;
+}
+
+/* Tiêu đề */
+.PAGE-TRANG-KHI2 .text-wrapper-7,
+.PAGE-TRANG-KHI2 .text-wrapper-9 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-size: 15px;
+    font-weight: 600;
+    color: #730364;
+    white-space: nowrap;
+}
+
+/* Hai input tự tạo viền, không cần rectangle */
+.PAGE-TRANG-KHI2 .weight-input,
+.PAGE-TRANG-KHI2 .height-input {
+    position: absolute;
+    top: 28px;
+    left: 0;
+    width: 140px;
+    height: 52px;
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0 15px;
+
+    border: 1px solid #73036457;
+    border-radius: 50px;
+
+    outline: none;
+    box-shadow: none;
+    background: #ffffff;
+
+    color: #730364;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-size: 15px;
+    z-index: 1;
+}
+
+/* Placeholder */
+.PAGE-TRANG-KHI2 .weight-input::placeholder,
+.PAGE-TRANG-KHI2 .height-input::placeholder {
+    color: #73036457;
+    opacity: 1;
+}
+
+/* Khi focus chỉ đổi màu border */
+.PAGE-TRANG-KHI2 .weight-input:focus,
+.PAGE-TRANG-KHI2 .height-input:focus {
+    border-color: #730364;
+}
+
+.PAGE-TRANG-KHI2 .chi-so-the-trang {
+    position: absolute;
+    top: 342px;
+    left: 24px;
+    width: 378px;
+    height: 171px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 75px;
+}
+
+.PAGE-TRANG-KHI2 .group-7,
+.PAGE-TRANG-KHI2 .group-9 {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+
+    flex: 0 0 165px;
+    width: 165px;
+    height: 80px;
+}
+
+/* CÂN NẶNG: viền và chữ tím khi nhập số */
+.PAGE-TRANG-KHI2 .weight-input:focus,
+.PAGE-TRANG-KHI2 .weight-input:not(:placeholder-shown) {
+    border: 1.5px solid #730364 !important;
+    color: #730364 !important;
+}
+
+/* CHIỀU CAO: viền và chữ tím khi nhập số */
+.PAGE-TRANG-KHI2 .height-input:focus,
+.PAGE-TRANG-KHI2 .height-input:not(:placeholder-shown) {
+    border: 1.5px solid #730364 !important;
+    color: #730364 !important;
+}

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Danh sách vắc xin</title>
+
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="TRANG-THNG-TIN">
+
+        <!-- THANH ĐIỀU HƯỚNG -->
+        <header class="iu-hng-chi-tit">
+            <button class="quay-li" type="button" aria-label="Quay lại">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#730364">
+                    <path d="M10,22L0,12L10,2l1.78,1.77L3.55,12l8.23,8.23L10,22Z" />
+                </svg>
+            </button>
+
+            <div class="ba-n-v-ngy">
+                <h1 class="t-n-m-n-h-nh">Danh sách vắc xin</h1>
+            </div>
+        </header>
+
+        <!-- KHU VỰC NỘI DUNG -->
+        <section class="vng-ni-dung-clip" aria-label="Danh sách vắc xin">
+            <div class="ni-dung-y">
+
+                <!-- THANH TÌM KIẾM -->
+                <form class="tm-kim" role="search">
+                    <div class="search" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path
+                                d="M19.6,21l-6.3-6.3q-0.75,0.6-1.72,0.95T9.5,16q-2.72,0-4.61-1.89Q3,12.23 3,9.5Q3,6.77 4.89,4.89T9.5,3t4.61,1.89T16,9.5q0,1.1-0.35,2.07T14.7,13.3L21,19.6L19.6,21ZM9.5,14q1.88,0 3.19-1.31T14,9.5T12.69,6.31T9.5,5T6.31,6.31T5,9.5t1.31,3.19T9.5,14Z" />
+                        </svg>
+                    </div>
+
+                    <label class="n-i-dung" for="vaccine-search">
+                        <span class="sr-only">Tìm kiếm vắc xin</span>
+                        <input id="vaccine-search" class="n-i-dung" type="search" name="search"
+                            placeholder="Tìm tên vắc xin hoặc bệnh cần phòng" autocomplete="off">
+                    </label>
+                </form>
+
+                <!-- BỘ LỌC THEO ĐỘ TUỔI -->
+                <section class="div" aria-labelledby="age-filter-title">
+                    <h2 class="ti-u" id="age-filter-title">Bộ lọc theo độ tuổi</h2>
+
+                    <div class="danh-mc-b-lc" role="group" aria-label="Lọc theo độ tuổi">
+                        <button class="la-chn-b-lc" type="button" aria-pressed="true">
+                            <span class="nh-n-b-l-c">Tất cả</span>
+                        </button>
+
+                        <button class="nh-n-b-l-c-wrapper" type="button" aria-pressed="false">
+                            <span class="text-wrapper">Sơ sinh</span>
+                        </button>
+
+                        <button class="div-wrapper" type="button" aria-pressed="false">
+                            <span class="text-wrapper">6 tuần–6 tháng</span>
+                        </button>
+
+                        <button class="la-chn-b-lc-2" type="button" aria-pressed="false">
+                            <span class="nh-n-b-l-c-2">9–12 tháng</span>
+                        </button>
+
+                        <button class="nh-n-b-l-c-wrapper" type="button" aria-pressed="false">
+                            <span class="text-wrapper">18–36 tháng</span>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- THÔNG TIN THAM KHẢO -->
+                <aside class="lu-d-liu" aria-label="Thông tin tham khảo">
+                    <div class="info" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                            fill="#730364">
+                            <path
+                                d="M10.53,13.79q0.22-0.21 0.22-0.53t-0.21-0.54T10,12.5T9.47,12.71T9.25,13.25t0.21,0.54T10,14t0.54-0.21ZM9.25,11h1.5V6H9.25v5Zm0.76,7Q8.35,18 6.9,17.38T4.34,15.66T2.63,13.11T2,9.99T2.63,6.89T4.34,4.34T6.89,2.63T10.01,2t3.11,0.63t2.54,1.72t1.72,2.55T18,9.99T17.38,13.1t-1.72,2.55t-2.55,1.72T10.01,18ZM10,16.5q2.71,0 4.6-1.9T16.5,10T14.6,5.4T10,3.5T5.4,5.4T3.5,10t1.9,4.6T10,16.5ZM10,10Z" />
+                        </svg>
+                    </div>
+
+                    <p class="p">Thông tin tham khảo, cần xác nhận với cơ sở y tế</p>
+                </aside>
+
+                <!-- DANH SÁCH VẮC XIN -->
+                <section class="tiu-mc" aria-labelledby="vaccine-age-title">
+
+                    <div class="div">
+
+                        <!-- ĐỘ TUỔI: SƠ SINH -->
+                        <section class="div-2" aria-labelledby="newborn-title">
+                            <h3 class="text-wrapper-2" id="newborn-title">Sơ sinh</h3>
+
+                            <article class="div-3">
+                                <h4 class="text-wrapper-3">Viêm gan B</h4>
+                                <p class="text-wrapper-4">
+                                    Phòng: viêm gan B.<br>
+                                    Tuổi: liều sơ sinh trong 24 giờ đầu; 3 liều cơ bản từ đủ 2 tháng, cách nhau ≥1
+                                    tháng.
+                                </p>
+                            </article>
+
+                            <article class="div-3">
+                                <h4 class="text-wrapper-3">BCG</h4>
+                                <p class="text-wrapper-4">
+                                    Phòng: lao, đặc biệt lao nặng ở trẻ.<br>
+                                    Tuổi: trong 1 tháng sau sinh.
+                                </p>
+                            </article>
+                        </section>
+
+                        <!-- ĐỘ TUỔI: 6 TUẦN–6 THÁNG -->
+                        <section class="div-2" aria-labelledby="six-weeks-title">
+                            <h3 class="text-wrapper-2" id="six-weeks-title">Từ 6 tuần–6 tháng</h3>
+
+                            <article class="div-3">
+                                <h4 class="text-wrapper-3">6 trong 1 · ví dụ Infanrix hexa</h4>
+                                <p class="text-wrapper-4">
+                                    Phòng: bạch hầu, ho gà, uốn ván, bại liệt, Hib, viêm gan B.<br>
+                                    Tuổi: từ 6 tuần.
+                                </p>
+                            </article>
+
+                            <article class="div-3">
+                                <h4 class="text-wrapper-3">Rota · lịch TCMR</h4>
+                                <p class="text-wrapper-4">
+                                    Phòng: tiêu chảy do rotavirus.<br>
+                                    Tuổi: liều 1 đủ 2 tháng; liều 2 sau ≥1 tháng, hoàn tất trước đủ 6 tháng nếu trễ.
+                                </p>
+                            </article>
+
+                            <article class="div-3">
+                                <h4 class="text-wrapper-3">IPV · lịch TCMR</h4>
+                                <p class="text-wrapper-4">
+                                    Phòng: bại liệt.<br>
+                                    Tuổi: đủ 5 và 9 tháng.
+                                </p>
+                            </article>
+                        </section>
+
+                        <!-- ĐỘ TUỔI: 9–12 THÁNG -->
+                        <section class="div-2" aria-labelledby="nine-months-title">
+                            <h3 class="text-wrapper-2" id="nine-months-title">9–12 tháng</h3>
+
+                            <article class="div-3">
+                                <h4 class="text-wrapper-3">Sởi</h4>
+                                <p class="text-wrapper-4">
+                                    Phòng: sởi.<br>
+                                    Tuổi: lần 1 đủ 9 tháng; nhắc lúc 18 tháng.
+                                </p>
+                            </article>
+
+                            <article class="div-3">
+                                <h4 class="text-wrapper-3">Viêm não Nhật Bản · lịch TCMR</h4>
+                                <p class="text-wrapper-4">
+                                    Phòng: viêm não Nhật Bản.<br>
+                                    Tuổi: lần 1 đủ 12 tháng; lần 2 sau 1–2 tuần; lần 3 sau lần 1 một năm (khoảng 24
+                                    tháng).
+                                </p>
+                            </article>
+                        </section>
+
+                        <!-- ĐỘ TUỔI: 18–36 THÁNG -->
+                        <section class="div-2" aria-labelledby="booster-title">
+                            <h3 class="text-wrapper-2" id="booster-title">18–36 tháng · mũi nhắc</h3>
+
+                            <article class="div-3">
+                                <h4 class="text-wrapper-3">Sởi–rubella (MR)</h4>
+                                <p class="text-wrapper-4">
+                                    Phòng: sởi, rubella.<br>
+                                    Tuổi: đủ 18 tháng.
+                                </p>
+                            </article>
+
+                            <article class="div-3">
+                                <h4 class="text-wrapper-3">DPT nhắc</h4>
+                                <p class="text-wrapper-4">
+                                    Phòng: bạch hầu, ho gà, uốn ván.<br>
+                                    Tuổi: đủ 18 tháng, sau loạt cơ bản.
+                                </p>
+                            </article>
+                        </section>
+
+                    </div>
+                </section>
+
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

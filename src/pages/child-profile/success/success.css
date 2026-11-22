@@ -1,0 +1,237 @@
+.PAGE-PROFILE1 {
+    background-color: #730364;
+    width: 100%;
+    min-width: 430px;
+    min-height: 932px;
+    display: flex;
+    flex-direction: column;
+}
+
+.PAGE-PROFILE1 .group {
+    z-index: 1;
+    margin-left: 50px;
+    width: 332px;
+    margin-top: 344px;
+    display: flex;
+}
+
+.PAGE-PROFILE1 .text-wrapper {
+    width: 330px;
+    height: 30px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 25px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-PROFILE1 .thnh-cng {
+    z-index: 2;
+    margin-left: 175px;
+    width: 79px;
+    height: 79px;
+    margin-top: 52px;
+}
+
+.PAGE-PROFILE1 .gemini-generated {
+    z-index: 3;
+    margin-left: 99px;
+    width: 63px;
+    height: 63px;
+    margin-top: 344px;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.PAGE-PROFILE1 .div-wrapper {
+    position: fixed;
+    top: 868px;
+    left: 164px;
+    width: 170px;
+    height: 23px;
+    z-index: 4;
+    display: flex;
+}
+
+.PAGE-PROFILE1 .div {
+    width: 168px;
+    height: 23px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+/* Original style.css rules are injected below. */
+
+.PAGE-PROFILE1 {
+    background-color: #730364;
+    width: 100%;
+    min-width: 430px;
+    min-height: 932px;
+    display: flex;
+    flex-direction: column;
+}
+
+.PAGE-PROFILE1 .group {
+    z-index: 1;
+    margin-left: 50px;
+    width: 332px;
+    margin-top: 344px;
+    display: flex;
+}
+
+.PAGE-PROFILE1 .text-wrapper {
+    width: 330px;
+    height: 60px;
+    margin: 0;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 25px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: 1.28;
+}
+
+.PAGE-PROFILE1 .thnh-cng {
+    z-index: 2;
+    margin-left: 175px;
+    width: 79px;
+    height: 79px;
+    margin-top: 42px;
+    display: block;
+}
+
+.PAGE-PROFILE1 .gemini-generated {
+    z-index: 3;
+    margin-left: 99px;
+    width: 63px;
+    height: 63px;
+    margin-top: 344px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    display: block;
+}
+
+.PAGE-PROFILE1 .div-wrapper {
+    position: fixed;
+    top: 868px;
+    left: 164px;
+    width: 170px;
+    height: 23px;
+    z-index: 4;
+    display: flex;
+}
+
+.PAGE-PROFILE1 .div {
+    width: 168px;
+    height: 23px;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+@media (max-width: 430px) {
+    .PAGE-PROFILE1 {
+        min-width: 0;
+        overflow-x: hidden;
+    }
+
+    .PAGE-PROFILE1 .group {
+        margin-left: 50px;
+    }
+
+    .PAGE-PROFILE1 .text-wrapper {
+        color: #ffffff;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+.PAGE-PROFILE1 .text-wrapper2 {
+    color: #ffffff;
+    transform: translate(38%, -42px);
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.PAGE-PROFILE1 .thnh-cng {
+    width: 100px;
+    height: 100px;
+    overflow: visible;
+}
+
+/* Vòng tròn */
+.PAGE-PROFILE1 .success-circle {
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 5;
+    stroke-linecap: round;
+
+    stroke-dasharray: 276.46;
+    stroke-dashoffset: -276.46;
+
+    transform: rotate(-90deg);
+    transform-origin: 50% 50%;
+
+    animation: drawCircle 1s ease forwards;
+}
+
+/* Dấu tick */
+.PAGE-PROFILE1 .success-check {
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    stroke-dasharray: 75;
+    stroke-dashoffset: 75;
+
+    animation: drawCheck 0.8s ease 1s forwards;
+}
+
+/* Hiệu ứng vẽ vòng tròn */
+@keyframes drawCircle {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+/* Hiệu ứng vẽ dấu tick */
+@keyframes drawCheck {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+/* Trang khởi tạo rời đi */
+.PAGE-PROFILE1.success-exit {
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+/* Profile chuẩn bị xuất hiện */
+.profile-enter {
+    opacity: 0;
+    transform: translateY(12px);
+}
+
+/* Profile xuất hiện */
+.profile-enter-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}

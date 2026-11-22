@@ -1,0 +1,1122 @@
+/* ========================================
+   TRANG CƠ SỞ TIÊM
+======================================== */
+
+.TRANG-c-s-TIM {
+    background-color: #ffffff;
+    overflow-y: scroll;
+    width: 100%;
+    min-width: 430px;
+    min-height: 1073px;
+    display: flex;
+    flex-direction: column;
+}
+
+.TRANG-c-s-TIM::-webkit-scrollbar {
+    width: 0;
+    display: none;
+}
+
+/* ========================================
+   THANH ĐIỀU HƯỚNG
+======================================== */
+
+.TRANG-c-s-TIM .iu-hng-chi-tit {
+    display: flex;
+    width: 354px;
+    height: 48px;
+    position: relative;
+    margin-top: 20px;
+    align-items: center;
+    gap: 12px;
+}
+
+.TRANG-c-s-TIM .quay-li {
+    position: relative;
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    padding: 0;
+    border: 0;
+    border-radius: 50px;
+    overflow: hidden;
+    transform: translateX(20px);
+    background: transparent;
+    cursor: pointer;
+}
+
+.TRANG-c-s-TIM .quay-li:focus-visible,
+.TRANG-c-s-TIM .xem-chi-tit:focus-visible {
+    outline: 2px solid #4a90e2;
+    outline-offset: 2px;
+}
+
+.TRANG-c-s-TIM .mi-tn-quay-li {
+    position: absolute;
+    top: 17px;
+    left: 17px;
+    width: 14px;
+    height: 14px;
+}
+
+.TRANG-c-s-TIM .ba-n-v-ngy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    position: relative;
+    flex: 1;
+}
+
+.TRANG-c-s-TIM .t-n-m-n-h-nh {
+    position: relative;
+    align-self: stretch;
+    margin: -1px 0 0;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+/* ========================================
+   KHU VỰC NỘI DUNG
+======================================== */
+
+.TRANG-c-s-TIM .vng-ni-dung-clip {
+    display: flex;
+    width: 430px;
+    height: 953px;
+    position: relative;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow-y: scroll;
+}
+
+.TRANG-c-s-TIM .ni-dung-y {
+    display: flex;
+    flex-direction: column;
+    height: 953px;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 8px 16px 24px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    overflow-y: scroll;
+}
+
+.TRANG-c-s-TIM .vng-ni-dung-clip::-webkit-scrollbar,
+.TRANG-c-s-TIM .ni-dung-y::-webkit-scrollbar {
+    width: 0;
+    display: none;
+}
+
+/* ========================================
+   THANH TÌM KIẾM
+======================================== */
+
+.TRANG-c-s-TIM .tm-kim {
+    display: flex;
+    min-height: 50px;
+    align-items: center;
+    gap: 10px;
+    padding: 14px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #fffcfe;
+    border-radius: 50px;
+    overflow: hidden;
+    border: 1px solid #eedce9;
+    transform: translateY(-10px);
+}
+
+.TRANG-c-s-TIM .search {
+    position: relative;
+    width: 18px;
+    height: 18px;
+    flex: 0 0 auto;
+}
+
+.TRANG-c-s-TIM .vector {
+    width: 87.5%;
+    height: 87.5%;
+    position: absolute;
+    top: 12.5%;
+    left: 12.5%;
+}
+
+.TRANG-c-s-TIM .n-i-dung {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    appearance: none;
+    background: transparent;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 18.6px;
+}
+
+.TRANG-c-s-TIM .n-i-dung::placeholder {
+    color: #8a617f;
+    opacity: 1;
+}
+
+/* Nút Xóa trong ô tìm kiếm Chrome */
+.TRANG-c-s-TIM .n-i-dung::-webkit-search-cancel-button {
+    cursor: pointer;
+    -webkit-appearance: none;
+    appearance: none;
+
+    height: 14px;
+    width: 14px;
+
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23730364' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* ========================================
+   SƠ ĐỒ CƠ SỞ MINH HỌA
+======================================== */
+
+.TRANG-c-s-TIM .s-c-s-minh-ha {
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    height: 148px;
+    margin: 0;
+    background-color: #fff0f9;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #eedce9;
+}
+
+.TRANG-c-s-TIM .khu-vc-minh-ha {
+    position: absolute;
+    top: 14px;
+    left: 20px;
+    width: 110px;
+    height: 54px;
+    background-color: #ffd9ef;
+    border-radius: 12px;
+}
+
+.TRANG-c-s-TIM .div {
+    position: absolute;
+    top: 83px;
+    left: 239px;
+    width: 140px;
+    height: 50px;
+    background-color: #ffd9ef;
+    border-radius: 12px;
+}
+
+.TRANG-c-s-TIM .ng-s {
+    position: absolute;
+    top: -23px;
+    left: 119px;
+    width: 20px;
+    height: 200px;
+    background-color: #ffffff;
+    transform: rotate(20deg);
+}
+
+.TRANG-c-s-TIM .ng-s-2 {
+    position: absolute;
+    top: 44px;
+    left: -1px;
+    width: 398px;
+    height: 16px;
+    background-color: #ffffff;
+    transform: rotate(-8deg);
+}
+
+/* VỊ TRÍ CƠ SỞ A */
+
+.TRANG-c-s-TIM .im-c-s {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px;
+    position: absolute;
+    top: 27px;
+    left: 74px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.TRANG-c-s-TIM .map-pin {
+    position: relative;
+    width: 19px;
+    height: 19px;
+}
+
+.TRANG-c-s-TIM .img {
+    position: absolute;
+    width: 83.33%;
+    height: 91.67%;
+    top: 8.33%;
+    left: 16.67%;
+}
+
+.TRANG-c-s-TIM .c-s {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+/* VỊ TRÍ CƠ SỞ B */
+
+.TRANG-c-s-TIM .im-c-s-2 {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px;
+    position: absolute;
+    top: 81px;
+    left: 273px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* CHÚ THÍCH SƠ ĐỒ */
+
+.TRANG-c-s-TIM .ch-th-ch-s {
+    position: absolute;
+    top: 124px;
+    left: 12px;
+    margin: 0;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #8a617f;
+    font-size: 10px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+/* ========================================
+   TIÊU ĐỀ DANH SÁCH CƠ SỞ
+======================================== */
+
+.TRANG-c-s-TIM .tiu-mc {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    text-align: left;
+}
+
+.TRANG-c-s-TIM .ti-u {
+    position: relative;
+    width: fit-content;
+    margin: -1px 0 0;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    text-align: left;
+}
+
+/* ========================================
+   THẺ THÔNG TIN CƠ SỞ
+======================================== */
+
+.TRANG-c-s-TIM .th-thng-tin {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid #eedce9;
+    transform: translateY(15px);
+}
+
+/* TIÊU ĐỀ CƠ SỞ */
+
+.TRANG-c-s-TIM .tn-c-s {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.TRANG-c-s-TIM .biu-tng-c-s {
+    display: flex;
+    flex-direction: column;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #ffd9ef;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.TRANG-c-s-TIM .hospital {
+    position: relative;
+    width: 22px;
+    height: 22px;
+    transform: translate(-1px, -2px);
+}
+
+.TRANG-c-s-TIM .vector-2 {
+    width: 91.67%;
+    height: 87.5%;
+    position: absolute;
+    top: 12.5%;
+    left: 8.33%;
+}
+
+.TRANG-c-s-TIM .text-wrapper {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 24.8px;
+}
+
+/* CÁC DÒNG THÔNG TIN */
+
+.TRANG-c-s-TIM .dng-thng-tin {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.TRANG-c-s-TIM .nh-n {
+    position: relative;
+    width: 124px;
+    flex: 0 0 124px;
+    margin-top: -1px;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #8a617f;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 18.6px;
+}
+
+.TRANG-c-s-TIM .gi-tr {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    margin-top: -1px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: 20.1px;
+}
+
+.TRANG-c-s-TIM a.gi-tr {
+    text-decoration: none;
+}
+
+/* ========================================
+   NÚT XEM CHI TIẾT
+======================================== */
+
+.TRANG-c-s-TIM .xem-chi-tit {
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    height: 52px;
+    padding: 0;
+    border: 0;
+    background-color: #730364;
+    border-radius: 26px;
+    cursor: pointer;
+}
+
+.TRANG-c-s-TIM .vin-hnh-ng {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border-radius: 50px;
+    border: 1px solid #730364;
+    pointer-events: none;
+}
+
+.TRANG-c-s-TIM .nh-n-h-nh-ng {
+    position: absolute;
+    width: 90%;
+    top: 17px;
+    left: 5%;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    pointer-events: none;
+}
+
+/* TẠO KHOẢNG CÁCH GIỮA CÁC THẺ CƠ SỞ TIÊM */
+.TRANG-c-s-TIM article.th-thng-tin+article.th-thng-tin {
+    margin-top: 16px;
+}
+
+/* Ô TÌM KIẾM KHI ĐƯỢC CHỌN */
+.TRANG-c-s-TIM .tm-kim:focus-within {
+    border: 1.5px solid #730364;
+    transition: border 0.2s ease;
+}
+
+/* BỎ VIỀN MẶC ĐỊNH CỦA INPUT */
+.TRANG-c-s-TIM .n-i-dung:focus {
+    outline: none;
+}
+
+
+/* BẢN ĐỒ LEAFLET */
+.TRANG-c-s-TIM .s-c-s-minh-ha {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    min-height: 260px;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #f5f0f5;
+    border: 1px solid #eedce9;
+}
+
+.TRANG-c-s-TIM .clinic-map {
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* NÚT ĐỊNH VỊ */
+.TRANG-c-s-TIM .nut-dinh-vi {
+    position: absolute;
+    z-index: 500;
+    right: 12px;
+    bottom: 42px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border: 1px solid #eedce9;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+}
+
+.TRANG-c-s-TIM .nut-dinh-vi:active {
+    transform: scale(0.95);
+}
+
+.TRANG-c-s-TIM .nut-dinh-vi:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+/* CHÚ THÍCH BẢN ĐỒ */
+.TRANG-c-s-TIM .s-c-s-minh-ha .ch-th-ch-s {
+    position: absolute;
+    z-index: 500;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 7px 10px;
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 10px;
+    text-align: center;
+}
+
+/* POPUP LEAFLET */
+.TRANG-c-s-TIM .leaflet-popup-content {
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    min-width: 180px;
+}
+
+.TRANG-c-s-TIM .leaflet-popup-content strong {
+    color: #730364;
+    font-size: 13px;
+}
+
+.TRANG-c-s-TIM .leaflet-popup-content a {
+    color: #730364;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* SỬA KHUNG BẢN ĐỒ LEAFLET */
+.TRANG-c-s-TIM .s-c-s-minh-ha {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 260px !important;
+    min-height: 260px;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #e8e8e8;
+}
+
+.TRANG-c-s-TIM #clinic-map {
+    position: absolute;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: 1;
+}
+
+.TRANG-c-s-TIM .s-c-s-minh-ha .ch-th-ch-s {
+    position: absolute;
+    z-index: 500;
+    bottom: 0;
+    left: 0;
+    margin: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, .9);
+    text-align: center;
+}
+
+/* ========================================
+   FIX DANH SÁCH CƠ SỞ ĐỘNG
+======================================== */
+
+.TRANG-c-s-TIM .ni-dung-y section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.TRANG-c-s-TIM article.th-thng-tin {
+    margin-top: 0 !important;
+    transform: none !important;
+    flex: 0 0 auto;
+}
+
+.TRANG-c-s-TIM .tn-c-s {
+    flex-wrap: wrap;
+}
+
+.TRANG-c-s-TIM .clinic-distance {
+    width: 100%;
+    margin: 0;
+    color: #8a617f;
+    font-family: "Montserrat-SemiBold", Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.TRANG-c-s-TIM .clinic-list-message {
+    width: 100%;
+    margin: 0;
+    padding: 14px;
+    color: #8a617f;
+    background: #fff7fc;
+    border: 1px solid #eedce9;
+    border-radius: 14px;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   MARKER CƠ SỞ TIÊM
+======================================== */
+
+.clinic-marker-wrapper {
+    background: transparent;
+    border: 0;
+}
+
+.clinic-marker {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    background: #730364;
+    border: 3px solid #ffffff;
+    border-radius: 50% 50% 50% 0;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.25);
+    transform: rotate(-45deg);
+}
+
+.clinic-marker span {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    transform: rotate(45deg);
+}
+
+/* ========================================
+   POPUP TRÊN BẢN ĐỒ
+======================================== */
+
+.TRANG-c-s-TIM .leaflet-popup-content-wrapper {
+    border-radius: 14px;
+}
+
+.TRANG-c-s-TIM .leaflet-popup-content {
+    min-width: 190px;
+    margin: 12px 14px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.TRANG-c-s-TIM .clinic-popup strong {
+    display: block;
+    margin-bottom: 7px;
+    color: #730364;
+    font-size: 13px;
+}
+
+.TRANG-c-s-TIM .clinic-popup p {
+    margin: 4px 0;
+}
+
+.TRANG-c-s-TIM .clinic-popup a {
+    color: #730364;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+
+/* ========================================
+   CHỌN KHU VỰC - 2 Ô CHIA ĐỀU CHIỀU RỘNG
+======================================== */
+
+.TRANG-c-s-TIM .clinic-location-section {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    width: 100%;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+}
+
+.TRANG-c-s-TIM .clinic-location-title {
+    margin: 0;
+    color: #730364;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 22px;
+}
+
+/* Chia thành 2 cột bằng nhau */
+.TRANG-c-s-TIM .clinic-location {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: end;
+    gap: 12px;
+    width: 100%;
+    min-height: auto;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-sizing: border-box;
+    transform: translateY(-5px);
+}
+
+.TRANG-c-s-TIM .clinic-location-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    width: 100%;
+}
+
+.TRANG-c-s-TIM .clinic-location-field label {
+    color: #730364;
+    font-family: "Montserrat-SemiBold", Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    white-space: nowrap;
+}
+
+/* Hai ô chọn */
+.TRANG-c-s-TIM .clinic-location-select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 45px;
+    padding: 0 40px 0 12px;
+    border: 1px solid #eedce9;
+    border-radius: 50px;
+    outline: none;
+    background-color: #fffcfe;
+    color: #730364;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 12px;
+    line-height: normal;
+    box-sizing: border-box;
+    cursor: pointer;
+
+    appearance: none !important;
+    -webkit-appearance: none !important;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23730364' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") !important;
+
+    background-repeat: no-repeat !important;
+    background-position: right 15px center !important;
+    background-size: 14px !important;
+}
+
+/* Hiệu ứng khi nhấn chọn */
+.TRANG-c-s-TIM .clinic-location-select:focus {
+    border-color: #730364;
+    box-shadow: 0 0 0 2px rgba(115, 3, 100, 0.08);
+}
+
+/* Khi chưa chọn tỉnh/thành phố */
+.TRANG-c-s-TIM .clinic-location-select:disabled {
+    background-color: #f5f0f4;
+    color: #b9aab6;
+    cursor: not-allowed;
+}
+
+/* ẨN CÁC THÀNH PHẦN ĐỊNH VỊ GPS CŨ */
+
+.TRANG-c-s-TIM .clinic-location-icon,
+.TRANG-c-s-TIM .clinic-location .nut-dinh-vi {
+    display: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 380px) {
+    .TRANG-c-s-TIM .clinic-location {
+        gap: 5px;
+        grid-template-columns: 1fr 1fr 1.1fr;
+    }
+
+    .TRANG-c-s-TIM .clinic-location-select,
+    .TRANG-c-s-TIM .clinic-location .clinic-address-input {
+        padding: 0 5px;
+        font-size: 10px;
+    }
+
+    .TRANG-c-s-TIM .clinic-location-field label {
+        font-size: 10px;
+    }
+}
+
+/* Danh sách xổ xuống */
+.TRANG-c-s-TIM .clinic-location-select option {
+    background-color: #fffcfe;
+    color: #730364;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 13px;
+    padding: 10px;
+}
+
+/* Mục đang được chọn */
+.TRANG-c-s-TIM .clinic-location-select option:checked {
+    background-color: #f3e3f0;
+    color: #730364;
+}
+
+/* Mục bị vô hiệu hóa */
+.TRANG-c-s-TIM .clinic-location-select option:disabled {
+    color: #b9aab6;
+}
+
+
+/* ========================================
+   CUSTOM DROPDOWN - BABYCARE
+======================================== */
+
+/* Ẩn select gốc nhưng vẫn giữ để JS sử dụng */
+.TRANG-c-s-TIM .custom-select-native {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+}
+
+/* Khung dropdown */
+.TRANG-c-s-TIM .custom-select {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    min-width: 0;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+}
+
+/* Khi mở dropdown */
+.TRANG-c-s-TIM .custom-select.is-open {
+    z-index: 1000;
+}
+
+/* Nút hiển thị lựa chọn */
+.TRANG-c-s-TIM .custom-select-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    height: 45px;
+    padding: 0 14px;
+    border: 1px solid #eedce9;
+    border-radius: 50px;
+    outline: none;
+    background: #fffcfe;
+    color: #730364;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 12px;
+    text-align: left;
+    cursor: pointer;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.TRANG-c-s-TIM .custom-select-trigger:hover {
+    border-color: #c98abd;
+    background-color: #fff8fd;
+}
+
+.TRANG-c-s-TIM .custom-select-trigger:focus-visible {
+    border-color: #730364;
+    box-shadow: 0 0 0 3px rgba(115, 3, 100, 0.1);
+}
+
+/* Nội dung trong nút */
+.TRANG-c-s-TIM .custom-select-label {
+    display: block;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Mũi tên */
+.TRANG-c-s-TIM .custom-select-arrow {
+    position: relative;
+    width: 9px;
+    height: 9px;
+    flex: 0 0 9px;
+    margin: -5px 3px 0 0;
+    border-right: 2px solid #730364;
+    border-bottom: 2px solid #730364;
+    transform: rotate(45deg);
+    transition: transform 0.2s ease;
+}
+
+.TRANG-c-s-TIM .custom-select.is-open .custom-select-arrow {
+    margin-top: 5px;
+    transform: rotate(225deg);
+}
+
+/* Danh sách xổ xuống */
+.TRANG-c-s-TIM .custom-select-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 100%;
+    max-height: 250px;
+    padding: 6px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    border: 1px solid #eedce9;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(83, 26, 75, 0.14);
+    box-sizing: border-box;
+    z-index: 1001;
+    animation: clinicDropdownOpen 0.18s ease;
+}
+
+/* Ẩn danh sách */
+.TRANG-c-s-TIM .custom-select-menu[hidden] {
+    display: none !important;
+}
+
+/* Hiệu ứng mở */
+@keyframes clinicDropdownOpen {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Từng lựa chọn */
+.TRANG-c-s-TIM .custom-select-option {
+    display: block;
+    width: 100%;
+    min-height: 38px;
+    padding: 9px 12px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: #65445f;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: left;
+    cursor: pointer;
+    transition:
+        background-color 0.15s ease,
+        color 0.15s ease;
+}
+
+/* Khi rê chuột */
+.TRANG-c-s-TIM .custom-select-option:hover {
+    background: #fff0f9;
+    color: #730364;
+}
+
+/* Mục đang được chọn */
+.TRANG-c-s-TIM .custom-select-option.is-selected {
+    background: #f5e5f2;
+    color: #730364;
+    font-family: "Montserrat-SemiBold", Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+/* Thanh cuộn */
+.TRANG-c-s-TIM .custom-select-menu::-webkit-scrollbar {
+    width: 6px;
+}
+
+.TRANG-c-s-TIM .custom-select-menu::-webkit-scrollbar-track {
+    margin: 8px 0;
+    background: #fff7fc;
+    border-radius: 10px;
+}
+
+.TRANG-c-s-TIM .custom-select-menu::-webkit-scrollbar-thumb {
+    background: #d9b5d1;
+    border-radius: 10px;
+}
+
+.TRANG-c-s-TIM .custom-select-menu::-webkit-scrollbar-thumb:hover {
+    background: #a96a9d;
+}
+
+/* Khi bị vô hiệu hóa */
+.TRANG-c-s-TIM .custom-select.is-disabled .custom-select-trigger {
+    background: #f5f0f4;
+    color: #b9aab6;
+    cursor: not-allowed;
+    border-color: #eadfe7;
+    box-shadow: none;
+}
+
+.TRANG-c-s-TIM .custom-select.is-disabled .custom-select-arrow {
+    border-color: #b9aab6;
+}
+
+/* Responsive */
+@media (max-width: 380px) {
+    .TRANG-c-s-TIM .clinic-location {
+        grid-template-columns: 1fr 1fr;
+        gap: 7px;
+    }
+
+    .TRANG-c-s-TIM .custom-select-trigger {
+        padding: 0 9px;
+        font-size: 10px;
+    }
+
+    .TRANG-c-s-TIM .custom-select-option {
+        font-size: 11px;
+    }
+}
+
+/* FIX DROPDOWN BỊ CÁC LỚP KHÁC CHE */
+
+.TRANG-c-s-TIM,
+.TRANG-c-s-TIM .clinic-location-section,
+.TRANG-c-s-TIM .clinic-location {
+    overflow: visible !important;
+}
+
+.TRANG-c-s-TIM .clinic-location-section {
+    position: relative;
+    z-index: 100;
+}
+
+.TRANG-c-s-TIM .clinic-location {
+    position: relative;
+    z-index: 100;
+}
+
+.TRANG-c-s-TIM .custom-select {
+    position: relative;
+    z-index: 101;
+}
+
+.TRANG-c-s-TIM .custom-select.is-open {
+    z-index: 99999 !important;
+}
+
+.TRANG-c-s-TIM .custom-select-menu {
+    position: absolute !important;
+    z-index: 999999 !important;
+}

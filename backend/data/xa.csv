@@ -1,0 +1,3322 @@
+﻿ma_xa,ten,loai,ma_tinh,ten_tinh,ma_buu_chinh
+4,Phường Ba Đình,Phường,1,Thành phố Hà Nội,11120
+8,Phường Ngọc Hà,Phường,1,Thành phố Hà Nội,11119
+25,Phường Giảng Võ,Phường,1,Thành phố Hà Nội,11110
+70,Phường Hoàn Kiếm,Phường,1,Thành phố Hà Nội,11024
+82,Phường Cửa Nam,Phường,1,Thành phố Hà Nội,11018
+91,Phường Phú Thượng,Phường,1,Thành phố Hà Nội,11210
+97,Phường Hồng Hà,Phường,1,Thành phố Hà Nội,11025
+103,Phường Tây Hồ,Phường,1,Thành phố Hà Nội,11214
+118,Phường Bồ Đề,Phường,1,Thành phố Hà Nội,11813
+127,Phường Việt Hưng,Phường,1,Thành phố Hà Nội,11806
+136,Phường Phúc Lợi,Phường,1,Thành phố Hà Nội,11817
+145,Phường Long Biên,Phường,1,Thành phố Hà Nội,11814
+160,Phường Nghĩa Đô,Phường,1,Thành phố Hà Nội,11307
+166,Phường Cầu Giấy,Phường,1,Thành phố Hà Nội,11314
+175,Phường Yên Hòa,Phường,1,Thành phố Hà Nội,11312
+190,Phường Ô Chợ Dừa,Phường,1,Thành phố Hà Nội,11511
+199,Phường Láng,Phường,1,Thành phố Hà Nội,11528
+226,Phường Văn Miếu - Quốc Tử Giám,Phường,1,Thành phố Hà Nội,11508
+229,Phường Kim Liên,Phường,1,Thành phố Hà Nội,11520
+235,Phường Đống Đa,Phường,1,Thành phố Hà Nội,11527
+256,Phường Hai Bà Trưng,Phường,1,Thành phố Hà Nội,11626
+283,Phường Vĩnh Tuy,Phường,1,Thành phố Hà Nội,11622
+292,Phường Bạch Mai,Phường,1,Thành phố Hà Nội,11618
+301,Phường Vĩnh Hưng,Phường,1,Thành phố Hà Nội,11712
+316,Phường Định Công,Phường,1,Thành phố Hà Nội,11717
+322,Phường Tương Mai,Phường,1,Thành phố Hà Nội,11715
+328,Phường Lĩnh Nam,Phường,1,Thành phố Hà Nội,11709
+331,Phường Hoàng Mai,Phường,1,Thành phố Hà Nội,11720
+337,Phường Hoàng Liệt,Phường,1,Thành phố Hà Nội,11719
+340,Phường Yên Sở,Phường,1,Thành phố Hà Nội,11707
+352,Phường Phương Liệt,Phường,1,Thành phố Hà Nội,11412
+364,Phường Khương Đình,Phường,1,Thành phố Hà Nội,11410
+367,Phường Thanh Xuân,Phường,1,Thành phố Hà Nội,11417
+376,Xã Sóc Sơn,Xã,1,Thành phố Hà Nội,12206
+382,Xã Kim Anh,Xã,1,Thành phố Hà Nội,12234
+385,Xã Trung Giã,Xã,1,Thành phố Hà Nội,12210
+430,Xã Đa Phúc,Xã,1,Thành phố Hà Nội,12232
+433,Xã Nội Bài,Xã,1,Thành phố Hà Nội,12233
+454,Xã Đông Anh,Xã,1,Thành phố Hà Nội,12306
+466,Xã Phúc Thịnh,Xã,1,Thành phố Hà Nội,12331
+475,Xã Thư Lâm,Xã,1,Thành phố Hà Nội,12330
+493,Xã Thiên Lộc,Xã,1,Thành phố Hà Nội,12332
+508,Xã Vĩnh Thanh,Xã,1,Thành phố Hà Nội,12333
+541,Xã Phù Đổng,Xã,1,Thành phố Hà Nội,12413
+562,Xã Thuận An,Xã,1,Thành phố Hà Nội,12429
+565,Xã Gia Lâm,Xã,1,Thành phố Hà Nội,12428
+577,Xã Bát Tràng,Xã,1,Thành phố Hà Nội,12423
+592,Phường Từ Liêm,Phường,1,Thành phố Hà Nội,12016
+598,Phường Thượng Cát,Phường,1,Thành phố Hà Nội,11912
+602,Phường Đông Ngạc,Phường,1,Thành phố Hà Nội,11909
+611,Phường Xuân Đỉnh,Phường,1,Thành phố Hà Nội,11908
+613,Phường Tây Tựu,Phường,1,Thành phố Hà Nội,11914
+619,Phường Phú Diễn,Phường,1,Thành phố Hà Nội,11916
+622,Phường Xuân Phương,Phường,1,Thành phố Hà Nội,12008
+634,Phường Tây Mỗ,Phường,1,Thành phố Hà Nội,12009
+637,Phường Đại Mỗ,Phường,1,Thành phố Hà Nội,12010
+640,Xã Thanh Trì,Xã,1,Thành phố Hà Nội,12522
+643,Phường Thanh Liệt,Phường,1,Thành phố Hà Nội,12510
+664,Xã Đại Thanh,Xã,1,Thành phố Hà Nội,12523
+679,Xã Ngọc Hồi,Xã,1,Thành phố Hà Nội,12516
+685,Xã Nam Phù,Xã,1,Thành phố Hà Nội,12524
+4930,Xã Yên Xuân,Xã,1,Thành phố Hà Nội,13132
+8974,Xã Quang Minh,Xã,1,Thành phố Hà Nội,12907
+8980,Xã Yên Lãng,Xã,1,Thành phố Hà Nội,12924
+8995,Xã Tiến Thắng,Xã,1,Thành phố Hà Nội,12912
+9022,Xã Mê Linh,Xã,1,Thành phố Hà Nội,12923
+9552,Phường Kiến Hưng,Phường,1,Thành phố Hà Nội,12121
+9556,Phường Hà Đông,Phường,1,Thành phố Hà Nội,12123
+9562,Phường Yên Nghĩa,Phường,1,Thành phố Hà Nội,12116
+9568,Phường Phú Lương,Phường,1,Thành phố Hà Nội,12120
+9574,Phường Sơn Tây,Phường,1,Thành phố Hà Nội,12721
+9604,Phường Tùng Thiện,Phường,1,Thành phố Hà Nội,12722
+9616,Xã Đoài Phương,Xã,1,Thành phố Hà Nội,12723
+9619,Xã Quảng Oai,Xã,1,Thành phố Hà Nội,12637
+9634,Xã Cổ Đô,Xã,1,Thành phố Hà Nội,12614
+9661,Xã Minh Châu,Xã,1,Thành phố Hà Nội,12608
+9664,Xã Vật Lại,Xã,1,Thành phố Hà Nội,12620
+9676,Xã Bất Bạt,Xã,1,Thành phố Hà Nội,12638
+9694,Xã Suối Hai,Xã,1,Thành phố Hà Nội,12639
+9700,Xã Ba Vì,Xã,1,Thành phố Hà Nội,12629
+9706,Xã Yên Bài,Xã,1,Thành phố Hà Nội,12630
+9715,Xã Phúc Thọ,Xã,1,Thành phố Hà Nội,12806
+9739,Xã Phúc Lộc,Xã,1,Thành phố Hà Nội,12829
+9772,Xã Hát Môn,Xã,1,Thành phố Hà Nội,12810
+9784,Xã Đan Phượng,Xã,1,Thành phố Hà Nội,13007
+9787,Xã Liên Minh,Xã,1,Thành phố Hà Nội,13023
+9817,Xã Ô Diên,Xã,1,Thành phố Hà Nội,13022
+9832,Xã Hoài Đức,Xã,1,Thành phố Hà Nội,13226
+9856,Xã Dương Hòa,Xã,1,Thành phố Hà Nội,13227
+9871,Xã Sơn Đồng,Xã,1,Thành phố Hà Nội,13224
+9877,Xã An Khánh,Xã,1,Thành phố Hà Nội,13219
+9886,Phường Dương Nội,Phường,1,Thành phố Hà Nội,12114
+9895,Xã Quốc Oai,Xã,1,Thành phố Hà Nội,13306
+9910,Xã Kiều Phú,Xã,1,Thành phố Hà Nội,13327
+9931,Xã Hưng Đạo,Xã,1,Thành phố Hà Nội,13325
+9952,Xã Phú Cát,Xã,1,Thành phố Hà Nội,13314
+9955,Xã Thạch Thất,Xã,1,Thành phố Hà Nội,13129
+9982,Xã Hạ Bằng,Xã,1,Thành phố Hà Nội,13117
+9988,Xã Hòa Lạc,Xã,1,Thành phố Hà Nội,13131
+10003,Xã Tây Phương,Xã,1,Thành phố Hà Nội,13130
+10015,Phường Chương Mỹ,Phường,1,Thành phố Hà Nội,13438
+10030,Xã Phú Nghĩa,Xã,1,Thành phố Hà Nội,13411
+10045,Xã Xuân Mai,Xã,1,Thành phố Hà Nội,13417
+10072,Xã Quảng Bị,Xã,1,Thành phố Hà Nội,13432
+10081,Xã Trần Phú,Xã,1,Thành phố Hà Nội,13423
+10096,Xã Hòa Phú,Xã,1,Thành phố Hà Nội,13427
+10114,Xã Thanh Oai,Xã,1,Thành phố Hà Nội,13527
+10126,Xã Bình Minh,Xã,1,Thành phố Hà Nội,13512
+10144,Xã Tam Hưng,Xã,1,Thành phố Hà Nội,13510
+10180,Xã Dân Hòa,Xã,1,Thành phố Hà Nội,13521
+10183,Xã Thường Tín,Xã,1,Thành phố Hà Nội,13606
+10210,Xã Hồng Vân,Xã,1,Thành phố Hà Nội,13611
+10231,Xã Thượng Phúc,Xã,1,Thành phố Hà Nội,13635
+10237,Xã Chương Dương,Xã,1,Thành phố Hà Nội,13632
+10273,Xã Phú Xuyên,Xã,1,Thành phố Hà Nội,13906
+10279,Xã Phượng Dực,Xã,1,Thành phố Hà Nội,13921
+10330,Xã Chuyên Mỹ,Xã,1,Thành phố Hà Nội,13926
+10342,Xã Đại Xuyên,Xã,1,Thành phố Hà Nội,13930
+10354,Xã Vân Đình,Xã,1,Thành phố Hà Nội,13806
+10369,Xã Ứng Thiên,Xã,1,Thành phố Hà Nội,13835
+10402,Xã Ứng Hòa,Xã,1,Thành phố Hà Nội,13837
+10417,Xã Hòa Xá,Xã,1,Thành phố Hà Nội,13836
+10441,Xã Mỹ Đức,Xã,1,Thành phố Hà Nội,13728
+10459,Xã Phúc Sơn,Xã,1,Thành phố Hà Nội,13729
+10465,Xã Hồng Sơn,Xã,1,Thành phố Hà Nội,13718
+10489,Xã Hương Sơn,Xã,1,Thành phố Hà Nội,13723
+1273,Phường Thục Phán,Phường,4,Tỉnh Cao Bằng,21117
+1279,Phường Nùng Trí Cao,Phường,4,Tỉnh Cao Bằng,21118
+1288,Phường Tân Giang,Phường,4,Tỉnh Cao Bằng,21112
+1290,Xã Bảo Lâm,Xã,4,Tỉnh Cao Bằng,21420
+1294,Xã Lý Bôn,Xã,4,Tỉnh Cao Bằng,21410
+1297,Xã Nam Quang,Xã,4,Tỉnh Cao Bằng,21414
+1304,Xã Quảng Lâm,Xã,4,Tỉnh Cao Bằng,21416
+1318,Xã Yên Thổ,Xã,4,Tỉnh Cao Bằng,21418
+1321,Xã Bảo Lạc,Xã,4,Tỉnh Cao Bằng,21356
+1324,Xã Cốc Pàng,Xã,4,Tỉnh Cao Bằng,21359
+1327,Xã Cô Ba,Xã,4,Tỉnh Cao Bằng,21357
+1336,Xã Khánh Xuân,Xã,4,Tỉnh Cao Bằng,21372
+1339,Xã Xuân Trường,Xã,4,Tỉnh Cao Bằng,21370
+1351,Xã Hưng Đạo,Xã,4,Tỉnh Cao Bằng,21363
+1354,Xã Huy Giáp,Xã,4,Tỉnh Cao Bằng,21368
+1360,Xã Sơn Lộ,Xã,4,Tỉnh Cao Bằng,21365
+1363,Xã Thông Nông,Xã,4,Tỉnh Cao Bằng,21225
+1366,Xã Cần Yên,Xã,4,Tỉnh Cao Bằng,21229
+1387,Xã Thanh Long,Xã,4,Tỉnh Cao Bằng,21233
+1392,Xã Trường Hà,Xã,4,Tỉnh Cao Bằng,21214
+1393,Xã Lũng Nặm,Xã,4,Tỉnh Cao Bằng,21212
+1414,Xã Tổng Cọt,Xã,4,Tỉnh Cao Bằng,21224
+1438,Xã Hà Quảng,Xã,4,Tỉnh Cao Bằng,21226
+1447,Xã Trà Lĩnh,Xã,4,Tỉnh Cao Bằng,21826
+1456,Xã Quang Hán,Xã,4,Tỉnh Cao Bằng,21830
+1465,Xã Quang Trung,Xã,4,Tỉnh Cao Bằng,21828
+1477,Xã Trùng Khánh,Xã,4,Tỉnh Cao Bằng,21806
+1489,Xã Đình Phong,Xã,4,Tỉnh Cao Bằng,21808
+1501,Xã Đàm Thủy,Xã,4,Tỉnh Cao Bằng,21825
+1525,Xã Đoài Dương,Xã,4,Tỉnh Cao Bằng,21818
+1537,Xã Lý Quốc,Xã,4,Tỉnh Cao Bằng,21709
+1552,Xã Quang Long,Xã,4,Tỉnh Cao Bằng,21707
+1558,Xã Hạ Lang,Xã,4,Tỉnh Cao Bằng,21720
+1561,Xã Vinh Quý,Xã,4,Tỉnh Cao Bằng,21715
+1576,Xã Quảng Uyên,Xã,4,Tỉnh Cao Bằng,21906
+1594,Xã Độc Lập,Xã,4,Tỉnh Cao Bằng,21907
+1618,Xã Hạnh Phúc,Xã,4,Tỉnh Cao Bằng,21918
+1636,Xã Bế Văn Đàn,Xã,4,Tỉnh Cao Bằng,21926
+1648,Xã Phục Hòa,Xã,4,Tỉnh Cao Bằng,21665
+1654,Xã Hòa An,Xã,4,Tỉnh Cao Bằng,21177
+1660,Xã Nam Tuấn,Xã,4,Tỉnh Cao Bằng,21157
+1699,Xã Nguyễn Huệ,Xã,4,Tỉnh Cao Bằng,21172
+1708,Xã Bạch Đằng,Xã,4,Tỉnh Cao Bằng,21166
+1726,Xã Nguyên Bình,Xã,4,Tỉnh Cao Bằng,21506
+1729,Xã Tĩnh Túc,Xã,4,Tỉnh Cao Bằng,21514
+1738,Xã Ca Thành,Xã,4,Tỉnh Cao Bằng,21512
+1747,Xã Minh Tâm,Xã,4,Tỉnh Cao Bằng,21524
+1768,Xã Phan Thanh,Xã,4,Tỉnh Cao Bằng,21516
+1774,Xã Tam Kim,Xã,4,Tỉnh Cao Bằng,21520
+1777,Xã Thành Công,Xã,4,Tỉnh Cao Bằng,21517
+1786,Xã Đông Khê,Xã,4,Tỉnh Cao Bằng,21606
+1789,Xã Canh Tân,Xã,4,Tỉnh Cao Bằng,21614
+1792,Xã Kim Đồng,Xã,4,Tỉnh Cao Bằng,21613
+1795,Xã Minh Khai,Xã,4,Tỉnh Cao Bằng,21615
+1807,Xã Thạch An,Xã,4,Tỉnh Cao Bằng,21622
+1822,Xã Đức Long,Xã,4,Tỉnh Cao Bằng,21608
+691,Phường Hà Giang 2,Phường,8,Tỉnh Tuyên Quang,20115
+694,Phường Hà Giang 1,Phường,8,Tỉnh Tuyên Quang,20114
+700,Xã Ngọc Đường,Xã,8,Tỉnh Tuyên Quang,20108
+706,Xã Phú Linh,Xã,8,Tỉnh Tuyên Quang,20221
+715,Xã Lũng Cú,Xã,8,Tỉnh Tuyên Quang,20508
+721,Xã Đồng Văn,Xã,8,Tỉnh Tuyên Quang,20506
+733,Xã Sà Phìn,Xã,8,Tỉnh Tuyên Quang,20510
+745,Xã Phố Bảng,Xã,8,Tỉnh Tuyên Quang,20512
+763,Xã Lũng Phìn,Xã,8,Tỉnh Tuyên Quang,20518
+769,Xã Mèo Vạc,Xã,8,Tỉnh Tuyên Quang,20406
+778,Xã Sơn Vĩ,Xã,8,Tỉnh Tuyên Quang,20423
+787,Xã Sủng Máng,Xã,8,Tỉnh Tuyên Quang,20413
+802,Xã Khâu Vai,Xã,8,Tỉnh Tuyên Quang,20418
+808,Xã Tát Ngà,Xã,8,Tỉnh Tuyên Quang,20419
+817,Xã Niêm Sơn,Xã,8,Tỉnh Tuyên Quang,20416
+820,Xã Yên Minh,Xã,8,Tỉnh Tuyên Quang,20306
+829,Xã Thắng Mố,Xã,8,Tỉnh Tuyên Quang,20310
+832,Xã Bạch Đích,Xã,8,Tỉnh Tuyên Quang,20312
+847,Xã Mậu Duệ,Xã,8,Tỉnh Tuyên Quang,20323
+859,Xã Ngọc Long,Xã,8,Tỉnh Tuyên Quang,20320
+865,Xã Đường Thượng,Xã,8,Tỉnh Tuyên Quang,20317
+871,Xã Du Già,Xã,8,Tỉnh Tuyên Quang,20318
+874,Xã Quản Bạ,Xã,8,Tỉnh Tuyên Quang,20365
+883,Xã Cán Tỷ,Xã,8,Tỉnh Tuyên Quang,20357
+889,Xã Nghĩa Thuận,Xã,8,Tỉnh Tuyên Quang,20359
+892,Xã Tùng Vài,Xã,8,Tỉnh Tuyên Quang,20361
+901,Xã Lùng Tám,Xã,8,Tỉnh Tuyên Quang,20368
+913,Xã Vị Xuyên,Xã,8,Tỉnh Tuyên Quang,20206
+919,Xã Minh Tân,Xã,8,Tỉnh Tuyên Quang,20214
+922,Xã Thuận Hòa,Xã,8,Tỉnh Tuyên Quang,20213
+925,Xã Tùng Bá,Xã,8,Tỉnh Tuyên Quang,20212
+928,Xã Thanh Thủy,Xã,8,Tỉnh Tuyên Quang,20215
+937,Xã Lao Chải,Xã,8,Tỉnh Tuyên Quang,20218
+952,Xã Cao Bồ,Xã,8,Tỉnh Tuyên Quang,20223
+958,Xã Thượng Sơn,Xã,8,Tỉnh Tuyên Quang,20224
+967,Xã Việt Lâm,Xã,8,Tỉnh Tuyên Quang,20226
+970,Xã Linh Hồ,Xã,8,Tỉnh Tuyên Quang,20209
+976,Xã Bạch Ngọc,Xã,8,Tỉnh Tuyên Quang,20229
+982,Xã Minh Sơn,Xã,8,Tỉnh Tuyên Quang,20909
+985,Xã Giáp Trung,Xã,8,Tỉnh Tuyên Quang,20908
+991,Xã Bắc Mê,Xã,8,Tỉnh Tuyên Quang,20919
+994,Xã Minh Ngọc,Xã,8,Tỉnh Tuyên Quang,20911
+1006,Xã Yên Cường,Xã,8,Tỉnh Tuyên Quang,20915
+1012,Xã Đường Hồng,Xã,8,Tỉnh Tuyên Quang,20916
+1021,Xã Hoàng Su Phì,Xã,8,Tỉnh Tuyên Quang,20631
+1024,Xã Bản Máy,Xã,8,Tỉnh Tuyên Quang,20613
+1033,Xã Thàng Tín,Xã,8,Tỉnh Tuyên Quang,20612
+1051,Xã Tân Tiến,Xã,8,Tỉnh Tuyên Quang,20607
+1057,Xã Pờ Ly Ngài,Xã,8,Tỉnh Tuyên Quang,20618
+1075,Xã Nậm Dịch,Xã,8,Tỉnh Tuyên Quang,20627
+1084,Xã Hồ Thầu,Xã,8,Tỉnh Tuyên Quang,20621
+1090,Xã Thông Nguyên,Xã,8,Tỉnh Tuyên Quang,20623
+1096,Xã Pà Vầy Sủ,Xã,8,Tỉnh Tuyên Quang,20712
+1108,Xã Xín Mần,Xã,8,Tỉnh Tuyên Quang,20710
+1117,Xã Trung Thịnh,Xã,8,Tỉnh Tuyên Quang,20724
+1141,Xã Nấm Dẩn,Xã,8,Tỉnh Tuyên Quang,20715
+1144,Xã Quảng Nguyên,Xã,8,Tỉnh Tuyên Quang,20718
+1147,Xã Khuôn Lùng,Xã,8,Tỉnh Tuyên Quang,20717
+1153,Xã Bắc Quang,Xã,8,Tỉnh Tuyên Quang,20829
+1156,Xã Vĩnh Tuy,Xã,8,Tỉnh Tuyên Quang,20819
+1165,Xã Đồng Tâm,Xã,8,Tỉnh Tuyên Quang,20808
+1171,Xã Tân Quang,Xã,8,Tỉnh Tuyên Quang,20812
+1180,Xã Bằng Hành,Xã,8,Tỉnh Tuyên Quang,20828
+1192,Xã Liên Hiệp,Xã,8,Tỉnh Tuyên Quang,20824
+1201,Xã Hùng An,Xã,8,Tỉnh Tuyên Quang,20820
+1216,Xã Đồng Yên,Xã,8,Tỉnh Tuyên Quang,20816
+1225,Xã Tiên Nguyên,Xã,8,Tỉnh Tuyên Quang,20760
+1234,Xã Yên Thành,Xã,8,Tỉnh Tuyên Quang,20762
+1237,Xã Quang Bình,Xã,8,Tỉnh Tuyên Quang,20771
+1243,Xã Tân Trịnh,Xã,8,Tỉnh Tuyên Quang,20758
+1246,Xã Bằng Lang,Xã,8,Tỉnh Tuyên Quang,20764
+1255,Xã Xuân Giang,Xã,8,Tỉnh Tuyên Quang,20766
+1261,Xã Tiên Yên,Xã,8,Tỉnh Tuyên Quang,20767
+2212,Phường Nông Tiến,Phường,8,Tỉnh Tuyên Quang,22107
+2215,Phường Minh Xuân,Phường,8,Tỉnh Tuyên Quang,22110
+2221,Xã Nà Hang,Xã,8,Tỉnh Tuyên Quang,22418
+2239,Xã Thượng Nông,Xã,8,Tỉnh Tuyên Quang,22411
+2245,Xã Côn Lôn,Xã,8,Tỉnh Tuyên Quang,22414
+2248,Xã Yên Hoa,Xã,8,Tỉnh Tuyên Quang,22410
+2260,Xã Hồng Thái,Xã,8,Tỉnh Tuyên Quang,22409
+2266,Xã Lâm Bình,Xã,8,Tỉnh Tuyên Quang,22514
+2269,Xã Thượng Lâm,Xã,8,Tỉnh Tuyên Quang,22507
+2287,Xã Chiêm Hóa,Xã,8,Tỉnh Tuyên Quang,22332
+2296,Xã Bình An,Xã,8,Tỉnh Tuyên Quang,22511
+2302,Xã Minh Quang,Xã,8,Tỉnh Tuyên Quang,22515
+2305,Xã Trung Hà,Xã,8,Tỉnh Tuyên Quang,22314
+2308,Xã Tân Mỹ,Xã,8,Tỉnh Tuyên Quang,22316
+2317,Xã Yên Lập,Xã,8,Tỉnh Tuyên Quang,22310
+2320,Xã Tân An,Xã,8,Tỉnh Tuyên Quang,22317
+2332,Xã Kiên Đài,Xã,8,Tỉnh Tuyên Quang,22331
+2350,Xã Kim Bình,Xã,8,Tỉnh Tuyên Quang,22328
+2353,Xã Hòa An,Xã,8,Tỉnh Tuyên Quang,22323
+2359,Xã Tri Phú,Xã,8,Tỉnh Tuyên Quang,22329
+2365,Xã Yên Nguyên,Xã,8,Tỉnh Tuyên Quang,22322
+2374,Xã Hàm Yên,Xã,8,Tỉnh Tuyên Quang,22624
+2380,Xã Bạch Xa,Xã,8,Tỉnh Tuyên Quang,22613
+2392,Xã Phù Lưu,Xã,8,Tỉnh Tuyên Quang,22609
+2398,Xã Yên Phú,Xã,8,Tỉnh Tuyên Quang,22615
+2404,Xã Bình Xa,Xã,8,Tỉnh Tuyên Quang,22623
+2407,Xã Thái Sơn,Xã,8,Tỉnh Tuyên Quang,22622
+2419,Xã Thái Hòa,Xã,8,Tỉnh Tuyên Quang,22621
+2425,Xã Hùng Đức,Xã,8,Tỉnh Tuyên Quang,22619
+2434,Xã Lực Hành,Xã,8,Tỉnh Tuyên Quang,22213
+2437,Xã Kiến Thiết,Xã,8,Tỉnh Tuyên Quang,22209
+2449,Xã Xuân Vân,Xã,8,Tỉnh Tuyên Quang,22211
+2455,Xã Hùng Lợi,Xã,8,Tỉnh Tuyên Quang,22235
+2458,Xã Trung Sơn,Xã,8,Tỉnh Tuyên Quang,22234
+2470,Xã Tân Long,Xã,8,Tỉnh Tuyên Quang,22207
+2473,Xã Yên Sơn,Xã,8,Tỉnh Tuyên Quang,22206
+2494,Xã Thái Bình,Xã,8,Tỉnh Tuyên Quang,22229
+2509,Phường Mỹ Lâm,Phường,8,Tỉnh Tuyên Quang,22119
+2512,Phường An Tường,Phường,8,Tỉnh Tuyên Quang,22106
+2524,Phường Bình Thuận,Phường,8,Tỉnh Tuyên Quang,22120
+2530,Xã Nhữ Khê,Xã,8,Tỉnh Tuyên Quang,22222
+2536,Xã Sơn Dương,Xã,8,Tỉnh Tuyên Quang,22706
+2545,Xã Tân Trào,Xã,8,Tỉnh Tuyên Quang,22709
+2548,Xã Bình Ca,Xã,8,Tỉnh Tuyên Quang,22739
+2554,Xã Minh Thanh,Xã,8,Tỉnh Tuyên Quang,22711
+2572,Xã Đông Thọ,Xã,8,Tỉnh Tuyên Quang,22717
+2578,Xã Tân Thanh,Xã,8,Tỉnh Tuyên Quang,22729
+2608,Xã Hồng Sơn,Xã,8,Tỉnh Tuyên Quang,22719
+2611,Xã Phú Lương,Xã,8,Tỉnh Tuyên Quang,22731
+2620,Xã Sơn Thủy,Xã,8,Tỉnh Tuyên Quang,22740
+2623,Xã Trường Sinh,Xã,8,Tỉnh Tuyên Quang,22721
+3127,Phường Điện Biên Phủ,Phường,11,Tỉnh Điện Biên,32120
+3151,Phường Mường Lay,Phường,11,Tỉnh Điện Biên,32709
+3158,Xã Sín Thầu,Xã,11,Tỉnh Điện Biên,32911
+3160,Xã Mường Nhé,Xã,11,Tỉnh Điện Biên,32906
+3162,Xã Nậm Kè,Xã,11,Tỉnh Điện Biên,32912
+3163,Xã Mường Toong,Xã,11,Tỉnh Điện Biên,32916
+3164,Xã Quảng Lâm,Xã,11,Tỉnh Điện Biên,32913
+3166,Xã Mường Chà,Xã,11,Tỉnh Điện Biên,32821
+3169,Xã Nà Hỳ,Xã,11,Tỉnh Điện Biên,32806
+3172,Xã Na Sang,Xã,11,Tỉnh Điện Biên,32766
+3175,Xã Chà Tở,Xã,11,Tỉnh Điện Biên,32810
+3176,Xã Nà Bủng,Xã,11,Tỉnh Điện Biên,32819
+3181,Xã Mường Tùng,Xã,11,Tỉnh Điện Biên,32763
+3193,Xã Pa Ham,Xã,11,Tỉnh Điện Biên,32759
+3194,Xã Nậm Nèn,Xã,11,Tỉnh Điện Biên,32758
+3199,Xã Si Pa Phìn,Xã,11,Tỉnh Điện Biên,32807
+3202,Xã Mường Pồn,Xã,11,Tỉnh Điện Biên,32214
+3203,Xã Na Son,Xã,11,Tỉnh Điện Biên,32310
+3208,Xã Xa Dung,Xã,11,Tỉnh Điện Biên,32309
+3214,Xã Mường Luân,Xã,11,Tỉnh Điện Biên,32319
+3217,Xã Tủa Chùa,Xã,11,Tỉnh Điện Biên,32606
+3220,Xã Tủa Thàng,Xã,11,Tỉnh Điện Biên,32610
+3226,Xã Sín Chải,Xã,11,Tỉnh Điện Biên,32612
+3241,Xã Sính Phình,Xã,11,Tỉnh Điện Biên,32617
+3244,Xã Sáng Nhè,Xã,11,Tỉnh Điện Biên,32618
+3253,Xã Tuần Giáo,Xã,11,Tỉnh Điện Biên,32506
+3256,Xã Mường Ảng,Xã,11,Tỉnh Điện Biên,32406
+3260,Xã Pú Nhung,Xã,11,Tỉnh Điện Biên,32513
+3268,Xã Mường Mùn,Xã,11,Tỉnh Điện Biên,32516
+3283,Xã Chiềng Sinh,Xã,11,Tỉnh Điện Biên,32521
+3295,Xã Quài Tở,Xã,11,Tỉnh Điện Biên,32524
+3301,Xã Búng Lao,Xã,11,Tỉnh Điện Biên,32415
+3313,Xã Mường Lạn,Xã,11,Tỉnh Điện Biên,32413
+3316,Xã Nà Tấu,Xã,11,Tỉnh Điện Biên,32118
+3325,Xã Mường Phăng,Xã,11,Tỉnh Điện Biên,32116
+3328,Xã Thanh Nưa,Xã,11,Tỉnh Điện Biên,32216
+3334,Phường Mường Thanh,Phường,11,Tỉnh Điện Biên,32119
+3349,Xã Thanh Yên,Xã,11,Tỉnh Điện Biên,32220
+3352,Xã Thanh An,Xã,11,Tỉnh Điện Biên,32208
+3356,Xã Sam Mứn,Xã,11,Tỉnh Điện Biên,32231
+3358,Xã Núa Ngam,Xã,11,Tỉnh Điện Biên,32226
+3368,Xã Mường Nhà,Xã,11,Tỉnh Điện Biên,32228
+3370,Xã Pu Nhi,Xã,11,Tỉnh Điện Biên,32311
+3382,Xã Phình Giàng,Xã,11,Tỉnh Điện Biên,32314
+3385,Xã Tìa Dình,Xã,11,Tỉnh Điện Biên,32316
+3388,Phường Đoàn Kết,Phường,12,Tỉnh Lai Châu,30109
+3390,Xã Bình Lư,Xã,12,Tỉnh Lai Châu,30207
+3394,Xã Sin Suối Hồ,Xã,12,Tỉnh Lai Châu,30323
+3405,Xã Tả Lèng,Xã,12,Tỉnh Lai Châu,30211
+3408,Phường Tân Phong,Phường,12,Tỉnh Lai Châu,30110
+3424,Xã Bản Bo,Xã,12,Tỉnh Lai Châu,30219
+3430,Xã Khun Há,Xã,12,Tỉnh Lai Châu,30217
+3433,Xã Bum Tở,Xã,12,Tỉnh Lai Châu,30416
+3434,Xã Nậm Hàng,Xã,12,Tỉnh Lai Châu,30507
+3439,Xã Thu Lũm,Xã,12,Tỉnh Lai Châu,30411
+3442,Xã Pa Ủ,Xã,12,Tỉnh Lai Châu,30409
+3445,Xã Mường Tè,Xã,12,Tỉnh Lai Châu,30414
+3451,Xã Mù Cả,Xã,12,Tỉnh Lai Châu,30413
+3460,Xã Hua Bum,Xã,12,Tỉnh Lai Châu,30512
+3463,Xã Tà Tổng,Xã,12,Tỉnh Lai Châu,30417
+3466,Xã Bum Nưa,Xã,12,Tỉnh Lai Châu,30407
+3472,Xã Mường Mô,Xã,12,Tỉnh Lai Châu,30513
+3478,Xã Sìn Hồ,Xã,12,Tỉnh Lai Châu,30606
+3487,Xã Lê Lợi,Xã,12,Tỉnh Lai Châu,30516
+3503,Xã Pa Tần,Xã,12,Tỉnh Lai Châu,30610
+3508,Xã Hồng Thu,Xã,12,Tỉnh Lai Châu,30611
+3517,Xã Nậm Tăm,Xã,12,Tỉnh Lai Châu,30626
+3529,Xã Tủa Sín Chải,Xã,12,Tỉnh Lai Châu,30617
+3532,Xã Pu Sam Cáp,Xã,12,Tỉnh Lai Châu,30624
+3538,Xã Nậm Mạ,Xã,12,Tỉnh Lai Châu,30618
+3544,Xã Nậm Cuổi,Xã,12,Tỉnh Lai Châu,30622
+3549,Xã Phong Thổ,Xã,12,Tỉnh Lai Châu,30306
+3562,Xã Sì Lở Lầu,Xã,12,Tỉnh Lai Châu,30313
+3571,Xã Dào San,Xã,12,Tỉnh Lai Châu,30309
+3583,Xã Khổng Lào,Xã,12,Tỉnh Lai Châu,30307
+3595,Xã Than Uyên,Xã,12,Tỉnh Lai Châu,30806
+3598,Xã Tân Uyên,Xã,12,Tỉnh Lai Châu,30706
+3601,Xã Mường Khoa,Xã,12,Tỉnh Lai Châu,30708
+3613,Xã Nậm Sỏ,Xã,12,Tỉnh Lai Châu,30711
+3616,Xã Pắc Ta,Xã,12,Tỉnh Lai Châu,30713
+3618,Xã Mường Than,Xã,12,Tỉnh Lai Châu,30818
+3637,Xã Mường Kim,Xã,12,Tỉnh Lai Châu,30816
+3640,Xã Khoen On,Xã,12,Tỉnh Lai Châu,30814
+3646,Phường Tô Hiệu,Phường,14,Tỉnh Sơn La,34112
+3664,Phường Chiềng An,Phường,14,Tỉnh Sơn La,34107
+3670,Phường Chiềng Cơi,Phường,14,Tỉnh Sơn La,34111
+3679,Phường Chiềng Sinh,Phường,14,Tỉnh Sơn La,34116
+3688,Xã Mường Chiên,Xã,14,Tỉnh Sơn La,34256
+3694,Xã Mường Giôn,Xã,14,Tỉnh Sơn La,34266
+3703,Xã Quỳnh Nhai,Xã,14,Tỉnh Sơn La,34267
+3712,Xã Mường Sại,Xã,14,Tỉnh Sơn La,34264
+3721,Xã Thuận Châu,Xã,14,Tỉnh Sơn La,34306
+3724,Xã Bình Thuận,Xã,14,Tỉnh Sơn La,34335
+3727,Xã Mường É,Xã,14,Tỉnh Sơn La,34318
+3754,Xã Chiềng La,Xã,14,Tỉnh Sơn La,34307
+3757,Xã Mường Khiêng,Xã,14,Tỉnh Sơn La,34311
+3760,Xã Mường Bám,Xã,14,Tỉnh Sơn La,34324
+3763,Xã Long Hẹ,Xã,14,Tỉnh Sơn La,34322
+3781,Xã Co Mạ,Xã,14,Tỉnh Sơn La,34325
+3784,Xã Nậm Lầu,Xã,14,Tỉnh Sơn La,34332
+3799,Xã Muổi Nọi,Xã,14,Tỉnh Sơn La,34334
+3808,Xã Mường La,Xã,14,Tỉnh Sơn La,34222
+3814,Xã Chiềng Lao,Xã,14,Tỉnh Sơn La,34210
+3820,Xã Ngọc Chiến,Xã,14,Tỉnh Sơn La,34208
+3847,Xã Mường Bú,Xã,14,Tỉnh Sơn La,34216
+3850,Xã Chiềng Hoa,Xã,14,Tỉnh Sơn La,34218
+3856,Xã Bắc Yên,Xã,14,Tỉnh Sơn La,34606
+3862,Xã Xím Vàng,Xã,14,Tỉnh Sơn La,34609
+3868,Xã Tà Xùa,Xã,14,Tỉnh Sơn La,34607
+3871,Xã Pắc Ngà,Xã,14,Tỉnh Sơn La,34611
+3880,Xã Tạ Khoa,Xã,14,Tỉnh Sơn La,34616
+3892,Xã Chiềng Sại,Xã,14,Tỉnh Sơn La,34618
+3901,Xã Suối Tọ,Xã,14,Tỉnh Sơn La,34910
+3907,Xã Mường Cơi,Xã,14,Tỉnh Sơn La,34908
+3910,Xã Phù Yên,Xã,14,Tỉnh Sơn La,34933
+3922,Xã Gia Phù,Xã,14,Tỉnh Sơn La,34916
+3943,Xã Mường Bang,Xã,14,Tỉnh Sơn La,34932
+3958,Xã Tường Hạ,Xã,14,Tỉnh Sơn La,34923
+3961,Xã Kim Bon,Xã,14,Tỉnh Sơn La,34921
+3970,Xã Tân Phong,Xã,14,Tỉnh Sơn La,34930
+3979,Phường Mộc Sơn,Phường,14,Tỉnh Sơn La,34721
+3980,Phường Mộc Châu,Phường,14,Tỉnh Sơn La,34725
+3982,Phường Thảo Nguyên,Phường,14,Tỉnh Sơn La,34722
+3985,Xã Chiềng Sơn,Xã,14,Tỉnh Sơn La,34718
+3997,Xã Tân Yên,Xã,14,Tỉnh Sơn La,34711
+4000,Xã Đoàn Kết,Xã,14,Tỉnh Sơn La,34709
+4006,Xã Song Khủa,Xã,14,Tỉnh Sơn La,34812
+4018,Xã Tô Múa,Xã,14,Tỉnh Sơn La,34815
+4033,Phường Vân Sơn,Phường,14,Tỉnh Sơn La,34724
+4045,Xã Lóng Sập,Xã,14,Tỉnh Sơn La,34717
+4048,Xã Vân Hồ,Xã,14,Tỉnh Sơn La,34806
+4057,Xã Xuân Nha,Xã,14,Tỉnh Sơn La,34818
+4075,Xã Yên Châu,Xã,14,Tỉnh Sơn La,34656
+4078,Xã Chiềng Hặc,Xã,14,Tỉnh Sơn La,34666
+4087,Xã Yên Sơn,Xã,14,Tỉnh Sơn La,34662
+4096,Xã Lóng Phiêng,Xã,14,Tỉnh Sơn La,34667
+4099,Xã Phiêng Khoài,Xã,14,Tỉnh Sơn La,34664
+4105,Xã Mai Sơn,Xã,14,Tỉnh Sơn La,34528
+4108,Xã Chiềng Sung,Xã,14,Tỉnh Sơn La,34510
+4117,Xã Mường Chanh,Xã,14,Tỉnh Sơn La,34516
+4123,Xã Chiềng Mung,Xã,14,Tỉnh Sơn La,34513
+4132,Xã Chiềng Mai,Xã,14,Tỉnh Sơn La,34520
+4136,Xã Tà Hộc,Xã,14,Tỉnh Sơn La,34508
+4144,Xã Phiêng Cằm,Xã,14,Tỉnh Sơn La,34518
+4159,Xã Phiêng Pằn,Xã,14,Tỉnh Sơn La,34524
+4168,Xã Sông Mã,Xã,14,Tỉnh Sơn La,34406
+4171,Xã Bó Sinh,Xã,14,Tỉnh Sơn La,34412
+4183,Xã Mường Lầm,Xã,14,Tỉnh Sơn La,34411
+4186,Xã Nậm Ty,Xã,14,Tỉnh Sơn La,34409
+4195,Xã Chiềng Sơ,Xã,14,Tỉnh Sơn La,34417
+4204,Xã Chiềng Khoong,Xã,14,Tỉnh Sơn La,34407
+4210,Xã Huổi Một,Xã,14,Tỉnh Sơn La,34419
+4219,Xã Mường Hung,Xã,14,Tỉnh Sơn La,34421
+4222,Xã Chiềng Khương,Xã,14,Tỉnh Sơn La,34422
+4228,Xã Púng Bánh,Xã,14,Tỉnh Sơn La,34458
+4231,Xã Sốp Cộp,Xã,14,Tỉnh Sơn La,34456
+4240,Xã Mường Lèo,Xã,14,Tỉnh Sơn La,34460
+4246,Xã Mường Lạn,Xã,14,Tỉnh Sơn La,34463
+2647,Phường Lào Cai,Phường,15,Tỉnh Lào Cai,31109
+2671,Phường Cam Đường,Phường,15,Tỉnh Lào Cai,31116
+2680,Xã Hợp Thành,Xã,15,Tỉnh Lào Cai,31115
+2683,Xã Bát Xát,Xã,15,Tỉnh Lào Cai,31606
+2686,Xã A Mú Sung,Xã,15,Tỉnh Lào Cai,31612
+2695,Xã Trịnh Tường,Xã,15,Tỉnh Lào Cai,31610
+2701,Xã Y Tý,Xã,15,Tỉnh Lào Cai,31615
+2707,Xã Dền Sáng,Xã,15,Tỉnh Lào Cai,31616
+2725,Xã Bản Xèo,Xã,15,Tỉnh Lào Cai,31622
+2728,Xã Mường Hum,Xã,15,Tỉnh Lào Cai,31619
+2746,Xã Cốc San,Xã,15,Tỉnh Lào Cai,31123
+2752,Xã Pha Long,Xã,15,Tỉnh Lào Cai,31509
+2761,Xã Mường Khương,Xã,15,Tỉnh Lào Cai,31506
+2782,Xã Cao Sơn,Xã,15,Tỉnh Lào Cai,31517
+2788,Xã Bản Lầu,Xã,15,Tỉnh Lào Cai,31513
+2809,Xã Si Ma Cai,Xã,15,Tỉnh Lào Cai,31406
+2824,Xã Sín Chéng,Xã,15,Tỉnh Lào Cai,31410
+2839,Xã Bắc Hà,Xã,15,Tỉnh Lào Cai,31306
+2842,Xã Tả Củ Tỷ,Xã,15,Tỉnh Lào Cai,31309
+2848,Xã Lùng Phình,Xã,15,Tỉnh Lào Cai,31312
+2869,Xã Bản Liền,Xã,15,Tỉnh Lào Cai,31326
+2890,Xã Bảo Nhai,Xã,15,Tỉnh Lào Cai,31321
+2896,Xã Cốc Lầu,Xã,15,Tỉnh Lào Cai,31322
+2902,Xã Phong Hải,Xã,15,Tỉnh Lào Cai,31222
+2905,Xã Bảo Thắng,Xã,15,Tỉnh Lào Cai,31221
+2908,Xã Tằng Loỏng,Xã,15,Tỉnh Lào Cai,31216
+2923,Xã Gia Phú,Xã,15,Tỉnh Lào Cai,31213
+2926,Xã Xuân Quang,Xã,15,Tỉnh Lào Cai,31207
+2947,Xã Bảo Yên,Xã,15,Tỉnh Lào Cai,31924
+2953,Xã Nghĩa Đô,Xã,15,Tỉnh Lào Cai,31910
+2962,Xã Xuân Hòa,Xã,15,Tỉnh Lào Cai,31908
+2968,Xã Thượng Hà,Xã,15,Tỉnh Lào Cai,31913
+2989,Xã Bảo Hà,Xã,15,Tỉnh Lào Cai,31918
+2998,Xã Phúc Khánh,Xã,15,Tỉnh Lào Cai,31921
+3004,Xã Ngũ Chỉ Sơn,Xã,15,Tỉnh Lào Cai,31710
+3006,Phường Sa Pa,Phường,15,Tỉnh Lào Cai,31706
+3013,Xã Tả Phìn,Xã,15,Tỉnh Lào Cai,31709
+3037,Xã Tả Van,Xã,15,Tỉnh Lào Cai,31714
+3043,Xã Mường Bo,Xã,15,Tỉnh Lào Cai,31718
+3046,Xã Bản Hồ,Xã,15,Tỉnh Lào Cai,31715
+3061,Xã Võ Lao,Xã,15,Tỉnh Lào Cai,31810
+3076,Xã Nậm Chày,Xã,15,Tỉnh Lào Cai,31815
+3082,Xã Văn Bàn,Xã,15,Tỉnh Lào Cai,31829
+3085,Xã Nậm Xé,Xã,15,Tỉnh Lào Cai,31816
+3091,Xã Chiềng Ken,Xã,15,Tỉnh Lào Cai,31827
+3103,Xã Khánh Yên,Xã,15,Tỉnh Lào Cai,31830
+3106,Xã Dương Quỳ,Xã,15,Tỉnh Lào Cai,31820
+3121,Xã Minh Lương,Xã,15,Tỉnh Lào Cai,31817
+4252,Phường Yên Bái,Phường,15,Tỉnh Lào Cai,33123
+4273,Phường Nam Cường,Phường,15,Tỉnh Lào Cai,33110
+4279,Phường Văn Phú,Phường,15,Tỉnh Lào Cai,33118
+4288,Phường Nghĩa Lộ,Phường,15,Tỉnh Lào Cai,33713
+4303,Xã Lục Yên,Xã,15,Tỉnh Lào Cai,33330
+4309,Xã Lâm Thượng,Xã,15,Tỉnh Lào Cai,33312
+4336,Xã Tân Lĩnh,Xã,15,Tỉnh Lào Cai,33316
+4342,Xã Khánh Hòa,Xã,15,Tỉnh Lào Cai,33319
+4345,Xã Mường Lai,Xã,15,Tỉnh Lào Cai,33308
+4363,Xã Phúc Lợi,Xã,15,Tỉnh Lào Cai,33323
+4375,Xã Mậu A,Xã,15,Tỉnh Lào Cai,33406
+4381,Xã Lâm Giang,Xã,15,Tỉnh Lào Cai,33411
+4387,Xã Châu Quế,Xã,15,Tỉnh Lào Cai,33433
+4399,Xã Đông Cuông,Xã,15,Tỉnh Lào Cai,33416
+4402,Xã Phong Dụ Hạ,Xã,15,Tỉnh Lào Cai,33417
+4423,Xã Phong Dụ Thượng,Xã,15,Tỉnh Lào Cai,33418
+4429,Xã Tân Hợp,Xã,15,Tỉnh Lào Cai,33420
+4441,Xã Xuân Ái,Xã,15,Tỉnh Lào Cai,33428
+4450,Xã Mỏ Vàng,Xã,15,Tỉnh Lào Cai,33425
+4456,Xã Mù Cang Chải,Xã,15,Tỉnh Lào Cai,33506
+4462,Xã Nậm Có,Xã,15,Tỉnh Lào Cai,33519
+4465,Xã Khao Mang,Xã,15,Tỉnh Lào Cai,33508
+4474,Xã Lao Chải,Xã,15,Tỉnh Lào Cai,33510
+4489,Xã Chế Tạo,Xã,15,Tỉnh Lào Cai,33512
+4492,Xã Púng Luông,Xã,15,Tỉnh Lào Cai,33514
+4498,Xã Trấn Yên,Xã,15,Tỉnh Lào Cai,33928
+4531,Xã Quy Mông,Xã,15,Tỉnh Lào Cai,33913
+4537,Xã Lương Thịnh,Xã,15,Tỉnh Lào Cai,33923
+4543,Phường Âu Lâu,Phường,15,Tỉnh Lào Cai,33112
+4564,Xã Việt Hồng,Xã,15,Tỉnh Lào Cai,33918
+4576,Xã Hưng Khánh,Xã,15,Tỉnh Lào Cai,33916
+4585,Xã Hạnh Phúc,Xã,15,Tỉnh Lào Cai,33618
+4603,Xã Tà Xi Láng,Xã,15,Tỉnh Lào Cai,33615
+4606,Xã Trạm Tấu,Xã,15,Tỉnh Lào Cai,33609
+4609,Xã Phình Hồ,Xã,15,Tỉnh Lào Cai,33616
+4630,Xã Tú Lệ,Xã,15,Tỉnh Lào Cai,33814
+4636,Xã Gia Hội,Xã,15,Tỉnh Lào Cai,33812
+4651,Xã Sơn Lương,Xã,15,Tỉnh Lào Cai,33816
+4660,Xã Liên Sơn,Xã,15,Tỉnh Lào Cai,33837
+4663,Phường Trung Tâm,Phường,15,Tỉnh Lào Cai,33706
+4672,Xã Văn Chấn,Xã,15,Tỉnh Lào Cai,33838
+4681,Phường Cầu Thia,Phường,15,Tỉnh Lào Cai,33712
+4693,Xã Cát Thịnh,Xã,15,Tỉnh Lào Cai,33828
+4699,Xã Chấn Thịnh,Xã,15,Tỉnh Lào Cai,33833
+4705,Xã Thượng Bằng La,Xã,15,Tỉnh Lào Cai,33829
+4711,Xã Nghĩa Tâm,Xã,15,Tỉnh Lào Cai,33831
+4714,Xã Yên Bình,Xã,15,Tỉnh Lào Cai,33206
+4717,Xã Thác Bà,Xã,15,Tỉnh Lào Cai,33231
+4726,Xã Cảm Nhân,Xã,15,Tỉnh Lào Cai,33215
+4744,Xã Yên Thành,Xã,15,Tỉnh Lào Cai,33212
+4750,Xã Bảo Ái,Xã,15,Tỉnh Lào Cai,33221
+1840,Phường Đức Xuân,Phường,19,Tỉnh Thái Nguyên,23107
+1843,Phường Bắc Kạn,Phường,19,Tỉnh Thái Nguyên,23114
+1849,Xã Phong Quang,Xã,19,Tỉnh Thái Nguyên,23225
+1864,Xã Bằng Thành,Xã,19,Tỉnh Thái Nguyên,23407
+1879,Xã Cao Minh,Xã,19,Tỉnh Thái Nguyên,23416
+1882,Xã Nghiên Loan,Xã,19,Tỉnh Thái Nguyên,23413
+1894,Xã Phúc Lộc,Xã,19,Tỉnh Thái Nguyên,23508
+1906,Xã Ba Bể,Xã,19,Tỉnh Thái Nguyên,23522
+1912,Xã Chợ Rã,Xã,19,Tỉnh Thái Nguyên,23506
+1921,Xã Thượng Minh,Xã,19,Tỉnh Thái Nguyên,23523
+1933,Xã Đồng Phúc,Xã,19,Tỉnh Thái Nguyên,23521
+1936,Xã Nà Phặc,Xã,19,Tỉnh Thái Nguyên,23312
+1942,Xã Bằng Vân,Xã,19,Tỉnh Thái Nguyên,23308
+1954,Xã Ngân Sơn,Xã,19,Tỉnh Thái Nguyên,23317
+1957,Xã Thượng Quan,Xã,19,Tỉnh Thái Nguyên,23316
+1960,Xã Hiệp Lực,Xã,19,Tỉnh Thái Nguyên,23313
+1969,Xã Phủ Thông,Xã,19,Tỉnh Thái Nguyên,23206
+1981,Xã Vĩnh Thông,Xã,19,Tỉnh Thái Nguyên,23223
+2008,Xã Cẩm Giàng,Xã,19,Tỉnh Thái Nguyên,23217
+2014,Xã Bạch Thông,Xã,19,Tỉnh Thái Nguyên,23224
+2020,Xã Chợ Đồn,Xã,19,Tỉnh Thái Nguyên,23628
+2026,Xã Nam Cường,Xã,19,Tỉnh Thái Nguyên,23612
+2038,Xã Quảng Bạch,Xã,19,Tỉnh Thái Nguyên,23615
+2044,Xã Yên Thịnh,Xã,19,Tỉnh Thái Nguyên,23618
+2071,Xã Nghĩa Tá,Xã,19,Tỉnh Thái Nguyên,23620
+2083,Xã Yên Phong,Xã,19,Tỉnh Thái Nguyên,23622
+2086,Xã Chợ Mới,Xã,19,Tỉnh Thái Nguyên,23723
+2101,Xã Thanh Mai,Xã,19,Tỉnh Thái Nguyên,23714
+2104,Xã Tân Kỳ,Xã,19,Tỉnh Thái Nguyên,23722
+2107,Xã Thanh Thịnh,Xã,19,Tỉnh Thái Nguyên,23716
+2116,Xã Yên Bình,Xã,19,Tỉnh Thái Nguyên,23724
+2143,Xã Văn Lang,Xã,19,Tỉnh Thái Nguyên,23811
+2152,Xã Cường Lợi,Xã,19,Tỉnh Thái Nguyên,23808
+2155,Xã Na Rì,Xã,19,Tỉnh Thái Nguyên,23828
+2176,Xã Trần Phú,Xã,19,Tỉnh Thái Nguyên,23821
+2185,Xã Côn Minh,Xã,19,Tỉnh Thái Nguyên,23815
+2191,Xã Xuân Dương,Xã,19,Tỉnh Thái Nguyên,23819
+5443,Phường Phan Đình Phùng,Phường,19,Tỉnh Thái Nguyên,24124
+5455,Phường Quyết Thắng,Phường,19,Tỉnh Thái Nguyên,24119
+5467,Phường Gia Sàng,Phường,19,Tỉnh Thái Nguyên,24127
+5482,Phường Quan Triều,Phường,19,Tỉnh Thái Nguyên,24114
+5488,Xã Đại Phúc,Xã,19,Tỉnh Thái Nguyên,24138
+5500,Phường Tích Lương,Phường,19,Tỉnh Thái Nguyên,24131
+5503,Xã Tân Cương,Xã,19,Tỉnh Thái Nguyên,24129
+5518,Phường Sông Công,Phường,19,Tỉnh Thái Nguyên,24817
+5528,Phường Bách Quang,Phường,19,Tỉnh Thái Nguyên,24806
+5533,Phường Bá Xuyên,Phường,19,Tỉnh Thái Nguyên,24807
+5542,Xã Lam Vỹ,Xã,19,Tỉnh Thái Nguyên,24509
+5551,Xã Kim Phượng,Xã,19,Tỉnh Thái Nguyên,24512
+5563,Xã Phượng Tiến,Xã,19,Tỉnh Thái Nguyên,24529
+5569,Xã Định Hóa,Xã,19,Tỉnh Thái Nguyên,24530
+5581,Xã Trung Hội,Xã,19,Tỉnh Thái Nguyên,24528
+5587,Xã Bình Yên,Xã,19,Tỉnh Thái Nguyên,24524
+5602,Xã Phú Đình,Xã,19,Tỉnh Thái Nguyên,24521
+5605,Xã Bình Thành,Xã,19,Tỉnh Thái Nguyên,24522
+5611,Xã Phú Lương,Xã,19,Tỉnh Thái Nguyên,24421
+5620,Xã Yên Trạch,Xã,19,Tỉnh Thái Nguyên,24410
+5632,Xã Hợp Thành,Xã,19,Tỉnh Thái Nguyên,24413
+5641,Xã Vô Tranh,Xã,19,Tỉnh Thái Nguyên,24418
+5662,Xã Trại Cau,Xã,19,Tỉnh Thái Nguyên,24216
+5665,Xã Văn Lăng,Xã,19,Tỉnh Thái Nguyên,24211
+5674,Xã Quang Sơn,Xã,19,Tỉnh Thái Nguyên,24209
+5680,Xã Văn Hán,Xã,19,Tỉnh Thái Nguyên,24220
+5692,Xã Đồng Hỷ,Xã,19,Tỉnh Thái Nguyên,24221
+5707,Xã Nam Hòa,Xã,19,Tỉnh Thái Nguyên,24215
+5710,Phường Linh Sơn,Phường,19,Tỉnh Thái Nguyên,24107
+5716,Xã Võ Nhai,Xã,19,Tỉnh Thái Nguyên,24321
+5719,Xã Sảng Mộc,Xã,19,Tỉnh Thái Nguyên,24309
+5722,Xã Nghinh Tường,Xã,19,Tỉnh Thái Nguyên,24308
+5725,Xã Thần Sa,Xã,19,Tỉnh Thái Nguyên,24322
+5740,Xã La Hiên,Xã,19,Tỉnh Thái Nguyên,24314
+5746,Xã Tràng Xá,Xã,19,Tỉnh Thái Nguyên,24317
+5755,Xã Dân Tiến,Xã,19,Tỉnh Thái Nguyên,24318
+5773,Xã Phú Xuyên,Xã,19,Tỉnh Thái Nguyên,24615
+5776,Xã Đức Lương,Xã,19,Tỉnh Thái Nguyên,24609
+5788,Xã Phú Lạc,Xã,19,Tỉnh Thái Nguyên,24608
+5800,Xã Phú Thịnh,Xã,19,Tỉnh Thái Nguyên,24616
+5809,Xã An Khánh,Xã,19,Tỉnh Thái Nguyên,24635
+5818,Xã La Bằng,Xã,19,Tỉnh Thái Nguyên,24618
+5830,Xã Đại Từ,Xã,19,Tỉnh Thái Nguyên,24636
+5845,Xã Vạn Phú,Xã,19,Tỉnh Thái Nguyên,24624
+5851,Xã Quân Chu,Xã,19,Tỉnh Thái Nguyên,24627
+5857,Phường Phúc Thuận,Phường,19,Tỉnh Thái Nguyên,24715
+5860,Phường Phổ Yên,Phường,19,Tỉnh Thái Nguyên,24724
+5881,Xã Thành Công,Xã,19,Tỉnh Thái Nguyên,24712
+5890,Phường Vạn Xuân,Phường,19,Tỉnh Thái Nguyên,24725
+5899,Phường Trung Thành,Phường,19,Tỉnh Thái Nguyên,24717
+5908,Xã Phú Bình,Xã,19,Tỉnh Thái Nguyên,24926
+5917,Xã Tân Khánh,Xã,19,Tỉnh Thái Nguyên,24910
+5923,Xã Tân Thành,Xã,19,Tỉnh Thái Nguyên,24908
+5941,Xã Điềm Thụy,Xã,19,Tỉnh Thái Nguyên,24916
+5953,Xã Kha Sơn,Xã,19,Tỉnh Thái Nguyên,24921
+5977,Phường Đông Kinh,Phường,20,Tỉnh Lạng Sơn,25107
+5983,Phường Lương Văn Tri,Phường,20,Tỉnh Lạng Sơn,25114
+5986,Phường Tam Thanh,Phường,20,Tỉnh Lạng Sơn,25110
+6001,Xã Đoàn Kết,Xã,20,Tỉnh Lạng Sơn,25314
+6004,Xã Quốc Khánh,Xã,20,Tỉnh Lạng Sơn,25309
+6019,Xã Tân Tiến,Xã,20,Tỉnh Lạng Sơn,25317
+6037,Xã Kháng Chiến,Xã,20,Tỉnh Lạng Sơn,25323
+6040,Xã Thất Khê,Xã,20,Tỉnh Lạng Sơn,25306
+6046,Xã Tràng Định,Xã,20,Tỉnh Lạng Sơn,25329
+6058,Xã Quốc Việt,Xã,20,Tỉnh Lạng Sơn,25325
+6073,Xã Hoa Thám,Xã,20,Tỉnh Lạng Sơn,25410
+6076,Xã Quý Hòa,Xã,20,Tỉnh Lạng Sơn,25413
+6079,Xã Hồng Phong,Xã,20,Tỉnh Lạng Sơn,25409
+6085,Xã Thiện Hòa,Xã,20,Tỉnh Lạng Sơn,25417
+6091,Xã Thiện Thuật,Xã,20,Tỉnh Lạng Sơn,25416
+6103,Xã Thiện Long,Xã,20,Tỉnh Lạng Sơn,25418
+6112,Xã Bình Gia,Xã,20,Tỉnh Lạng Sơn,25406
+6115,Xã Tân Văn,Xã,20,Tỉnh Lạng Sơn,25423
+6124,Xã Na Sầm,Xã,20,Tỉnh Lạng Sơn,25206
+6148,Xã Thụy Hùng,Xã,20,Tỉnh Lạng Sơn,25209
+6151,Xã Hội Hoan,Xã,20,Tỉnh Lạng Sơn,25214
+6154,Xã Văn Lãng,Xã,20,Tỉnh Lạng Sơn,25226
+6172,Xã Hoàng Văn Thụ,Xã,20,Tỉnh Lạng Sơn,25223
+6184,Xã Đồng Đăng,Xã,20,Tỉnh Lạng Sơn,25164
+6187,Phường Kỳ Lừa,Phường,20,Tỉnh Lạng Sơn,25115
+6196,Xã Ba Sơn,Xã,20,Tỉnh Lạng Sơn,25181
+6211,Xã Cao Lộc,Xã,20,Tỉnh Lạng Sơn,25179
+6220,Xã Công Sơn,Xã,20,Tỉnh Lạng Sơn,25176
+6253,Xã Văn Quan,Xã,20,Tỉnh Lạng Sơn,25506
+6280,Xã Điềm He,Xã,20,Tỉnh Lạng Sơn,25508
+6286,Xã Khánh Khê,Xã,20,Tỉnh Lạng Sơn,25526
+6298,Xã Yên Phúc,Xã,20,Tỉnh Lạng Sơn,25518
+6313,Xã Tri Lễ,Xã,20,Tỉnh Lạng Sơn,25516
+6316,Xã Tân Đoàn,Xã,20,Tỉnh Lạng Sơn,25523
+6325,Xã Bắc Sơn,Xã,20,Tỉnh Lạng Sơn,25456
+6337,Xã Tân Tri,Xã,20,Tỉnh Lạng Sơn,25463
+6349,Xã Hưng Vũ,Xã,20,Tỉnh Lạng Sơn,25474
+6364,Xã Vũ Lễ,Xã,20,Tỉnh Lạng Sơn,25465
+6367,Xã Vũ Lăng,Xã,20,Tỉnh Lạng Sơn,25470
+6376,Xã Nhất Hòa,Xã,20,Tỉnh Lạng Sơn,25468
+6385,Xã Hữu Lũng,Xã,20,Tỉnh Lạng Sơn,25606
+6391,Xã Yên Bình,Xã,20,Tỉnh Lạng Sơn,25613
+6400,Xã Hữu Liên,Xã,20,Tỉnh Lạng Sơn,25610
+6415,Xã Vân Nham,Xã,20,Tỉnh Lạng Sơn,25619
+6427,Xã Cai Kinh,Xã,20,Tỉnh Lạng Sơn,25608
+6436,Xã Thiện Tân,Xã,20,Tỉnh Lạng Sơn,25615
+6445,Xã Tân Thành,Xã,20,Tỉnh Lạng Sơn,25629
+6457,Xã Tuấn Sơn,Xã,20,Tỉnh Lạng Sơn,25632
+6463,Xã Chi Lăng,Xã,20,Tỉnh Lạng Sơn,25715
+6475,Xã Bằng Mạc,Xã,20,Tỉnh Lạng Sơn,25711
+6481,Xã Chiến Thắng,Xã,20,Tỉnh Lạng Sơn,25725
+6496,Xã Nhân Lý,Xã,20,Tỉnh Lạng Sơn,25719
+6505,Xã Vạn Linh,Xã,20,Tỉnh Lạng Sơn,25712
+6517,Xã Quan Sơn,Xã,20,Tỉnh Lạng Sơn,25718
+6526,Xã Na Dương,Xã,20,Tỉnh Lạng Sơn,25827
+6529,Xã Lộc Bình,Xã,20,Tỉnh Lạng Sơn,25806
+6541,Xã Mẫu Sơn,Xã,20,Tỉnh Lạng Sơn,25809
+6565,Xã Khuất Xá,Xã,20,Tỉnh Lạng Sơn,25831
+6577,Xã Thống Nhất,Xã,20,Tỉnh Lạng Sơn,25815
+6601,Xã Lợi Bác,Xã,20,Tỉnh Lạng Sơn,25828
+6607,Xã Xuân Dương,Xã,20,Tỉnh Lạng Sơn,25821
+6613,Xã Đình Lập,Xã,20,Tỉnh Lạng Sơn,25910
+6616,Xã Thái Bình,Xã,20,Tỉnh Lạng Sơn,25911
+6625,Xã Kiên Mộc,Xã,20,Tỉnh Lạng Sơn,25907
+6637,Xã Châu Sơn,Xã,20,Tỉnh Lạng Sơn,25917
+6652,Phường Hà Tu,Phường,22,Thành phố Quảng Ninh,1114
+6658,Phường Cao Xanh,Phường,22,Thành phố Quảng Ninh,1117
+6661,Phường Việt Hưng,Phường,22,Thành phố Quảng Ninh,1123
+6673,Phường Bãi Cháy,Phường,22,Thành phố Quảng Ninh,1119
+6676,Phường Hà Lầm,Phường,22,Thành phố Quảng Ninh,1111
+6685,Phường Hồng Gai,Phường,22,Thành phố Quảng Ninh,1106
+6688,Phường Hạ Long,Phường,22,Thành phố Quảng Ninh,1139
+6706,Phường Tuần Châu,Phường,22,Thành phố Quảng Ninh,1125
+6709,Phường Móng Cái 2,Phường,22,Thành phố Quảng Ninh,1525
+6712,Phường Móng Cái 1,Phường,22,Thành phố Quảng Ninh,1524
+6724,Xã Hải Sơn,Xã,22,Thành phố Quảng Ninh,1513
+6733,Xã Hải Ninh,Xã,22,Thành phố Quảng Ninh,1523
+6736,Phường Móng Cái 3,Phường,22,Thành phố Quảng Ninh,1526
+6757,Xã Vĩnh Thực,Xã,22,Thành phố Quảng Ninh,1519
+6760,Phường Mông Dương,Phường,22,Thành phố Quảng Ninh,1217
+6778,Phường Quang Hanh,Phường,22,Thành phố Quảng Ninh,1219
+6781,Phường Cửa Ông,Phường,22,Thành phố Quảng Ninh,1214
+6793,Phường Cẩm Phả,Phường,22,Thành phố Quảng Ninh,1222
+6799,Xã Hải Hòa,Xã,22,Thành phố Quảng Ninh,1215
+6811,Phường Uông Bí,Phường,22,Thành phố Quảng Ninh,2318
+6820,Phường Vàng Danh,Phường,22,Thành phố Quảng Ninh,2309
+6832,Phường Yên Tử,Phường,22,Thành phố Quảng Ninh,2317
+6838,Xã Bình Liêu,Xã,22,Thành phố Quảng Ninh,1706
+6841,Xã Hoành Mô,Xã,22,Thành phố Quảng Ninh,1709
+6856,Xã Lục Hồn,Xã,22,Thành phố Quảng Ninh,1711
+6862,Xã Tiên Yên,Xã,22,Thành phố Quảng Ninh,1906
+6874,Xã Điền Xá,Xã,22,Thành phố Quảng Ninh,1914
+6877,Xã Đông Ngũ,Xã,22,Thành phố Quảng Ninh,1909
+6886,Xã Hải Lạng,Xã,22,Thành phố Quảng Ninh,1916
+6895,Xã Đầm Hà,Xã,22,Thành phố Quảng Ninh,1815
+6913,Xã Quảng Tân,Xã,22,Thành phố Quảng Ninh,1807
+6922,Xã Quảng Hà,Xã,22,Thành phố Quảng Ninh,1606
+6931,Xã Quảng Đức,Xã,22,Thành phố Quảng Ninh,1610
+6946,Xã Đường Hoa,Xã,22,Thành phố Quảng Ninh,1612
+6967,Xã Cái Chiên,Xã,22,Thành phố Quảng Ninh,1621
+6970,Xã Ba Chẽ,Xã,22,Thành phố Quảng Ninh,2006
+6979,Xã Kỳ Thượng,Xã,22,Thành phố Quảng Ninh,1133
+6985,Xã Lương Minh,Xã,22,Thành phố Quảng Ninh,2010
+6994,Đặc khu Vân Đồn,Đặc khu,22,Thành phố Quảng Ninh,1318
+7030,Phường Hoành Bồ,Phường,22,Thành phố Quảng Ninh,1126
+7054,Xã Quảng La,Xã,22,Thành phố Quảng Ninh,1137
+7060,Xã Thống Nhất,Xã,22,Thành phố Quảng Ninh,1130
+7069,Phường Mạo Khê,Phường,22,Thành phố Quảng Ninh,2411
+7081,Phường Bình Khê,Phường,22,Thành phố Quảng Ninh,2418
+7090,Phường An Sinh,Phường,22,Thành phố Quảng Ninh,2419
+7093,Phường Đông Triều,Phường,22,Thành phố Quảng Ninh,2427
+7114,Phường Hoàng Quế,Phường,22,Thành phố Quảng Ninh,2414
+7132,Phường Quảng Yên,Phường,22,Thành phố Quảng Ninh,2206
+7135,Phường Đông Mai,Phường,22,Thành phố Quảng Ninh,2212
+7147,Phường Hiệp Hòa,Phường,22,Thành phố Quảng Ninh,2215
+7168,Phường Hà An,Phường,22,Thành phố Quảng Ninh,2207
+7180,Phường Liên Hòa,Phường,22,Thành phố Quảng Ninh,2222
+7183,Phường Phong Cốc,Phường,22,Thành phố Quảng Ninh,2219
+7192,Đặc khu Cô Tô,Đặc khu,22,Thành phố Quảng Ninh,1409
+7210,Phường Bắc Giang,Phường,24,Thành phố Bắc Ninh,26122
+7228,Phường Đa Mai,Phường,24,Thành phố Bắc Ninh,26113
+7246,Xã Xuân Lương,Xã,24,Thành phố Bắc Ninh,26713
+7264,Xã Tam Tiến,Xã,24,Thành phố Bắc Ninh,26714
+7282,Xã Đồng Kỳ,Xã,24,Thành phố Bắc Ninh,26724
+7288,Xã Yên Thế,Xã,24,Thành phố Bắc Ninh,26727
+7294,Phường Bố Hạ,Phường,24,Thành phố Bắc Ninh,26723
+7306,Xã Nhã Nam,Xã,24,Thành phố Bắc Ninh,26811
+7330,Xã Phúc Hoà,Xã,24,Thành phố Bắc Ninh,26809
+7333,Xã Quang Trung,Xã,24,Thành phố Bắc Ninh,26813
+7339,Xã Tân Yên,Xã,24,Thành phố Bắc Ninh,26830
+7351,Xã Ngọc Thiện,Xã,24,Thành phố Bắc Ninh,26825
+7375,Phường Lạng Giang,Phường,24,Thành phố Bắc Ninh,26629
+7381,Xã Tiên Lục,Xã,24,Thành phố Bắc Ninh,26618
+7399,Phường Kép,Phường,24,Thành phố Bắc Ninh,26610
+7420,Xã Mỹ Thái,Xã,24,Thành phố Bắc Ninh,26622
+7432,Xã Tân Dĩnh,Xã,24,Thành phố Bắc Ninh,26626
+7444,Phường Lục Nam,Phường,24,Thành phố Bắc Ninh,26333
+7450,Xã Đông Phú,Xã,24,Thành phố Bắc Ninh,26310
+7462,Xã Bảo Đài,Xã,24,Thành phố Bắc Ninh,26313
+7486,Xã Nghĩa Phương,Xã,24,Thành phố Bắc Ninh,26327
+7489,Xã Trường Sơn,Xã,24,Thành phố Bắc Ninh,26330
+7492,Xã Lục Sơn,Xã,24,Thành phố Bắc Ninh,26332
+7498,Xã Bắc Lũng,Xã,24,Thành phố Bắc Ninh,26322
+7519,Xã Cẩm Lý,Xã,24,Thành phố Bắc Ninh,26321
+7525,Phường Chũ,Phường,24,Thành phố Bắc Ninh,26506
+7531,Xã Tân Sơn,Xã,24,Thành phố Bắc Ninh,26517
+7534,Xã Sa Lý,Xã,24,Thành phố Bắc Ninh,26514
+7537,Xã Biên Sơn,Xã,24,Thành phố Bắc Ninh,26521
+7543,Xã Sơn Hải,Xã,24,Thành phố Bắc Ninh,26519
+7552,Xã Kiên Lao,Xã,24,Thành phố Bắc Ninh,26526
+7573,Xã Biển Động,Xã,24,Thành phố Bắc Ninh,26512
+7582,Xã Lục Ngạn,Xã,24,Thành phố Bắc Ninh,26536
+7594,Xã Đèo Gia,Xã,24,Thành phố Bắc Ninh,26534
+7603,Xã Nam Dương,Xã,24,Thành phố Bắc Ninh,26529
+7612,Phường Phượng Sơn,Phường,24,Thành phố Bắc Ninh,26531
+7615,Xã Sơn Động,Xã,24,Thành phố Bắc Ninh,26429
+7616,Xã Tây Yên Tử,Xã,24,Thành phố Bắc Ninh,26427
+7621,Xã Vân Sơn,Xã,24,Thành phố Bắc Ninh,26410
+7627,Xã Đại Sơn,Xã,24,Thành phố Bắc Ninh,26414
+7642,Xã Yên Định,Xã,24,Thành phố Bắc Ninh,26418
+7654,Xã An Lạc,Xã,24,Thành phố Bắc Ninh,26421
+7663,Xã Tuấn Đạo,Xã,24,Thành phố Bắc Ninh,26425
+7672,Xã Dương Hưu,Xã,24,Thành phố Bắc Ninh,26422
+7681,Phường Yên Dũng,Phường,24,Thành phố Bắc Ninh,26227
+7682,Phường Tân An,Phường,24,Thành phố Bắc Ninh,26215
+7696,Phường Tiền Phong,Phường,24,Thành phố Bắc Ninh,26219
+7699,Phường Tân Tiến,Phường,24,Thành phố Bắc Ninh,26117
+7735,Xã Đồng Việt,Xã,24,Thành phố Bắc Ninh,26226
+7738,Phường Cảnh Thụy,Phường,24,Thành phố Bắc Ninh,26207
+7774,Phường Tự Lạn,Phường,24,Thành phố Bắc Ninh,26162
+7777,Phường Việt Yên,Phường,24,Thành phố Bắc Ninh,26175
+7795,Phường Nếnh,Phường,24,Thành phố Bắc Ninh,26169
+7798,Phường Vân Hà,Phường,24,Thành phố Bắc Ninh,26166
+7822,Xã Hoàng Vân,Xã,24,Thành phố Bắc Ninh,26912
+7840,Phường Hiệp Hòa,Phường,24,Thành phố Bắc Ninh,26932
+7864,Xã Hợp Thịnh,Xã,24,Thành phố Bắc Ninh,26920
+7870,Xã Xuân Cẩm,Xã,24,Thành phố Bắc Ninh,26924
+9169,Phường Vũ Ninh,Phường,24,Thành phố Bắc Ninh,16111
+9187,Phường Kinh Bắc,Phường,24,Thành phố Bắc Ninh,16114
+9190,Phường Võ Cường,Phường,24,Thành phố Bắc Ninh,16118
+9193,Phường Yên Phong,Phường,24,Thành phố Bắc Ninh,16220
+9202,Xã Tam Giang,Xã,24,Thành phố Bắc Ninh,16215
+9205,Xã Yên Trung,Xã,24,Thành phố Bắc Ninh,16213
+9208,Xã Tam Đa,Xã,24,Thành phố Bắc Ninh,16211
+9238,Xã Văn Môn,Xã,24,Thành phố Bắc Ninh,16218
+9247,Phường Quế Võ,Phường,24,Thành phố Bắc Ninh,16827
+9253,Phường Nhân Hòa,Phường,24,Thành phố Bắc Ninh,16811
+9265,Phường Phương Liễu,Phường,24,Thành phố Bắc Ninh,16814
+9286,Phường Nam Sơn,Phường,24,Thành phố Bắc Ninh,16121
+9292,Phường Phù Lãng,Phường,24,Thành phố Bắc Ninh,16826
+9295,Phường Bồng Lai,Phường,24,Thành phố Bắc Ninh,16820
+9301,Phường Đào Viên,Phường,24,Thành phố Bắc Ninh,16822
+9313,Phường Chi Lăng,Phường,24,Thành phố Bắc Ninh,16819
+9319,Phường Tiên Du,Phường,24,Thành phố Bắc Ninh,16420
+9325,Phường Hạp Lĩnh,Phường,24,Thành phố Bắc Ninh,16120
+9334,Xã Liên Bão,Xã,24,Thành phố Bắc Ninh,16419
+9340,Xã Đại Đồng,Xã,24,Thành phố Bắc Ninh,16410
+9343,Xã Tân Chi,Xã,24,Thành phố Bắc Ninh,16416
+9349,Xã Phật Tích,Xã,24,Thành phố Bắc Ninh,16413
+9367,Phường Từ Sơn,Phường,24,Thành phố Bắc Ninh,16318
+9370,Phường Tam Sơn,Phường,24,Thành phố Bắc Ninh,16309
+9379,Phường Phù Khê,Phường,24,Thành phố Bắc Ninh,16312
+9385,Phường Đồng Nguyên,Phường,24,Thành phố Bắc Ninh,16307
+9400,Phường Thuận Thành,Phường,24,Thành phố Bắc Ninh,16524
+9409,Phường Mão Điền,Phường,24,Thành phố Bắc Ninh,16522
+9427,Phường Trí Quả,Phường,24,Thành phố Bắc Ninh,16510
+9430,Phường Trạm Lộ,Phường,24,Thành phố Bắc Ninh,16520
+9433,Phường Song Liễu,Phường,24,Thành phố Bắc Ninh,16514
+9445,Phường Ninh Xá,Phường,24,Thành phố Bắc Ninh,16518
+9454,Phường Gia Bình,Phường,24,Thành phố Bắc Ninh,16706
+9466,Xã Cao Đức,Xã,24,Thành phố Bắc Ninh,16710
+9469,Xã Đại Lai,Xã,24,Thành phố Bắc Ninh,16713
+9475,Phường Nhân Thắng,Phường,24,Thành phố Bắc Ninh,16708
+9487,Xã Đông Cứu,Xã,24,Thành phố Bắc Ninh,16717
+9496,Phường Lương Tài,Phường,24,Thành phố Bắc Ninh,16620
+9499,Xã Trung Kênh,Xã,24,Thành phố Bắc Ninh,16611
+9523,Xã Trung Chính,Xã,24,Thành phố Bắc Ninh,16607
+9529,Xã Lâm Thao,Xã,24,Thành phố Bắc Ninh,16618
+4792,Phường Tân Hòa,Phường,25,Tỉnh Phú Thọ,36111
+4795,Phường Hòa Bình,Phường,25,Tỉnh Phú Thọ,36122
+4828,Phường Thống Nhất,Phường,25,Tỉnh Phú Thọ,36118
+4831,Xã Đà Bắc,Xã,25,Tỉnh Phú Thọ,36306
+4846,Xã Đức Nhàn,Xã,25,Tỉnh Phú Thọ,36326
+4849,Xã Tân Pheo,Xã,25,Tỉnh Phú Thọ,36310
+4873,Xã Quy Đức,Xã,25,Tỉnh Phú Thọ,36327
+4876,Xã Cao Sơn,Xã,25,Tỉnh Phú Thọ,36322
+4891,Xã Tiền Phong,Xã,25,Tỉnh Phú Thọ,36321
+4894,Phường Kỳ Sơn,Phường,25,Tỉnh Phú Thọ,36121
+4897,Xã Thịnh Minh,Xã,25,Tỉnh Phú Thọ,36127
+4924,Xã Lương Sơn,Xã,25,Tỉnh Phú Thọ,36256
+4960,Xã Liên Sơn,Xã,25,Tỉnh Phú Thọ,36275
+4978,Xã Kim Bôi,Xã,25,Tỉnh Phú Thọ,36925
+4990,Xã Nật Sơn,Xã,25,Tỉnh Phú Thọ,36937
+5014,Xã Mường Động,Xã,25,Tỉnh Phú Thọ,36934
+5047,Xã Cao Dương,Xã,25,Tỉnh Phú Thọ,36272
+5068,Xã Hợp Kim,Xã,25,Tỉnh Phú Thọ,36936
+5086,Xã Dũng Tiến,Xã,25,Tỉnh Phú Thọ,36935
+5089,Xã Cao Phong,Xã,25,Tỉnh Phú Thọ,36506
+5092,Xã Thung Nai,Xã,25,Tỉnh Phú Thọ,36511
+5116,Xã Mường Thàng,Xã,25,Tỉnh Phú Thọ,36519
+5128,Xã Tân Lạc,Xã,25,Tỉnh Phú Thọ,36580
+5134,Xã Mường Hoa,Xã,25,Tỉnh Phú Thọ,36583
+5152,Xã Vân Sơn,Xã,25,Tỉnh Phú Thọ,36568
+5158,Xã Mường Bi,Xã,25,Tỉnh Phú Thọ,36581
+5191,Xã Toàn Thắng,Xã,25,Tỉnh Phú Thọ,36582
+5200,Xã Mai Châu,Xã,25,Tỉnh Phú Thọ,36406
+5206,Xã Tân Mai,Xã,25,Tỉnh Phú Thọ,36429
+5212,Xã Pà Cò,Xã,25,Tỉnh Phú Thọ,36414
+5245,Xã Bao La,Xã,25,Tỉnh Phú Thọ,36418
+5251,Xã Mai Hạ,Xã,25,Tỉnh Phú Thọ,36423
+5266,Xã Lạc Sơn,Xã,25,Tỉnh Phú Thọ,36635
+5287,Xã Mường Vang,Xã,25,Tỉnh Phú Thọ,36636
+5290,Xã Nhân Nghĩa,Xã,25,Tỉnh Phú Thọ,36615
+5293,Xã Thượng Cốc,Xã,25,Tỉnh Phú Thọ,36618
+5305,Xã Yên Phú,Xã,25,Tỉnh Phú Thọ,36607
+5323,Xã Quyết Thắng,Xã,25,Tỉnh Phú Thọ,36619
+5329,Xã Ngọc Sơn,Xã,25,Tỉnh Phú Thọ,36624
+5347,Xã Đại Đồng,Xã,25,Tỉnh Phú Thọ,36637
+5353,Xã Yên Thủy,Xã,25,Tỉnh Phú Thọ,36719
+5362,Xã Lạc Lương,Xã,25,Tỉnh Phú Thọ,36711
+5386,Xã Yên Trị,Xã,25,Tỉnh Phú Thọ,36716
+5392,Xã Lạc Thủy,Xã,25,Tỉnh Phú Thọ,36821
+5395,Xã An Nghĩa,Xã,25,Tỉnh Phú Thọ,36822
+5425,Xã An Bình,Xã,25,Tỉnh Phú Thọ,36818
+7894,Phường Nông Trang,Phường,25,Tỉnh Phú Thọ,35120
+7900,Phường Việt Trì,Phường,25,Tỉnh Phú Thọ,35129
+7909,Phường Thanh Miếu,Phường,25,Tỉnh Phú Thọ,35107
+7918,Phường Vân Phú,Phường,25,Tỉnh Phú Thọ,35118
+7942,Phường Phú Thọ,Phường,25,Tỉnh Phú Thọ,35916
+7948,Phường Âu Cơ,Phường,25,Tỉnh Phú Thọ,35906
+7954,Phường Phong Châu,Phường,25,Tỉnh Phú Thọ,35907
+7969,Xã Đoan Hùng,Xã,25,Tỉnh Phú Thọ,35306
+7996,Xã Bằng Luân,Xã,25,Tỉnh Phú Thọ,35313
+7999,Xã Chí Đám,Xã,25,Tỉnh Phú Thọ,35308
+8023,Xã Tây Cốc,Xã,25,Tỉnh Phú Thọ,35319
+8038,Xã Chân Mộng,Xã,25,Tỉnh Phú Thọ,35331
+8053,Xã Hạ Hòa,Xã,25,Tỉnh Phú Thọ,35406
+8071,Xã Đan Thượng,Xã,25,Tỉnh Phú Thọ,35414
+8110,Xã Hiền Lương,Xã,25,Tỉnh Phú Thọ,35420
+8113,Xã Yên Kỳ,Xã,25,Tỉnh Phú Thọ,35436
+8134,Xã Văn Lang,Xã,25,Tỉnh Phú Thọ,35426
+8143,Xã Vĩnh Chân,Xã,25,Tỉnh Phú Thọ,35429
+8152,Xã Thanh Ba,Xã,25,Tỉnh Phú Thọ,35706
+8173,Xã Quảng Yên,Xã,25,Tỉnh Phú Thọ,35707
+8203,Xã Hoàng Cương,Xã,25,Tỉnh Phú Thọ,35720
+8209,Xã Đông Thành,Xã,25,Tỉnh Phú Thọ,35727
+8218,Xã Chí Tiên,Xã,25,Tỉnh Phú Thọ,35721
+8227,Xã Liên Minh,Xã,25,Tỉnh Phú Thọ,35733
+8230,Xã Phù Ninh,Xã,25,Tỉnh Phú Thọ,35220
+8236,Xã Phú Mỹ,Xã,25,Tỉnh Phú Thọ,35214
+8245,Xã Trạm Thản,Xã,25,Tỉnh Phú Thọ,35216
+8254,Xã Dân Chủ,Xã,25,Tỉnh Phú Thọ,35225
+8275,Xã Bình Phú,Xã,25,Tỉnh Phú Thọ,35222
+8290,Xã Yên Lập,Xã,25,Tỉnh Phú Thọ,35506
+8296,Xã Sơn Lương,Xã,25,Tỉnh Phú Thọ,35523
+8305,Xã Xuân Viên,Xã,25,Tỉnh Phú Thọ,35509
+8311,Xã Trung Sơn,Xã,25,Tỉnh Phú Thọ,35514
+8323,Xã Thượng Long,Xã,25,Tỉnh Phú Thọ,35516
+8338,Xã Minh Hòa,Xã,25,Tỉnh Phú Thọ,35521
+8341,Xã Cẩm Khê,Xã,25,Tỉnh Phú Thọ,35606
+8344,Xã Tiên Lương,Xã,25,Tỉnh Phú Thọ,35614
+8377,Xã Vân Bán,Xã,25,Tỉnh Phú Thọ,35618
+8398,Xã Phú Khê,Xã,25,Tỉnh Phú Thọ,35623
+8416,Xã Hùng Việt,Xã,25,Tỉnh Phú Thọ,35632
+8431,Xã Đồng Lương,Xã,25,Tỉnh Phú Thọ,35630
+8434,Xã Tam Nông,Xã,25,Tỉnh Phú Thọ,35976
+8443,Xã Hiền Quan,Xã,25,Tỉnh Phú Thọ,35962
+8467,Xã Vạn Xuân,Xã,25,Tỉnh Phú Thọ,35958
+8479,Xã Thọ Văn,Xã,25,Tỉnh Phú Thọ,35971
+8494,Xã Lâm Thao,Xã,25,Tỉnh Phú Thọ,35256
+8500,Xã Xuân Lũng,Xã,25,Tỉnh Phú Thọ,35260
+8515,Xã Hy Cương,Xã,25,Tỉnh Phú Thọ,35114
+8521,Xã Phùng Nguyên,Xã,25,Tỉnh Phú Thọ,35262
+8527,Xã Bản Nguyên,Xã,25,Tỉnh Phú Thọ,35266
+8542,Xã Thanh Sơn,Xã,25,Tỉnh Phú Thọ,35806
+8545,Xã Thu Cúc,Xã,25,Tỉnh Phú Thọ,35559
+8560,Xã Lai Đồng,Xã,25,Tỉnh Phú Thọ,35561
+8566,Xã Tân Sơn,Xã,25,Tỉnh Phú Thọ,35573
+8584,Xã Võ Miếu,Xã,25,Tỉnh Phú Thọ,35810
+8590,Xã Xuân Đài,Xã,25,Tỉnh Phú Thọ,35564
+8593,Xã Minh Đài,Xã,25,Tỉnh Phú Thọ,35571
+8611,Xã Văn Miếu,Xã,25,Tỉnh Phú Thọ,35812
+8614,Xã Cự Đồng,Xã,25,Tỉnh Phú Thọ,35825
+8620,Xã Long Cốc,Xã,25,Tỉnh Phú Thọ,35569
+8632,Xã Hương Cần,Xã,25,Tỉnh Phú Thọ,35823
+8635,Xã Khả Cửu,Xã,25,Tỉnh Phú Thọ,35814
+8656,Xã Yên Sơn,Xã,25,Tỉnh Phú Thọ,35819
+8662,Xã Đào Xá,Xã,25,Tỉnh Phú Thọ,35860
+8674,Xã Thanh Thủy,Xã,25,Tỉnh Phú Thọ,35856
+8686,Xã Tu Vũ,Xã,25,Tỉnh Phú Thọ,35867
+8707,Phường Vĩnh Yên,Phường,25,Tỉnh Phú Thọ,15116
+8716,Phường Vĩnh Phúc,Phường,25,Tỉnh Phú Thọ,15115
+8740,Phường Phúc Yên,Phường,25,Tỉnh Phú Thọ,15916
+8746,Phường Xuân Hòa,Phường,25,Tỉnh Phú Thọ,15910
+8761,Xã Lập Thạch,Xã,25,Tỉnh Phú Thọ,15406
+8770,Xã Hợp Lý,Xã,25,Tỉnh Phú Thọ,15414
+8773,Xã Yên Lãng,Xã,25,Tỉnh Phú Thọ,15524
+8782,Xã Hải Lựu,Xã,25,Tỉnh Phú Thọ,15512
+8788,Xã Thái Hòa,Xã,25,Tỉnh Phú Thọ,15412
+8812,Xã Liên Hòa,Xã,25,Tỉnh Phú Thọ,15409
+8824,Xã Tam Sơn,Xã,25,Tỉnh Phú Thọ,15506
+8842,Xã Tiên Lữ,Xã,25,Tỉnh Phú Thọ,15424
+8848,Xã Sông Lô,Xã,25,Tỉnh Phú Thọ,15523
+8866,Xã Sơn Đông,Xã,25,Tỉnh Phú Thọ,15421
+8869,Xã Tam Dương,Xã,25,Tỉnh Phú Thọ,15219
+8872,Xã Tam Dương Bắc,Xã,25,Tỉnh Phú Thọ,15221
+8896,Xã Hoàng An,Xã,25,Tỉnh Phú Thọ,15220
+8905,Xã Hội Thịnh,Xã,25,Tỉnh Phú Thọ,15214
+8911,Xã Tam Đảo,Xã,25,Tỉnh Phú Thọ,15313
+8914,Xã Đạo Trù,Xã,25,Tỉnh Phú Thọ,15309
+8923,Xã Đại Đình,Xã,25,Tỉnh Phú Thọ,15308
+8935,Xã Bình Nguyên,Xã,25,Tỉnh Phú Thọ,15820
+8944,Xã Bình Tuyền,Xã,25,Tỉnh Phú Thọ,15822
+8950,Xã Bình Xuyên,Xã,25,Tỉnh Phú Thọ,15819
+8971,Xã Xuân Lãng,Xã,25,Tỉnh Phú Thọ,15821
+9025,Xã Yên Lạc,Xã,25,Tỉnh Phú Thọ,15706
+9040,Xã Tề Lỗ,Xã,25,Tỉnh Phú Thọ,15711
+9043,Xã Tam Hồng,Xã,25,Tỉnh Phú Thọ,15712
+9052,Xã Nguyệt Đức,Xã,25,Tỉnh Phú Thọ,15722
+9064,Xã Liên Châu,Xã,25,Tỉnh Phú Thọ,15715
+9076,Xã Vĩnh Tường,Xã,25,Tỉnh Phú Thọ,15606
+9079,Xã Vĩnh An,Xã,25,Tỉnh Phú Thọ,15636
+9100,Xã Vĩnh Hưng,Xã,25,Tỉnh Phú Thọ,15635
+9106,Xã Vĩnh Thành,Xã,25,Tỉnh Phú Thọ,15637
+9112,Xã Thổ Tang,Xã,25,Tỉnh Phú Thọ,15612
+9154,Xã Vĩnh Phú,Xã,25,Tỉnh Phú Thọ,15631
+10507,Phường Thành Đông,Phường,31,Thành phố Hải Phòng,3128
+10525,Phường Hải Dương,Phường,31,Thành phố Hải Phòng,3127
+10532,Phường Lê Thanh Nghị,Phường,31,Thành phố Hải Phòng,3112
+10537,Phường Tân Hưng,Phường,31,Thành phố Hải Phòng,3120
+10543,Phường Việt Hòa,Phường,31,Thành phố Hải Phòng,3125
+10546,Phường Chí Linh,Phường,31,Thành phố Hải Phòng,3527
+10549,Phường Chu Văn An,Phường,31,Thành phố Hải Phòng,3526
+10552,Phường Nguyễn Trãi,Phường,31,Thành phố Hải Phòng,3529
+10570,Phường Trần Hưng Đạo,Phường,31,Thành phố Hải Phòng,3528
+10573,Phường Trần Nhân Tông,Phường,31,Thành phố Hải Phòng,3530
+10603,Phường Lê Đại Hành,Phường,31,Thành phố Hải Phòng,3531
+10606,Xã Nam Sách,Xã,31,Thành phố Hải Phòng,3556
+10615,Xã Hợp Tiến,Xã,31,Thành phố Hải Phòng,3564
+10633,Xã Trần Phú,Xã,31,Thành phố Hải Phòng,3566
+10642,Xã Thái Tân,Xã,31,Thành phố Hải Phòng,3570
+10645,Xã An Phú,Xã,31,Thành phố Hải Phòng,3557
+10660,Phường Ái Quốc,Phường,31,Thành phố Hải Phòng,3122
+10675,Phường Kinh Môn,Phường,31,Thành phố Hải Phòng,3431
+10678,Phường Bắc An Phụ,Phường,31,Thành phố Hải Phòng,3434
+10705,Xã Nam An Phụ,Xã,31,Thành phố Hải Phòng,3437
+10714,Phường Nhị Chiểu,Phường,31,Thành phố Hải Phòng,3436
+10726,Phường Phạm Sư Mạnh,Phường,31,Thành phố Hải Phòng,3435
+10729,Phường Trần Liễu,Phường,31,Thành phố Hải Phòng,3433
+10744,Phường Nguyễn Đại Năng,Phường,31,Thành phố Hải Phòng,3432
+10750,Xã Phú Thái,Xã,31,Thành phố Hải Phòng,3306
+10756,Xã Lai Khê,Xã,31,Thành phố Hải Phòng,3312
+10792,Xã An Thành,Xã,31,Thành phố Hải Phòng,3327
+10804,Xã Kim Thành,Xã,31,Thành phố Hải Phòng,3328
+10813,Xã Thanh Hà,Xã,31,Thành phố Hải Phòng,3206
+10816,Xã Hà Bắc,Xã,31,Thành phố Hải Phòng,3232
+10837,Phường Nam Đồng,Phường,31,Thành phố Hải Phòng,3121
+10843,Xã Hà Nam,Xã,31,Thành phố Hải Phòng,3233
+10846,Xã Hà Tây,Xã,31,Thành phố Hải Phòng,3231
+10882,Xã Hà Đông,Xã,31,Thành phố Hải Phòng,3234
+10888,Xã Cẩm Giang,Xã,31,Thành phố Hải Phòng,3606
+10891,Phường Tứ Minh,Phường,31,Thành phố Hải Phòng,3126
+10903,Xã Cẩm Giàng,Xã,31,Thành phố Hải Phòng,3626
+10909,Xã Tuệ Tĩnh,Xã,31,Thành phố Hải Phòng,3627
+10930,Xã Mao Điền,Xã,31,Thành phố Hải Phòng,3625
+10945,Xã Kẻ Sặt,Xã,31,Thành phố Hải Phòng,3706
+10966,Xã Bình Giang,Xã,31,Thành phố Hải Phòng,3724
+10972,Xã Đường An,Xã,31,Thành phố Hải Phòng,3725
+10993,Xã Thượng Hồng,Xã,31,Thành phố Hải Phòng,3726
+10999,Xã Gia Lộc,Xã,31,Thành phố Hải Phòng,3656
+11002,Phường Thạch Khôi,Phường,31,Thành phố Hải Phòng,3119
+11020,Xã Yết Kiêu,Xã,31,Thành phố Hải Phòng,3665
+11050,Xã Gia Phúc,Xã,31,Thành phố Hải Phòng,3657
+11065,Xã Trường Tân,Xã,31,Thành phố Hải Phòng,3679
+11074,Xã Tứ Kỳ,Xã,31,Thành phố Hải Phòng,3906
+11086,Xã Đại Sơn,Xã,31,Thành phố Hải Phòng,3912
+11113,Xã Tân Kỳ,Xã,31,Thành phố Hải Phòng,3916
+11131,Xã Chí Minh,Xã,31,Thành phố Hải Phòng,3907
+11140,Xã Lạc Phượng,Xã,31,Thành phố Hải Phòng,3924
+11146,Xã Nguyên Giáp,Xã,31,Thành phố Hải Phòng,3928
+11164,Xã Vĩnh Lại,Xã,31,Thành phố Hải Phòng,3834
+11167,Xã Tân An,Xã,31,Thành phố Hải Phòng,3836
+11203,Xã Ninh Giang,Xã,31,Thành phố Hải Phòng,3806
+11218,Xã Hồng Châu,Xã,31,Thành phố Hải Phòng,3837
+11224,Xã Khúc Thừa Dụ,Xã,31,Thành phố Hải Phòng,3835
+11239,Xã Thanh Miện,Xã,31,Thành phố Hải Phòng,3756
+11242,Xã Nguyễn Lương Bằng,Xã,31,Thành phố Hải Phòng,3777
+11254,Xã Bắc Thanh Miện,Xã,31,Thành phố Hải Phòng,3775
+11257,Xã Hải Hưng,Xã,31,Thành phố Hải Phòng,3776
+11284,Xã Nam Thanh Miện,Xã,31,Thành phố Hải Phòng,3778
+11311,Phường Hồng Bàng,Phường,31,Thành phố Hải Phòng,4117
+11329,Phường Ngô Quyền,Phường,31,Thành phố Hải Phòng,4219
+11359,Phường Gia Viên,Phường,31,Thành phố Hải Phòng,4213
+11383,Phường Lê Chân,Phường,31,Thành phố Hải Phòng,4721
+11407,Phường An Biên,Phường,31,Thành phố Hải Phòng,4707
+11411,Phường Đông Hải,Phường,31,Thành phố Hải Phòng,4815
+11413,Phường Hải An,Phường,31,Thành phố Hải Phòng,4814
+11443,Phường Kiến An,Phường,31,Thành phố Hải Phòng,4616
+11446,Phường Phù Liễn,Phường,31,Thành phố Hải Phòng,4617
+11455,Phường Đồ Sơn,Phường,31,Thành phố Hải Phòng,5014
+11473,Phường Bạch Đằng,Phường,31,Thành phố Hải Phòng,4318
+11488,Phường Lưu Kiếm,Phường,31,Thành phố Hải Phòng,4330
+11503,Xã Việt Khê,Xã,31,Thành phố Hải Phòng,4343
+11506,Phường Lê Ích Mộc,Phường,31,Thành phố Hải Phòng,4346
+11533,Phường Hòa Bình,Phường,31,Thành phố Hải Phòng,4308
+11542,Phường Nam Triệu,Phường,31,Thành phố Hải Phòng,4345
+11557,Phường Thiên Hương,Phường,31,Thành phố Hải Phòng,4338
+11560,Phường Thủy Nguyên,Phường,31,Thành phố Hải Phòng,4344
+11581,Phường An Dương,Phường,31,Thành phố Hải Phòng,4422
+11593,Phường An Phong,Phường,31,Thành phố Hải Phòng,4424
+11602,Phường Hồng An,Phường,31,Thành phố Hải Phòng,4118
+11617,Phường An Hải,Phường,31,Thành phố Hải Phòng,4423
+11629,Xã An Lão,Xã,31,Thành phố Hải Phòng,4506
+11635,Xã An Trường,Xã,31,Thành phố Hải Phòng,4526
+11647,Xã An Quang,Xã,31,Thành phố Hải Phòng,4525
+11668,Xã An Khánh,Xã,31,Thành phố Hải Phòng,4524
+11674,Xã An Hưng,Xã,31,Thành phố Hải Phòng,4523
+11680,Xã Kiến Thụy,Xã,31,Thành phố Hải Phòng,5124
+11689,Phường Hưng Đạo,Phường,31,Thành phố Hải Phòng,4907
+11692,Phường Dương Kinh,Phường,31,Thành phố Hải Phòng,4912
+11713,Xã Nghi Dương,Xã,31,Thành phố Hải Phòng,5127
+11725,Xã Kiến Minh,Xã,31,Thành phố Hải Phòng,5125
+11728,Xã Kiến Hưng,Xã,31,Thành phố Hải Phòng,5115
+11737,Phường Nam Đồ Sơn,Phường,31,Thành phố Hải Phòng,5013
+11749,Xã Kiến Hải,Xã,31,Thành phố Hải Phòng,5126
+11755,Xã Tiên Lãng,Xã,31,Thành phố Hải Phòng,5206
+11761,Xã Quyết Thắng,Xã,31,Thành phố Hải Phòng,5229
+11779,Xã Tân Minh,Xã,31,Thành phố Hải Phòng,5217
+11791,Xã Tiên Minh,Xã,31,Thành phố Hải Phòng,5218
+11806,Xã Chấn Hưng,Xã,31,Thành phố Hải Phòng,5230
+11809,Xã Hùng Thắng,Xã,31,Thành phố Hải Phòng,5224
+11824,Xã Vĩnh Bảo,Xã,31,Thành phố Hải Phòng,5306
+11836,Xã Vĩnh Thịnh,Xã,31,Thành phố Hải Phòng,5338
+11842,Xã Vĩnh Thuận,Xã,31,Thành phố Hải Phòng,5339
+11848,Xã Vĩnh Hòa,Xã,31,Thành phố Hải Phòng,5314
+11875,Xã Vĩnh Hải,Xã,31,Thành phố Hải Phòng,5319
+11887,Xã Vĩnh Am,Xã,31,Thành phố Hải Phòng,5337
+11911,Xã Nguyễn Bỉnh Khiêm,Xã,31,Thành phố Hải Phòng,5336
+11914,Đặc khu Cát Hải,Đặc khu,31,Thành phố Hải Phòng,5418
+11948,Đặc khu Bạch Long Vĩ,Đặc khu,31,Thành phố Hải Phòng,5506
+11953,Phường Phố Hiến,Phường,33,Tỉnh Hưng Yên,17123
+11977,Xã Tân Hưng,Xã,33,Tỉnh Hưng Yên,17121
+11980,Phường Hồng Châu,Phường,33,Tỉnh Hưng Yên,17110
+11983,Phường Sơn Nam,Phường,33,Tỉnh Hưng Yên,17124
+11992,Xã Lạc Đạo,Xã,33,Tỉnh Hưng Yên,17607
+11995,Xã Đại Đồng,Xã,33,Tỉnh Hưng Yên,17609
+12004,Xã Như Quỳnh,Xã,33,Tỉnh Hưng Yên,17606
+12019,Xã Văn Giang,Xã,33,Tỉnh Hưng Yên,17656
+12025,Xã Phụng Công,Xã,33,Tỉnh Hưng Yên,17659
+12031,Xã Nghĩa Trụ,Xã,33,Tỉnh Hưng Yên,17660
+12049,Xã Mễ Sở,Xã,33,Tỉnh Hưng Yên,17666
+12064,Xã Nguyễn Văn Linh,Xã,33,Tỉnh Hưng Yên,17707
+12070,Xã Hoàn Long,Xã,33,Tỉnh Hưng Yên,17712
+12073,Xã Yên Mỹ,Xã,33,Tỉnh Hưng Yên,17706
+12091,Xã Việt Yên,Xã,33,Tỉnh Hưng Yên,17716
+12103,Phường Mỹ Hào,Phường,33,Tỉnh Hưng Yên,17519
+12127,Phường Thượng Hồng,Phường,33,Tỉnh Hưng Yên,17521
+12133,Phường Đường Hào,Phường,33,Tỉnh Hưng Yên,17520
+12142,Xã Ân Thi,Xã,33,Tỉnh Hưng Yên,17406
+12148,Xã Phạm Ngũ Lão,Xã,33,Tỉnh Hưng Yên,17427
+12166,Xã Xuân Trúc,Xã,33,Tỉnh Hưng Yên,17414
+12184,Xã Nguyễn Trãi,Xã,33,Tỉnh Hưng Yên,17420
+12196,Xã Hồng Quang,Xã,33,Tỉnh Hưng Yên,17425
+12205,Xã Khoái Châu,Xã,33,Tỉnh Hưng Yên,17806
+12223,Xã Triệu Việt Vương,Xã,33,Tỉnh Hưng Yên,17831
+12238,Xã Việt Tiến,Xã,33,Tỉnh Hưng Yên,17832
+12247,Xã Châu Ninh,Xã,33,Tỉnh Hưng Yên,17833
+12271,Xã Chí Minh,Xã,33,Tỉnh Hưng Yên,17826
+12280,Xã Lương Bằng,Xã,33,Tỉnh Hưng Yên,17906
+12286,Xã Nghĩa Dân,Xã,33,Tỉnh Hưng Yên,17907
+12313,Xã Đức Hợp,Xã,33,Tỉnh Hưng Yên,17918
+12322,Xã Hiệp Cường,Xã,33,Tỉnh Hưng Yên,17922
+12337,Xã Hoàng Hoa Thám,Xã,33,Tỉnh Hưng Yên,17222
+12361,Xã Tiên Hoa,Xã,33,Tỉnh Hưng Yên,17223
+12364,Xã Tiên Lữ,Xã,33,Tỉnh Hưng Yên,17221
+12391,Xã Quang Hưng,Xã,33,Tỉnh Hưng Yên,17309
+12406,Xã Đoàn Đào,Xã,33,Tỉnh Hưng Yên,17311
+12424,Xã Tiên Tiến,Xã,33,Tỉnh Hưng Yên,17315
+12427,Xã Tống Trân,Xã,33,Tỉnh Hưng Yên,17319
+12452,Phường Trần Hưng Đạo,Phường,33,Tỉnh Hưng Yên,6106
+12454,Phường Trần Lãm,Phường,33,Tỉnh Hưng Yên,6122
+12466,Phường Vũ Phúc,Phường,33,Tỉnh Hưng Yên,6119
+12472,Xã Quỳnh Phụ,Xã,33,Tỉnh Hưng Yên,6644
+12499,Xã A Sào,Xã,33,Tỉnh Hưng Yên,6675
+12511,Xã Minh Thọ,Xã,33,Tỉnh Hưng Yên,6645
+12517,Xã Ngọc Lâm,Xã,33,Tỉnh Hưng Yên,6648
+12523,Xã Phụ Dực,Xã,33,Tỉnh Hưng Yên,6676
+12526,Xã Đồng Bằng,Xã,33,Tỉnh Hưng Yên,6649
+12532,Xã Nguyễn Du,Xã,33,Tỉnh Hưng Yên,6646
+12577,Xã Quỳnh An,Xã,33,Tỉnh Hưng Yên,6647
+12583,Xã Tân Tiến,Xã,33,Tỉnh Hưng Yên,6677
+12586,Xã Hưng Hà,Xã,33,Tỉnh Hưng Yên,6706
+12595,Xã Ngự Thiên,Xã,33,Tỉnh Hưng Yên,6745
+12613,Xã Long Hưng,Xã,33,Tỉnh Hưng Yên,6746
+12619,Xã Diên Hà,Xã,33,Tỉnh Hưng Yên,6744
+12631,Xã Thần Khê,Xã,33,Tỉnh Hưng Yên,6743
+12634,Xã Tiên La,Xã,33,Tỉnh Hưng Yên,6741
+12676,Xã Lê Quý Đôn,Xã,33,Tỉnh Hưng Yên,6742
+12685,Xã Hồng Minh,Xã,33,Tỉnh Hưng Yên,6738
+12688,Xã Đông Hưng,Xã,33,Tỉnh Hưng Yên,6806
+12694,Xã Bắc Đông Hưng,Xã,33,Tỉnh Hưng Yên,6850
+12700,Xã Bắc Tiên Hưng,Xã,33,Tỉnh Hưng Yên,6854
+12736,Xã Đông Tiên Hưng,Xã,33,Tỉnh Hưng Yên,6853
+12745,Xã Bắc Đông Quan,Xã,33,Tỉnh Hưng Yên,6856
+12754,Xã Tiên Hưng,Xã,33,Tỉnh Hưng Yên,6852
+12763,Xã Nam Tiên Hưng,Xã,33,Tỉnh Hưng Yên,6855
+12775,Xã Nam Đông Hưng,Xã,33,Tỉnh Hưng Yên,6851
+12793,Xã Đông Quan,Xã,33,Tỉnh Hưng Yên,6843
+12817,Phường Trà Lý,Phường,33,Tỉnh Hưng Yên,6126
+12826,Xã Thái Thụy,Xã,33,Tỉnh Hưng Yên,6454
+12850,Xã Tây Thụy Anh,Xã,33,Tỉnh Hưng Yên,6458
+12859,Xã Bắc Thụy Anh,Xã,33,Tỉnh Hưng Yên,6457
+12862,Xã Đông Thụy Anh,Xã,33,Tỉnh Hưng Yên,6456
+12865,Xã Thụy Anh,Xã,33,Tỉnh Hưng Yên,6455
+12904,Xã Nam Thụy Anh,Xã,33,Tỉnh Hưng Yên,6459
+12916,Xã Bắc Thái Ninh,Xã,33,Tỉnh Hưng Yên,6462
+12919,Xã Tây Thái Ninh,Xã,33,Tỉnh Hưng Yên,6463
+12922,Xã Thái Ninh,Xã,33,Tỉnh Hưng Yên,6460
+12943,Xã Đông Thái Ninh,Xã,33,Tỉnh Hưng Yên,6461
+12961,Xã Nam Thái Ninh,Xã,33,Tỉnh Hưng Yên,6464
+12970,Xã Tiền Hải,Xã,33,Tỉnh Hưng Yên,6306
+12988,Xã Đông Tiền Hải,Xã,33,Tỉnh Hưng Yên,6341
+13003,Xã Đồng Châu,Xã,33,Tỉnh Hưng Yên,6344
+13021,Xã Ái Quốc,Xã,33,Tỉnh Hưng Yên,6325
+13039,Xã Tây Tiền Hải,Xã,33,Tỉnh Hưng Yên,6342
+13057,Xã Nam Cường,Xã,33,Tỉnh Hưng Yên,6338
+13063,Xã Nam Tiền Hải,Xã,33,Tỉnh Hưng Yên,6343
+13066,Xã Hưng Phú,Xã,33,Tỉnh Hưng Yên,6345
+13075,Xã Kiến Xương,Xã,33,Tỉnh Hưng Yên,6206
+13093,Xã Trà Giang,Xã,33,Tỉnh Hưng Yên,6216
+13096,Xã Bình Nguyên,Xã,33,Tỉnh Hưng Yên,6222
+13120,Xã Lê Lợi,Xã,33,Tỉnh Hưng Yên,6213
+13132,Xã Quang Lịch,Xã,33,Tỉnh Hưng Yên,6224
+13141,Xã Vũ Quý,Xã,33,Tỉnh Hưng Yên,6227
+13159,Xã Hồng Vũ,Xã,33,Tỉnh Hưng Yên,6229
+13183,Xã Bình Thanh,Xã,33,Tỉnh Hưng Yên,6235
+13186,Xã Bình Định,Xã,33,Tỉnh Hưng Yên,6237
+13192,Xã Vũ Thư,Xã,33,Tỉnh Hưng Yên,6906
+13219,Xã Vạn Xuân,Xã,33,Tỉnh Hưng Yên,6940
+13222,Xã Thư Trì,Xã,33,Tỉnh Hưng Yên,6936
+13225,Phường Thái Bình,Phường,33,Tỉnh Hưng Yên,6125
+13246,Xã Tân Thuận,Xã,33,Tỉnh Hưng Yên,6937
+13264,Xã Thư Vũ,Xã,33,Tỉnh Hưng Yên,6938
+13279,Xã Vũ Tiên,Xã,33,Tỉnh Hưng Yên,6939
+13285,Phường Phủ Lý,Phường,37,Tỉnh Ninh Bình,18128
+13291,Phường Phù Vân,Phường,37,Tỉnh Ninh Bình,18113
+13318,Phường Châu Sơn,Phường,37,Tỉnh Ninh Bình,18115
+13324,Phường Duy Tiên,Phường,37,Tỉnh Ninh Bình,18224
+13330,Phường Duy Tân,Phường,37,Tỉnh Ninh Bình,18225
+13336,Phường Duy Hà,Phường,37,Tỉnh Ninh Bình,18226
+13348,Phường Đồng Văn,Phường,37,Tỉnh Ninh Bình,18216
+13363,Phường Tiên Sơn,Phường,37,Tỉnh Ninh Bình,18219
+13366,Phường Hà Nam,Phường,37,Tỉnh Ninh Bình,18127
+13384,Phường Kim Bảng,Phường,37,Tỉnh Ninh Bình,18327
+13393,Phường Lê Hồ,Phường,37,Tỉnh Ninh Bình,18313
+13396,Phường Nguyễn Úy,Phường,37,Tỉnh Ninh Bình,18314
+13402,Phường Kim Thanh,Phường,37,Tỉnh Ninh Bình,18326
+13420,Phường Tam Chúc,Phường,37,Tỉnh Ninh Bình,18324
+13435,Phường Lý Thường Kiệt,Phường,37,Tỉnh Ninh Bình,18325
+13444,Phường Liêm Tuyền,Phường,37,Tỉnh Ninh Bình,18129
+13456,Xã Liêm Hà,Xã,37,Tỉnh Ninh Bình,18423
+13474,Xã Tân Thanh,Xã,37,Tỉnh Ninh Bình,18421
+13483,Xã Thanh Bình,Xã,37,Tỉnh Ninh Bình,18424
+13489,Xã Thanh Lâm,Xã,37,Tỉnh Ninh Bình,18425
+13495,Xã Thanh Liêm,Xã,37,Tỉnh Ninh Bình,18426
+13501,Xã Bình Mỹ,Xã,37,Tỉnh Ninh Bình,18506
+13504,Xã Bình Lục,Xã,37,Tỉnh Ninh Bình,18525
+13531,Xã Bình Giang,Xã,37,Tỉnh Ninh Bình,18526
+13540,Xã Bình An,Xã,37,Tỉnh Ninh Bình,18508
+13558,Xã Bình Sơn,Xã,37,Tỉnh Ninh Bình,18527
+13573,Xã Lý Nhân,Xã,37,Tỉnh Ninh Bình,18629
+13579,Xã Bắc Lý,Xã,37,Tỉnh Ninh Bình,18609
+13591,Xã Nam Xang,Xã,37,Tỉnh Ninh Bình,18630
+13594,Xã Trần Thương,Xã,37,Tỉnh Ninh Bình,18631
+13597,Xã Vĩnh Trụ,Xã,37,Tỉnh Ninh Bình,18606
+13609,Xã Nhân Hà,Xã,37,Tỉnh Ninh Bình,18632
+13627,Xã Nam Lý,Xã,37,Tỉnh Ninh Bình,18633
+13669,Phường Nam Định,Phường,37,Tỉnh Ninh Bình,7131
+13684,Phường Thiên Trường,Phường,37,Tỉnh Ninh Bình,7139
+13693,Phường Đông A,Phường,37,Tỉnh Ninh Bình,7133
+13699,Phường Thành Nam,Phường,37,Tỉnh Ninh Bình,7135
+13708,Phường Mỹ Lộc,Phường,37,Tỉnh Ninh Bình,7137
+13741,Xã Vụ Bản,Xã,37,Tỉnh Ninh Bình,7274
+13750,Xã Minh Tân,Xã,37,Tỉnh Ninh Bình,7272
+13753,Xã Hiển Khánh,Xã,37,Tỉnh Ninh Bình,7268
+13777,Phường Trường Thi,Phường,37,Tỉnh Ninh Bình,7119
+13786,Xã Liên Minh,Xã,37,Tỉnh Ninh Bình,7258
+13795,Xã Ý Yên,Xã,37,Tỉnh Ninh Bình,7338
+13807,Xã Tân Minh,Xã,37,Tỉnh Ninh Bình,7309
+13822,Xã Phong Doanh,Xã,37,Tỉnh Ninh Bình,7341
+13834,Xã Vũ Dương,Xã,37,Tỉnh Ninh Bình,7340
+13864,Xã Vạn Thắng,Xã,37,Tỉnh Ninh Bình,7339
+13870,Xã Yên Cường,Xã,37,Tỉnh Ninh Bình,7331
+13879,Xã Yên Đồng,Xã,37,Tỉnh Ninh Bình,7328
+13891,Xã Nghĩa Hưng,Xã,37,Tỉnh Ninh Bình,7431
+13894,Xã Rạng Đông,Xã,37,Tỉnh Ninh Bình,7421
+13900,Xã Đồng Thịnh,Xã,37,Tỉnh Ninh Bình,7408
+13918,Xã Nghĩa Sơn,Xã,37,Tỉnh Ninh Bình,7414
+13927,Xã Hồng Phong,Xã,37,Tỉnh Ninh Bình,7432
+13939,Xã Quỹ Nhất,Xã,37,Tỉnh Ninh Bình,7417
+13957,Xã Nghĩa Lâm,Xã,37,Tỉnh Ninh Bình,7423
+13966,Xã Nam Trực,Xã,37,Tỉnh Ninh Bình,7526
+13972,Phường Vị Khê,Phường,37,Tỉnh Ninh Bình,7134
+13984,Phường Hồng Quang,Phường,37,Tỉnh Ninh Bình,7515
+13987,Xã Nam Hồng,Xã,37,Tỉnh Ninh Bình,7509
+14005,Xã Nam Ninh,Xã,37,Tỉnh Ninh Bình,7529
+14011,Xã Nam Minh,Xã,37,Tỉnh Ninh Bình,7527
+14014,Xã Nam Đồng,Xã,37,Tỉnh Ninh Bình,7528
+14026,Xã Cổ Lễ,Xã,37,Tỉnh Ninh Bình,7606
+14038,Xã Ninh Giang,Xã,37,Tỉnh Ninh Bình,7627
+14053,Xã Trực Ninh,Xã,37,Tỉnh Ninh Bình,7628
+14056,Xã Cát Thành,Xã,37,Tỉnh Ninh Bình,7622
+14062,Xã Quang Hưng,Xã,37,Tỉnh Ninh Bình,7629
+14071,Xã Minh Thái,Xã,37,Tỉnh Ninh Bình,7630
+14077,Xã Ninh Cường,Xã,37,Tỉnh Ninh Bình,7617
+14089,Xã Xuân Trường,Xã,37,Tỉnh Ninh Bình,7706
+14095,Xã Xuân Hồng,Xã,37,Tỉnh Ninh Bình,7721
+14104,Xã Xuân Giang,Xã,37,Tỉnh Ninh Bình,7716
+14122,Xã Xuân Hưng,Xã,37,Tỉnh Ninh Bình,7726
+14161,Xã Giao Minh,Xã,37,Tỉnh Ninh Bình,7828
+14167,Xã Giao Thủy,Xã,37,Tỉnh Ninh Bình,7806
+14179,Xã Giao Hưng,Xã,37,Tỉnh Ninh Bình,7831
+14182,Xã Giao Hòa,Xã,37,Tỉnh Ninh Bình,7829
+14194,Xã Giao Bình,Xã,37,Tỉnh Ninh Bình,7832
+14203,Xã Giao Phúc,Xã,37,Tỉnh Ninh Bình,7830
+14212,Xã Giao Ninh,Xã,37,Tỉnh Ninh Bình,7833
+14215,Xã Hải Hậu,Xã,37,Tỉnh Ninh Bình,7941
+14218,Xã Hải Tiến,Xã,37,Tỉnh Ninh Bình,7942
+14221,Xã Hải Thịnh,Xã,37,Tỉnh Ninh Bình,7943
+14236,Xã Hải Anh,Xã,37,Tỉnh Ninh Bình,7915
+14248,Xã Hải Hưng,Xã,37,Tỉnh Ninh Bình,7912
+14281,Xã Hải An,Xã,37,Tỉnh Ninh Bình,7920
+14287,Xã Hải Quang,Xã,37,Tỉnh Ninh Bình,7937
+14308,Xã Hải Xuân,Xã,37,Tỉnh Ninh Bình,7929
+14329,Phường Hoa Lư,Phường,37,Tỉnh Ninh Bình,8120
+14359,Phường Nam Hoa Lư,Phường,37,Tỉnh Ninh Bình,8123
+14362,Phường Tam Điệp,Phường,37,Tỉnh Ninh Bình,8515
+14365,Phường Trung Sơn,Phường,37,Tỉnh Ninh Bình,8507
+14371,Phường Yên Sơn,Phường,37,Tỉnh Ninh Bình,8510
+14389,Xã Gia Lâm,Xã,37,Tỉnh Ninh Bình,8412
+14401,Xã Gia Tường,Xã,37,Tỉnh Ninh Bình,8410
+14404,Xã Cúc Phương,Xã,37,Tỉnh Ninh Bình,8429
+14407,Xã Phú Sơn,Xã,37,Tỉnh Ninh Bình,8416
+14428,Xã Nho Quan,Xã,37,Tỉnh Ninh Bình,8406
+14434,Xã Thanh Sơn,Xã,37,Tỉnh Ninh Bình,8421
+14452,Xã Quỳnh Lưu,Xã,37,Tỉnh Ninh Bình,8425
+14458,Xã Phú Long,Xã,37,Tỉnh Ninh Bình,8431
+14464,Xã Gia Viễn,Xã,37,Tỉnh Ninh Bình,8327
+14482,Xã Gia Hưng,Xã,37,Tỉnh Ninh Bình,8312
+14488,Xã Gia Vân,Xã,37,Tỉnh Ninh Bình,8310
+14494,Xã Gia Trấn,Xã,37,Tỉnh Ninh Bình,8308
+14500,Xã Đại Hoàng,Xã,37,Tỉnh Ninh Bình,8328
+14524,Xã Gia Phong,Xã,37,Tỉnh Ninh Bình,8325
+14533,Phường Tây Hoa Lư,Phường,37,Tỉnh Ninh Bình,8122
+14560,Xã Yên Khánh,Xã,37,Tỉnh Ninh Bình,8825
+14563,Xã Khánh Thiện,Xã,37,Tỉnh Ninh Bình,8808
+14566,Phường Đông Hoa Lư,Phường,37,Tỉnh Ninh Bình,8121
+14608,Xã Khánh Trung,Xã,37,Tỉnh Ninh Bình,8818
+14611,Xã Khánh Nhạc,Xã,37,Tỉnh Ninh Bình,8821
+14614,Xã Khánh Hội,Xã,37,Tỉnh Ninh Bình,8819
+14620,Xã Phát Diệm,Xã,37,Tỉnh Ninh Bình,8706
+14623,Xã Bình Minh,Xã,37,Tỉnh Ninh Bình,8732
+14638,Xã Kim Sơn,Xã,37,Tỉnh Ninh Bình,8733
+14647,Xã Quang Thiện,Xã,37,Tỉnh Ninh Bình,8708
+14653,Xã Chất Bình,Xã,37,Tỉnh Ninh Bình,8713
+14674,Xã Lai Thành,Xã,37,Tỉnh Ninh Bình,8723
+14677,Xã Định Hóa,Xã,37,Tỉnh Ninh Bình,8724
+14698,Xã Kim Đông,Xã,37,Tỉnh Ninh Bình,8731
+14701,Xã Yên Mô,Xã,37,Tỉnh Ninh Bình,8623
+14725,Phường Yên Thắng,Phường,37,Tỉnh Ninh Bình,8124
+14728,Xã Yên Từ,Xã,37,Tỉnh Ninh Bình,8615
+14743,Xã Yên Mạc,Xã,37,Tỉnh Ninh Bình,8619
+14746,Xã Đồng Thái,Xã,37,Tỉnh Ninh Bình,8624
+14758,Phường Hàm Rồng,Phường,38,Tỉnh Thanh Hóa,40106
+14797,Phường Hạc Thành,Phường,38,Tỉnh Thanh Hóa,40143
+14812,Phường Bỉm Sơn,Phường,38,Tỉnh Thanh Hóa,40714
+14818,Phường Quang Trung,Phường,38,Tỉnh Thanh Hóa,40710
+14845,Xã Mường Lát,Xã,38,Tỉnh Thanh Hóa,42106
+14848,Xã Tam Chung,Xã,38,Tỉnh Thanh Hóa,42109
+14854,Xã Mường Lý,Xã,38,Tỉnh Thanh Hóa,42108
+14857,Xã Trung Lý,Xã,38,Tỉnh Thanh Hóa,42107
+14860,Xã Quang Chiểu,Xã,38,Tỉnh Thanh Hóa,42113
+14863,Xã Pù Nhi,Xã,38,Tỉnh Thanh Hóa,42112
+14864,Xã Nhi Sơn,Xã,38,Tỉnh Thanh Hóa,42111
+14866,Xã Mường Chanh,Xã,38,Tỉnh Thanh Hóa,42114
+14869,Xã Hồi Xuân,Xã,38,Tỉnh Thanh Hóa,41906
+14872,Xã Trung Thành,Xã,38,Tỉnh Thanh Hóa,41921
+14875,Xã Trung Sơn,Xã,38,Tỉnh Thanh Hóa,41923
+14878,Xã Phú Lệ,Xã,38,Tỉnh Thanh Hóa,41918
+14890,Xã Phú Xuân,Xã,38,Tỉnh Thanh Hóa,41917
+14896,Xã Hiền Kiệt,Xã,38,Tỉnh Thanh Hóa,41913
+14902,Xã Nam Xuân,Xã,38,Tỉnh Thanh Hóa,41910
+14908,Xã Thiên Phủ,Xã,38,Tỉnh Thanh Hóa,41912
+14923,Xã Bá Thước,Xã,38,Tỉnh Thanh Hóa,41429
+14932,Xã Điền Quang,Xã,38,Tỉnh Thanh Hóa,41424
+14950,Xã Điền Lư,Xã,38,Tỉnh Thanh Hóa,41419
+14953,Xã Quý Lương,Xã,38,Tỉnh Thanh Hóa,41430
+14956,Xã Pù Luông,Xã,38,Tỉnh Thanh Hóa,41431
+14959,Xã Cổ Lũng,Xã,38,Tỉnh Thanh Hóa,41412
+14974,Xã Văn Nho,Xã,38,Tỉnh Thanh Hóa,41428
+14980,Xã Thiết Ống,Xã,38,Tỉnh Thanh Hóa,41425
+15001,Xã Trung Hạ,Xã,38,Tỉnh Thanh Hóa,42009
+15007,Xã Tam Thanh,Xã,38,Tỉnh Thanh Hóa,42014
+15010,Xã Sơn Thủy,Xã,38,Tỉnh Thanh Hóa,42018
+15013,Xã Na Mèo,Xã,38,Tỉnh Thanh Hóa,42017
+15016,Xã Quan Sơn,Xã,38,Tỉnh Thanh Hóa,42019
+15019,Xã Tam Lư,Xã,38,Tỉnh Thanh Hóa,42012
+15022,Xã Sơn Điện,Xã,38,Tỉnh Thanh Hóa,42015
+15025,Xã Mường Mìn,Xã,38,Tỉnh Thanh Hóa,42016
+15031,Xã Yên Khương,Xã,38,Tỉnh Thanh Hóa,41812
+15034,Xã Yên Thắng,Xã,38,Tỉnh Thanh Hóa,41813
+15043,Xã Giao An,Xã,38,Tỉnh Thanh Hóa,41815
+15049,Xã Văn Phú,Xã,38,Tỉnh Thanh Hóa,41818
+15055,Xã Linh Sơn,Xã,38,Tỉnh Thanh Hóa,41817
+15058,Xã Đồng Lương,Xã,38,Tỉnh Thanh Hóa,41807
+15061,Xã Ngọc Lặc,Xã,38,Tỉnh Thanh Hóa,41706
+15085,Xã Thạch Lập,Xã,38,Tỉnh Thanh Hóa,41716
+15091,Xã Ngọc Liên,Xã,38,Tỉnh Thanh Hóa,41712
+15106,Xã Nguyệt Ấn,Xã,38,Tỉnh Thanh Hóa,41723
+15112,Xã Kiên Thọ,Xã,38,Tỉnh Thanh Hóa,41727
+15124,Xã Minh Sơn,Xã,38,Tỉnh Thanh Hóa,41720
+15127,Xã Cẩm Thủy,Xã,38,Tỉnh Thanh Hóa,41326
+15142,Xã Cẩm Thạch,Xã,38,Tỉnh Thanh Hóa,41314
+15148,Xã Cẩm Tú,Xã,38,Tỉnh Thanh Hóa,41309
+15163,Xã Cẩm Vân,Xã,38,Tỉnh Thanh Hóa,41325
+15178,Xã Cẩm Tân,Xã,38,Tỉnh Thanh Hóa,41323
+15187,Xã Kim Tân,Xã,38,Tỉnh Thanh Hóa,41206
+15190,Xã Vân Du,Xã,38,Tỉnh Thanh Hóa,41207
+15199,Xã Thạch Quảng,Xã,38,Tỉnh Thanh Hóa,41218
+15211,Xã Thạch Bình,Xã,38,Tỉnh Thanh Hóa,41221
+15229,Xã Thành Vinh,Xã,38,Tỉnh Thanh Hóa,41213
+15250,Xã Ngọc Trạo,Xã,38,Tỉnh Thanh Hóa,41233
+15271,Xã Hà Trung,Xã,38,Tỉnh Thanh Hóa,40606
+15274,Xã Hà Long,Xã,38,Tỉnh Thanh Hóa,40623
+15286,Xã Hoạt Giang,Xã,38,Tỉnh Thanh Hóa,40610
+15298,Xã Lĩnh Toại,Xã,38,Tỉnh Thanh Hóa,40618
+15316,Xã Tống Sơn,Xã,38,Tỉnh Thanh Hóa,40631
+15349,Xã Vĩnh Lộc,Xã,38,Tỉnh Thanh Hóa,41106
+15361,Xã Tây Đô,Xã,38,Tỉnh Thanh Hóa,41122
+15382,Xã Biện Thượng,Xã,38,Tỉnh Thanh Hóa,41123
+15409,Xã Yên Phú,Xã,38,Tỉnh Thanh Hóa,41027
+15412,Xã Quý Lộc,Xã,38,Tỉnh Thanh Hóa,41032
+15421,Xã Yên Trường,Xã,38,Tỉnh Thanh Hóa,41025
+15442,Xã Yên Ninh,Xã,38,Tỉnh Thanh Hóa,41020
+15448,Xã Định Hòa,Xã,38,Tỉnh Thanh Hóa,41015
+15457,Xã Định Tân,Xã,38,Tỉnh Thanh Hóa,41009
+15469,Xã Yên Định,Xã,38,Tỉnh Thanh Hóa,41035
+15499,Xã Thọ Xuân,Xã,38,Tỉnh Thanh Hóa,41606
+15505,Xã Thọ Long,Xã,38,Tỉnh Thanh Hóa,41647
+15520,Xã Xuân Hòa,Xã,38,Tỉnh Thanh Hóa,41613
+15544,Xã Lam Sơn,Xã,38,Tỉnh Thanh Hóa,41628
+15553,Xã Sao Vàng,Xã,38,Tỉnh Thanh Hóa,41629
+15568,Xã Thọ Lập,Xã,38,Tỉnh Thanh Hóa,41621
+15574,Xã Xuân Tín,Xã,38,Tỉnh Thanh Hóa,41620
+15592,Xã Xuân Lập,Xã,38,Tỉnh Thanh Hóa,41616
+15607,Xã Bát Mọt,Xã,38,Tỉnh Thanh Hóa,42212
+15610,Xã Yên Nhân,Xã,38,Tỉnh Thanh Hóa,42211
+15622,Xã Vạn Xuân,Xã,38,Tỉnh Thanh Hóa,42213
+15628,Xã Lương Sơn,Xã,38,Tỉnh Thanh Hóa,42210
+15634,Xã Luận Thành,Xã,38,Tỉnh Thanh Hóa,42220
+15643,Xã Thắng Lộc,Xã,38,Tỉnh Thanh Hóa,42223
+15646,Xã Thường Xuân,Xã,38,Tỉnh Thanh Hóa,42206
+15658,Xã Xuân Chinh,Xã,38,Tỉnh Thanh Hóa,42217
+15661,Xã Tân Thành,Xã,38,Tỉnh Thanh Hóa,42221
+15664,Xã Triệu Sơn,Xã,38,Tỉnh Thanh Hóa,41506
+15667,Xã Thọ Bình,Xã,38,Tỉnh Thanh Hóa,41524
+15682,Xã Hợp Tiến,Xã,38,Tỉnh Thanh Hóa,41526
+15715,Xã Tân Ninh,Xã,38,Tỉnh Thanh Hóa,41542
+15724,Xã Đồng Tiến,Xã,38,Tỉnh Thanh Hóa,41540
+15754,Xã Thọ Ngọc,Xã,38,Tỉnh Thanh Hóa,41519
+15763,Xã Thọ Phú,Xã,38,Tỉnh Thanh Hóa,41513
+15766,Xã An Nông,Xã,38,Tỉnh Thanh Hóa,41532
+15772,Xã Thiệu Hóa,Xã,38,Tỉnh Thanh Hóa,40934
+15778,Xã Thiệu Tiến,Xã,38,Tỉnh Thanh Hóa,40921
+15796,Xã Thiệu Quang,Xã,38,Tỉnh Thanh Hóa,40911
+15820,Xã Thiệu Toán,Xã,38,Tỉnh Thanh Hóa,40922
+15835,Xã Thiệu Trung,Xã,38,Tỉnh Thanh Hóa,40931
+15853,Phường Đông Tiến,Phường,38,Tỉnh Thanh Hóa,40807
+15865,Xã Hoằng Hóa,Xã,38,Tỉnh Thanh Hóa,40349
+15880,Xã Hoằng Giang,Xã,38,Tỉnh Thanh Hóa,40332
+15889,Xã Hoằng Phú,Xã,38,Tỉnh Thanh Hóa,40331
+15910,Xã Hoằng Sơn,Xã,38,Tỉnh Thanh Hóa,40323
+15925,Phường Nguyệt Viên,Phường,38,Tỉnh Thanh Hóa,40145
+15961,Xã Hoằng Lộc,Xã,38,Tỉnh Thanh Hóa,40340
+15976,Xã Hoằng Châu,Xã,38,Tỉnh Thanh Hóa,40348
+15991,Xã Hoằng Tiến,Xã,38,Tỉnh Thanh Hóa,40312
+16000,Xã Hoằng Thanh,Xã,38,Tỉnh Thanh Hóa,40311
+16012,Xã Hậu Lộc,Xã,38,Tỉnh Thanh Hóa,40406
+16021,Xã Triệu Lộc,Xã,38,Tỉnh Thanh Hóa,40426
+16033,Xã Đông Thành,Xã,38,Tỉnh Thanh Hóa,40433
+16072,Xã Hoa Lộc,Xã,38,Tỉnh Thanh Hóa,40413
+16078,Xã Vạn Lộc,Xã,38,Tỉnh Thanh Hóa,40434
+16093,Xã Nga Sơn,Xã,38,Tỉnh Thanh Hóa,40506
+16108,Xã Tân Tiến,Xã,38,Tỉnh Thanh Hóa,40534
+16114,Xã Nga Thắng,Xã,38,Tỉnh Thanh Hóa,40522
+16138,Xã Hồ Vương,Xã,38,Tỉnh Thanh Hóa,40533
+16144,Xã Nga An,Xã,38,Tỉnh Thanh Hóa,40511
+16171,Xã Ba Đình,Xã,38,Tỉnh Thanh Hóa,40519
+16174,Xã Như Xuân,Xã,38,Tỉnh Thanh Hóa,42524
+16177,Xã Xuân Bình,Xã,38,Tỉnh Thanh Hóa,42522
+16186,Xã Hóa Quỳ,Xã,38,Tỉnh Thanh Hóa,42511
+16213,Xã Thanh Phong,Xã,38,Tỉnh Thanh Hóa,42516
+16222,Xã Thanh Quân,Xã,38,Tỉnh Thanh Hóa,42515
+16225,Xã Thượng Ninh,Xã,38,Tỉnh Thanh Hóa,42509
+16228,Xã Như Thanh,Xã,38,Tỉnh Thanh Hóa,42423
+16234,Xã Xuân Du,Xã,38,Tỉnh Thanh Hóa,42410
+16249,Xã Mậu Lâm,Xã,38,Tỉnh Thanh Hóa,42408
+16258,Xã Xuân Thái,Xã,38,Tỉnh Thanh Hóa,42416
+16264,Xã Yên Thọ,Xã,38,Tỉnh Thanh Hóa,42418
+16273,Xã Thanh Kỳ,Xã,38,Tỉnh Thanh Hóa,42422
+16279,Xã Nông Cống,Xã,38,Tỉnh Thanh Hóa,42306
+16297,Xã Trung Chính,Xã,38,Tỉnh Thanh Hóa,42324
+16309,Xã Thắng Lợi,Xã,38,Tỉnh Thanh Hóa,42338
+16342,Xã Thăng Bình,Xã,38,Tỉnh Thanh Hóa,42328
+16348,Xã Trường Văn,Xã,38,Tỉnh Thanh Hóa,42339
+16363,Xã Tượng Lĩnh,Xã,38,Tỉnh Thanh Hóa,42332
+16369,Xã Công Chính,Xã,38,Tỉnh Thanh Hóa,42335
+16378,Phường Đông Sơn,Phường,38,Tỉnh Thanh Hóa,40144
+16417,Phường Đông Quang,Phường,38,Tỉnh Thanh Hóa,40819
+16438,Xã Lưu Vệ,Xã,38,Tỉnh Thanh Hóa,42636
+16480,Xã Quảng Yên,Xã,38,Tỉnh Thanh Hóa,42614
+16489,Xã Quảng Chính,Xã,38,Tỉnh Thanh Hóa,42633
+16498,Xã Quảng Ngọc,Xã,38,Tỉnh Thanh Hóa,42623
+16516,Phường Nam Sầm Sơn,Phường,38,Tỉnh Thanh Hóa,40218
+16522,Phường Quảng Phú,Phường,38,Tỉnh Thanh Hóa,40140
+16531,Phường Sầm Sơn,Phường,38,Tỉnh Thanh Hóa,40217
+16540,Xã Quảng Ninh,Xã,38,Tỉnh Thanh Hóa,42617
+16543,Xã Quảng Bình,Xã,38,Tỉnh Thanh Hóa,42621
+16549,Xã Tiên Trang,Xã,38,Tỉnh Thanh Hóa,42627
+16561,Phường Tĩnh Gia,Phường,38,Tỉnh Thanh Hóa,42741
+16576,Phường Ngọc Sơn,Phường,38,Tỉnh Thanh Hóa,42740
+16591,Xã Các Sơn,Xã,38,Tỉnh Thanh Hóa,42722
+16594,Phường Tân Dân,Phường,38,Tỉnh Thanh Hóa,42712
+16597,Phường Hải Lĩnh,Phường,38,Tỉnh Thanh Hóa,42711
+16609,Phường Đào Duy Từ,Phường,38,Tỉnh Thanh Hóa,42742
+16624,Phường Trúc Lâm,Phường,38,Tỉnh Thanh Hóa,42730
+16636,Xã Trường Lâm,Xã,38,Tỉnh Thanh Hóa,42736
+16645,Phường Hải Bình,Phường,38,Tỉnh Thanh Hóa,42727
+16654,Phường Nghi Sơn,Phường,38,Tỉnh Thanh Hóa,42739
+16681,Phường Thành Vinh,Phường,40,Tỉnh Nghệ An,43132
+16690,Phường Trường Vinh,Phường,40,Tỉnh Nghệ An,43131
+16702,Phường Vinh Phú,Phường,40,Tỉnh Nghệ An,43134
+16708,Phường Vinh Lộc,Phường,40,Tỉnh Nghệ An,43135
+16732,Phường Cửa Lò,Phường,40,Tỉnh Nghệ An,43136
+16738,Xã Quế Phong,Xã,40,Tỉnh Nghệ An,44070
+16744,Xã Thông Thụ,Xã,40,Tỉnh Nghệ An,44066
+16750,Xã Tiền Phong,Xã,40,Tỉnh Nghệ An,44064
+16756,Xã Tri Lễ,Xã,40,Tỉnh Nghệ An,44069
+16774,Xã Mường Quàng,Xã,40,Tỉnh Nghệ An,44071
+16777,Xã Quỳ Châu,Xã,40,Tỉnh Nghệ An,44018
+16792,Xã Châu Tiến,Xã,40,Tỉnh Nghệ An,44013
+16801,Xã Hùng Chân,Xã,40,Tỉnh Nghệ An,44019
+16804,Xã Châu Bình,Xã,40,Tỉnh Nghệ An,44007
+16813,Xã Mường Xén,Xã,40,Tỉnh Nghệ An,44406
+16816,Xã Mỹ Lý,Xã,40,Tỉnh Nghệ An,44419
+16819,Xã Bắc Lý,Xã,40,Tỉnh Nghệ An,44418
+16822,Xã Keng Đu,Xã,40,Tỉnh Nghệ An,44417
+16828,Xã Huồi Tụ,Xã,40,Tỉnh Nghệ An,44414
+16831,Xã Mường Lống,Xã,40,Tỉnh Nghệ An,44411
+16834,Xã Na Loi,Xã,40,Tỉnh Nghệ An,44415
+16837,Xã Nậm Cắn,Xã,40,Tỉnh Nghệ An,44413
+16849,Xã Hữu Kiệm,Xã,40,Tỉnh Nghệ An,44420
+16855,Xã Chiêu Lưu,Xã,40,Tỉnh Nghệ An,44407
+16858,Xã Mường Típ,Xã,40,Tỉnh Nghệ An,44423
+16870,Xã Na Ngoi,Xã,40,Tỉnh Nghệ An,44425
+16876,Xã Tương Dương,Xã,40,Tỉnh Nghệ An,44374
+16882,Xã Nhôn Mai,Xã,40,Tỉnh Nghệ An,44367
+16885,Xã Hữu Khuông,Xã,40,Tỉnh Nghệ An,44365
+16903,Xã Nga My,Xã,40,Tỉnh Nghệ An,44362
+16906,Xã Lượng Minh,Xã,40,Tỉnh Nghệ An,44364
+16909,Xã Yên Hòa,Xã,40,Tỉnh Nghệ An,44360
+16912,Xã Yên Na,Xã,40,Tỉnh Nghệ An,44359
+16933,Xã Tam Quang,Xã,40,Tỉnh Nghệ An,44370
+16936,Xã Tam Thái,Xã,40,Tỉnh Nghệ An,44369
+16939,Phường Thái Hòa,Phường,40,Tỉnh Nghệ An,44816
+16941,Xã Nghĩa Đàn,Xã,40,Tỉnh Nghệ An,43706
+16951,Xã Nghĩa Lâm,Xã,40,Tỉnh Nghệ An,43713
+16969,Xã Nghĩa Thọ,Xã,40,Tỉnh Nghệ An,43708
+16972,Xã Nghĩa Hưng,Xã,40,Tỉnh Nghệ An,43721
+16975,Xã Nghĩa Mai,Xã,40,Tỉnh Nghệ An,43718
+17011,Phường Tây Hiếu,Phường,40,Tỉnh Nghệ An,44813
+17017,Xã Đông Hiếu,Xã,40,Tỉnh Nghệ An,44815
+17029,Xã Nghĩa Lộc,Xã,40,Tỉnh Nghệ An,43730
+17032,Xã Nghĩa Khánh,Xã,40,Tỉnh Nghệ An,43728
+17035,Xã Quỳ Hợp,Xã,40,Tỉnh Nghệ An,43906
+17044,Xã Châu Hồng,Xã,40,Tỉnh Nghệ An,43917
+17056,Xã Châu Lộc,Xã,40,Tỉnh Nghệ An,43911
+17059,Xã Tam Hợp,Xã,40,Tỉnh Nghệ An,43912
+17071,Xã Minh Hợp,Xã,40,Tỉnh Nghệ An,43907
+17077,Xã Mường Ham,Xã,40,Tỉnh Nghệ An,43927
+17089,Xã Mường Chọng,Xã,40,Tỉnh Nghệ An,43928
+17110,Phường Hoàng Mai,Phường,40,Tỉnh Nghệ An,44916
+17125,Phường Quỳnh Mai,Phường,40,Tỉnh Nghệ An,44918
+17128,Phường Tân Mai,Phường,40,Tỉnh Nghệ An,44917
+17143,Xã Quỳnh Văn,Xã,40,Tỉnh Nghệ An,43531
+17149,Xã Quỳnh Tam,Xã,40,Tỉnh Nghệ An,43536
+17170,Xã Quỳnh Sơn,Xã,40,Tỉnh Nghệ An,43529
+17176,Xã Quỳnh Anh,Xã,40,Tỉnh Nghệ An,43540
+17179,Xã Quỳnh Lưu,Xã,40,Tỉnh Nghệ An,43539
+17212,Xã Quỳnh Phú,Xã,40,Tỉnh Nghệ An,43541
+17224,Xã Quỳnh Thắng,Xã,40,Tỉnh Nghệ An,43534
+17230,Xã Bình Chuẩn,Xã,40,Tỉnh Nghệ An,44318
+17239,Xã Mậu Thạch,Xã,40,Tỉnh Nghệ An,44320
+17242,Xã Cam Phục,Xã,40,Tỉnh Nghệ An,44321
+17248,Xã Châu Khê,Xã,40,Tỉnh Nghệ An,44310
+17254,Xã Con Cuông,Xã,40,Tỉnh Nghệ An,44319
+17263,Xã Môn Sơn,Xã,40,Tỉnh Nghệ An,44312
+17266,Xã Tân Kỳ,Xã,40,Tỉnh Nghệ An,43806
+17272,Xã Tân Phú,Xã,40,Tỉnh Nghệ An,43811
+17278,Xã Giai Xuân,Xã,40,Tỉnh Nghệ An,43817
+17284,Xã Nghĩa Đồng,Xã,40,Tỉnh Nghệ An,43815
+17287,Xã Tiên Đồng,Xã,40,Tỉnh Nghệ An,43828
+17305,Xã Tân An,Xã,40,Tỉnh Nghệ An,43821
+17326,Xã Nghĩa Hành,Xã,40,Tỉnh Nghệ An,43825
+17329,Xã Anh Sơn,Xã,40,Tỉnh Nghệ An,44227
+17335,Xã Thành Bình Thọ,Xã,40,Tỉnh Nghệ An,44232
+17344,Xã Nhân Hòa,Xã,40,Tỉnh Nghệ An,44229
+17357,Xã Vĩnh Tường,Xã,40,Tỉnh Nghệ An,44231
+17365,Xã Anh Sơn Đông,Xã,40,Tỉnh Nghệ An,44230
+17380,Xã Yên Xuân,Xã,40,Tỉnh Nghệ An,44228
+17395,Xã Hùng Châu,Xã,40,Tỉnh Nghệ An,43476
+17416,Xã Đức Châu,Xã,40,Tỉnh Nghệ An,43446
+17419,Xã Hải Châu,Xã,40,Tỉnh Nghệ An,43448
+17443,Xã Quảng Châu,Xã,40,Tỉnh Nghệ An,43447
+17464,Xã Diễn Châu,Xã,40,Tỉnh Nghệ An,43445
+17476,Xã Minh Châu,Xã,40,Tỉnh Nghệ An,43411
+17479,Xã An Châu,Xã,40,Tỉnh Nghệ An,43475
+17488,Xã Tân Châu,Xã,40,Tỉnh Nghệ An,43449
+17506,Xã Yên Thành,Xã,40,Tỉnh Nghệ An,43645
+17515,Xã Bình Minh,Xã,40,Tỉnh Nghệ An,43676
+17521,Xã Quang Đồng,Xã,40,Tỉnh Nghệ An,43649
+17524,Xã Giai Lạc,Xã,40,Tỉnh Nghệ An,43675
+17530,Xã Đông Thành,Xã,40,Tỉnh Nghệ An,43677
+17560,Xã Vân Du,Xã,40,Tỉnh Nghệ An,43648
+17569,Xã Quan Thành,Xã,40,Tỉnh Nghệ An,43646
+17605,Xã Hợp Minh,Xã,40,Tỉnh Nghệ An,43647
+17611,Xã Vân Tụ,Xã,40,Tỉnh Nghệ An,43620
+17623,Xã Bạch Ngọc,Xã,40,Tỉnh Nghệ An,44129
+17641,Xã Lương Sơn,Xã,40,Tỉnh Nghệ An,44142
+17662,Xã Đô Lương,Xã,40,Tỉnh Nghệ An,44106
+17677,Xã Văn Hiến,Xã,40,Tỉnh Nghệ An,44139
+17689,Xã Thuần Trung,Xã,40,Tỉnh Nghệ An,44141
+17707,Xã Bạch Hà,Xã,40,Tỉnh Nghệ An,44140
+17713,Xã Đại Đồng,Xã,40,Tỉnh Nghệ An,44710
+17722,Xã Hạnh Lâm,Xã,40,Tỉnh Nghệ An,44720
+17728,Xã Cát Ngạn,Xã,40,Tỉnh Nghệ An,44747
+17743,Xã Tam Đồng,Xã,40,Tỉnh Nghệ An,44746
+17759,Xã Sơn Lâm,Xã,40,Tỉnh Nghệ An,44748
+17770,Xã Hoa Quân,Xã,40,Tỉnh Nghệ An,44749
+17779,Xã Xuân Lâm,Xã,40,Tỉnh Nghệ An,44776
+17791,Xã Kim Bảng,Xã,40,Tỉnh Nghệ An,44733
+17818,Xã Bích Hào,Xã,40,Tỉnh Nghệ An,44775
+17827,Xã Nghi Lộc,Xã,40,Tỉnh Nghệ An,43336
+17833,Xã Hải Lộc,Xã,40,Tỉnh Nghệ An,43341
+17842,Xã Thần Lĩnh,Xã,40,Tỉnh Nghệ An,43340
+17854,Xã Văn Kiều,Xã,40,Tỉnh Nghệ An,43342
+17857,Xã Phúc Lộc,Xã,40,Tỉnh Nghệ An,43337
+17866,Xã Trung Lộc,Xã,40,Tỉnh Nghệ An,43339
+17878,Xã Đông Lộc,Xã,40,Tỉnh Nghệ An,43338
+17920,Phường Vinh Hưng,Phường,40,Tỉnh Nghệ An,43133
+17935,Xã Nam Đàn,Xã,40,Tỉnh Nghệ An,44631
+17944,Xã Đại Huệ,Xã,40,Tỉnh Nghệ An,44632
+17950,Xã Vạn An,Xã,40,Tỉnh Nghệ An,44630
+17971,Xã Kim Liên,Xã,40,Tỉnh Nghệ An,44617
+17989,Xã Thiên Nhẫn,Xã,40,Tỉnh Nghệ An,44633
+18001,Xã Hưng Nguyên,Xã,40,Tỉnh Nghệ An,44506
+18007,Xã Yên Trung,Xã,40,Tỉnh Nghệ An,44529
+18028,Xã Hưng Nguyên Nam,Xã,40,Tỉnh Nghệ An,44530
+18040,Xã Lam Thành,Xã,40,Tỉnh Nghệ An,44531
+18073,Phường Thành Sen,Phường,42,Tỉnh Hà Tĩnh,45122
+18100,Phường Trần Phú,Phường,42,Tỉnh Hà Tĩnh,45123
+18115,Phường Bắc Hồng Lĩnh,Phường,42,Tỉnh Hà Tĩnh,45612
+18118,Phường Nam Hồng Lĩnh,Phường,42,Tỉnh Hà Tĩnh,45613
+18133,Xã Hương Sơn,Xã,42,Tỉnh Hà Tĩnh,45838
+18160,Xã Sơn Hồng,Xã,42,Tỉnh Hà Tĩnh,45835
+18163,Xã Sơn Tiến,Xã,42,Tỉnh Hà Tĩnh,45820
+18172,Xã Sơn Tây,Xã,42,Tỉnh Hà Tĩnh,45833
+18184,Xã Sơn Giang,Xã,42,Tỉnh Hà Tĩnh,45822
+18196,Xã Sơn Kim 1,Xã,42,Tỉnh Hà Tĩnh,45836
+18199,Xã Sơn Kim 2,Xã,42,Tỉnh Hà Tĩnh,45837
+18202,Xã Tứ Mỹ,Xã,42,Tỉnh Hà Tĩnh,45839
+18223,Xã Kim Hoa,Xã,42,Tỉnh Hà Tĩnh,45829
+18229,Xã Đức Thọ,Xã,42,Tỉnh Hà Tĩnh,45706
+18244,Xã Đức Minh,Xã,42,Tỉnh Hà Tĩnh,45736
+18262,Xã Đức Quang,Xã,42,Tỉnh Hà Tĩnh,45734
+18277,Xã Đức Thịnh,Xã,42,Tỉnh Hà Tĩnh,45735
+18304,Xã Đức Đồng,Xã,42,Tỉnh Hà Tĩnh,45731
+18313,Xã Vũ Quang,Xã,42,Tỉnh Hà Tĩnh,45906
+18322,Xã Mai Hoa,Xã,42,Tỉnh Hà Tĩnh,45918
+18328,Xã Thượng Đức,Xã,42,Tỉnh Hà Tĩnh,45919
+18352,Xã Nghi Xuân,Xã,42,Tỉnh Hà Tĩnh,45525
+18364,Xã Đan Hải,Xã,42,Tỉnh Hà Tĩnh,45526
+18373,Xã Tiên Điền,Xã,42,Tỉnh Hà Tĩnh,45506
+18394,Xã Cổ Đạm,Xã,42,Tỉnh Hà Tĩnh,45519
+18406,Xã Can Lộc,Xã,42,Tỉnh Hà Tĩnh,45329
+18409,Xã Hồng Lộc,Xã,42,Tỉnh Hà Tĩnh,45410
+18418,Xã Tùng Lộc,Xã,42,Tỉnh Hà Tĩnh,45310
+18436,Xã Trường Lưu,Xã,42,Tỉnh Hà Tĩnh,45330
+18466,Xã Gia Hanh,Xã,42,Tỉnh Hà Tĩnh,45321
+18481,Xã Xuân Lộc,Xã,42,Tỉnh Hà Tĩnh,45324
+18484,Xã Đồng Lộc,Xã,42,Tỉnh Hà Tĩnh,45325
+18496,Xã Hương Khê,Xã,42,Tỉnh Hà Tĩnh,46006
+18502,Xã Hà Linh,Xã,42,Tỉnh Hà Tĩnh,46011
+18523,Xã Hương Bình,Xã,42,Tỉnh Hà Tĩnh,46016
+18532,Xã Hương Phố,Xã,42,Tỉnh Hà Tĩnh,46028
+18544,Xã Hương Xuân,Xã,42,Tỉnh Hà Tĩnh,46022
+18547,Xã Phúc Trạch,Xã,42,Tỉnh Hà Tĩnh,46026
+18550,Xã Hương Đô,Xã,42,Tỉnh Hà Tĩnh,46007
+18562,Xã Thạch Hà,Xã,42,Tỉnh Hà Tĩnh,45206
+18568,Xã Lộc Hà,Xã,42,Tỉnh Hà Tĩnh,45413
+18583,Xã Mai Phụ,Xã,42,Tỉnh Hà Tĩnh,45417
+18586,Xã Đông Kinh,Xã,42,Tỉnh Hà Tĩnh,45239
+18601,Xã Việt Xuyên,Xã,42,Tỉnh Hà Tĩnh,45238
+18604,Xã Thạch Khê,Xã,42,Tỉnh Hà Tĩnh,45211
+18619,Xã Đồng Tiến,Xã,42,Tỉnh Hà Tĩnh,45125
+18628,Xã Thạch Lạc,Xã,42,Tỉnh Hà Tĩnh,45213
+18634,Xã Toàn Lưu,Xã,42,Tỉnh Hà Tĩnh,45237
+18652,Phường Hà Huy Tập,Phường,42,Tỉnh Hà Tĩnh,45124
+18667,Xã Thạch Xuân,Xã,42,Tỉnh Hà Tĩnh,45234
+18673,Xã Cẩm Xuyên,Xã,42,Tỉnh Hà Tĩnh,46106
+18676,Xã Thiên Cầm,Xã,42,Tỉnh Hà Tĩnh,46109
+18682,Xã Yên Hòa,Xã,42,Tỉnh Hà Tĩnh,46112
+18685,Xã Cẩm Bình,Xã,42,Tỉnh Hà Tĩnh,46117
+18736,Xã Cẩm Hưng,Xã,42,Tỉnh Hà Tĩnh,46124
+18739,Xã Cẩm Duệ,Xã,42,Tỉnh Hà Tĩnh,46120
+18742,Xã Cẩm Trung,Xã,42,Tỉnh Hà Tĩnh,46131
+18748,Xã Cẩm Lạc,Xã,42,Tỉnh Hà Tĩnh,46127
+18754,Phường Sông Trí,Phường,42,Tỉnh Hà Tĩnh,46218
+18766,Xã Kỳ Xuân,Xã,42,Tỉnh Hà Tĩnh,46308
+18775,Xã Kỳ Anh,Xã,42,Tỉnh Hà Tĩnh,46327
+18781,Phường Hải Ninh,Phường,42,Tỉnh Hà Tĩnh,46219
+18787,Xã Kỳ Văn,Xã,42,Tỉnh Hà Tĩnh,46315
+18790,Xã Kỳ Khang,Xã,42,Tỉnh Hà Tĩnh,46313
+18814,Xã Kỳ Hoa,Xã,42,Tỉnh Hà Tĩnh,46217
+18823,Phường Vũng Áng,Phường,42,Tỉnh Hà Tĩnh,46221
+18832,Phường Hoành Sơn,Phường,42,Tỉnh Hà Tĩnh,46220
+18838,Xã Kỳ Lạc,Xã,42,Tỉnh Hà Tĩnh,46326
+18844,Xã Kỳ Thượng,Xã,42,Tỉnh Hà Tĩnh,46323
+18859,Phường Đồng Thuận,Phường,44,Tỉnh Quảng Trị,47123
+18871,Phường Đồng Sơn,Phường,44,Tỉnh Quảng Trị,47110
+18880,Phường Đồng Hới,Phường,44,Tỉnh Quảng Trị,47122
+18901,Xã Minh Hóa,Xã,44,Tỉnh Quảng Trị,47622
+18904,Xã Dân Hóa,Xã,44,Tỉnh Quảng Trị,47613
+18919,Xã Tân Thành,Xã,44,Tỉnh Quảng Trị,47610
+18922,Xã Kim Điền,Xã,44,Tỉnh Quảng Trị,47623
+18943,Xã Kim Phú,Xã,44,Tỉnh Quảng Trị,47624
+18949,Xã Đồng Lê,Xã,44,Tỉnh Quảng Trị,47506
+18952,Xã Tuyên Sơn,Xã,44,Tỉnh Quảng Trị,47526
+18958,Xã Tuyên Lâm,Xã,44,Tỉnh Quảng Trị,47527
+18985,Xã Tuyên Phú,Xã,44,Tỉnh Quảng Trị,47528
+18991,Xã Tuyên Bình,Xã,44,Tỉnh Quảng Trị,47529
+18997,Xã Tuyên Hóa,Xã,44,Tỉnh Quảng Trị,47530
+19009,Phường Ba Đồn,Phường,44,Tỉnh Quảng Trị,47306
+19021,Xã Phú Trạch,Xã,44,Tỉnh Quảng Trị,47427
+19030,Xã Trung Thuần,Xã,44,Tỉnh Quảng Trị,47425
+19033,Xã Hòa Trạch,Xã,44,Tỉnh Quảng Trị,47426
+19051,Xã Tân Gianh,Xã,44,Tỉnh Quảng Trị,47428
+19057,Xã Quảng Trạch,Xã,44,Tỉnh Quảng Trị,47424
+19066,Phường Bắc Gianh,Phường,44,Tỉnh Quảng Trị,47322
+19075,Xã Nam Ba Đồn,Xã,44,Tỉnh Quảng Trị,47323
+19093,Xã Nam Gianh,Xã,44,Tỉnh Quảng Trị,47324
+19111,Xã Hoàn Lão,Xã,44,Tỉnh Quảng Trị,47206
+19126,Xã Bắc Trạch,Xã,44,Tỉnh Quảng Trị,47212
+19138,Xã Phong Nha,Xã,44,Tỉnh Quảng Trị,47232
+19141,Xã Bố Trạch,Xã,44,Tỉnh Quảng Trị,47237
+19147,Xã Thượng Trạch,Xã,44,Tỉnh Quảng Trị,47230
+19159,Xã Đông Trạch,Xã,44,Tỉnh Quảng Trị,47236
+19198,Xã Nam Trạch,Xã,44,Tỉnh Quảng Trị,47238
+19204,Xã Trường Sơn,Xã,44,Tỉnh Quảng Trị,47720
+19207,Xã Quảng Ninh,Xã,44,Tỉnh Quảng Trị,47721
+19225,Xã Ninh Châu,Xã,44,Tỉnh Quảng Trị,47722
+19237,Xã Trường Ninh,Xã,44,Tỉnh Quảng Trị,47723
+19246,Xã Lệ Ninh,Xã,44,Tỉnh Quảng Trị,47839
+19249,Xã Lệ Thủy,Xã,44,Tỉnh Quảng Trị,47834
+19255,Xã Cam Hồng,Xã,44,Tỉnh Quảng Trị,47835
+19288,Xã Sen Ngư,Xã,44,Tỉnh Quảng Trị,47836
+19291,Xã Tân Mỹ,Xã,44,Tỉnh Quảng Trị,47837
+19309,Xã Trường Phú,Xã,44,Tỉnh Quảng Trị,47838
+19318,Xã Kim Ngân,Xã,44,Tỉnh Quảng Trị,47840
+19333,Phường Đông Hà,Phường,44,Tỉnh Quảng Trị,48115
+19351,Phường Nam Đông Hà,Phường,44,Tỉnh Quảng Trị,48116
+19360,Phường Quảng Trị,Phường,44,Tỉnh Quảng Trị,48811
+19363,Xã Vĩnh Linh,Xã,44,Tỉnh Quảng Trị,48428
+19366,Xã Bến Quan,Xã,44,Tỉnh Quảng Trị,48423
+19372,Xã Vĩnh Hoàng,Xã,44,Tỉnh Quảng Trị,48429
+19405,Xã Vĩnh Thủy,Xã,44,Tỉnh Quảng Trị,48424
+19414,Xã Cửa Tùng,Xã,44,Tỉnh Quảng Trị,48419
+19429,Xã Khe Sanh,Xã,44,Tỉnh Quảng Trị,48506
+19432,Xã Lao Bảo,Xã,44,Tỉnh Quảng Trị,48515
+19435,Xã Hướng Lập,Xã,44,Tỉnh Quảng Trị,48510
+19441,Xã Hướng Phùng,Xã,44,Tỉnh Quảng Trị,48512
+19462,Xã Tân Lập,Xã,44,Tỉnh Quảng Trị,48517
+19483,Xã A Dơi,Xã,44,Tỉnh Quảng Trị,48526
+19489,Xã Lìa,Xã,44,Tỉnh Quảng Trị,48523
+19495,Xã Gio Linh,Xã,44,Tỉnh Quảng Trị,48306
+19496,Xã Cửa Việt,Xã,44,Tỉnh Quảng Trị,48319
+19501,Xã Bến Hải,Xã,44,Tỉnh Quảng Trị,48328
+19537,Xã Cồn Tiên,Xã,44,Tỉnh Quảng Trị,48327
+19555,Xã Hướng Hiệp,Xã,44,Tỉnh Quảng Trị,48607
+19564,Xã Đakrông,Xã,44,Tỉnh Quảng Trị,48608
+19567,Xã Ba Lòng,Xã,44,Tỉnh Quảng Trị,48612
+19588,Xã Tà Rụt,Xã,44,Tỉnh Quảng Trị,48617
+19594,Xã La Lay,Xã,44,Tỉnh Quảng Trị,48620
+19597,Xã Cam Lộ,Xã,44,Tỉnh Quảng Trị,48206
+19603,Xã Hiếu Giang,Xã,44,Tỉnh Quảng Trị,48215
+19624,Xã Triệu Phong,Xã,44,Tỉnh Quảng Trị,48725
+19639,Xã Nam Cửa Việt,Xã,44,Tỉnh Quảng Trị,48728
+19645,Xã Triệu Bình,Xã,44,Tỉnh Quảng Trị,48727
+19654,Xã Triệu Cơ,Xã,44,Tỉnh Quảng Trị,48711
+19669,Xã Ái Tử,Xã,44,Tỉnh Quảng Trị,48726
+19681,Xã Diên Sanh,Xã,44,Tỉnh Quảng Trị,48906
+19699,Xã Vĩnh Định,Xã,44,Tỉnh Quảng Trị,48929
+19702,Xã Hải Lăng,Xã,44,Tỉnh Quảng Trị,48927
+19735,Xã Nam Hải Lăng,Xã,44,Tỉnh Quảng Trị,48928
+19741,Xã Mỹ Thủy,Xã,44,Tỉnh Quảng Trị,48926
+19742,Đặc khu Cồn Cỏ,Đặc khu,44,Tỉnh Quảng Trị,48956
+19753,Phường Phú Xuân,Phường,46,Thành phố Huế,49133
+19774,Phường Kim Long,Phường,46,Thành phố Huế,49122
+19777,Phường Vỹ Dạ,Phường,46,Thành phố Huế,49107
+19789,Phường Thuận Hóa,Phường,46,Thành phố Huế,49135
+19804,Phường Hương An,Phường,46,Thành phố Huế,49136
+19813,Phường Thủy Xuân,Phường,46,Thành phố Huế,49131
+19815,Phường An Cựu,Phường,46,Thành phố Huế,49129
+19819,Phường Phong Điền,Phường,46,Thành phố Huế,49322
+19828,Phường Phong Phú,Phường,46,Thành phố Huế,49309
+19831,Phường Phong Dinh,Phường,46,Thành phố Huế,49325
+19858,Phường Phong Thái,Phường,46,Thành phố Huế,49323
+19867,Xã Quảng Điền,Xã,46,Thành phố Huế,49217
+19873,Phường Phong Quảng,Phường,46,Thành phố Huế,49324
+19885,Xã Đan Điền,Xã,46,Thành phố Huế,49218
+19900,Phường Thuận An,Phường,46,Thành phố Huế,49141
+19909,Phường Dương Nỗ,Phường,46,Thành phố Huế,49142
+19918,Xã Phú Hồ,Xã,46,Thành phố Huế,49925
+19930,Phường Mỹ Thượng,Phường,46,Thành phố Huế,49927
+19942,Xã Phú Vang,Xã,46,Thành phố Huế,49929
+19945,Xã Phú Vinh,Xã,46,Thành phố Huế,49928
+19960,Phường Phú Bài,Phường,46,Thành phố Huế,49612
+19969,Phường Thanh Thủy,Phường,46,Thành phố Huế,49619
+19975,Phường Hương Thủy,Phường,46,Thành phố Huế,49620
+19996,Phường Hương Trà,Phường,46,Thành phố Huế,49422
+20014,Phường Hóa Châu,Phường,46,Thành phố Huế,49134
+20017,Phường Kim Trà,Phường,46,Thành phố Huế,49423
+20035,Xã Bình Điền,Xã,46,Thành phố Huế,49424
+20044,Xã A Lưới 2,Xã,46,Thành phố Huế,49528
+20050,Xã A Lưới 5,Xã,46,Thành phố Huế,49531
+20056,Xã A Lưới 1,Xã,46,Thành phố Huế,49527
+20071,Xã A Lưới 3,Xã,46,Thành phố Huế,49529
+20101,Xã A Lưới 4,Xã,46,Thành phố Huế,49530
+20107,Xã Phú Lộc,Xã,46,Thành phố Huế,49806
+20122,Xã Vinh Lộc,Xã,46,Thành phố Huế,49824
+20131,Xã Hưng Lộc,Xã,46,Thành phố Huế,49828
+20137,Xã Chân Mây - Lăng Cô,Xã,46,Thành phố Huế,49825
+20140,Xã Lộc An,Xã,46,Thành phố Huế,49814
+20161,Xã Khe Tre,Xã,46,Thành phố Huế,49706
+20179,Xã Nam Đông,Xã,46,Thành phố Huế,49827
+20182,Xã Long Quảng,Xã,46,Thành phố Huế,49826
+20194,Phường Hải Vân,Phường,48,Thành phố Đà Nẵng,50611
+20197,Phường Liên Chiểu,Phường,48,Thành phố Đà Nẵng,50612
+20200,Phường Hòa Khánh,Phường,48,Thành phố Đà Nẵng,50613
+20209,Phường Thanh Khê,Phường,48,Thành phố Đà Nẵng,50316
+20242,Phường Hải Châu,Phường,48,Thành phố Đà Nẵng,50206
+20257,Phường Hòa Cường,Phường,48,Thành phố Đà Nẵng,50219
+20260,Phường Cẩm Lệ,Phường,48,Thành phố Đà Nẵng,50712
+20263,Phường Sơn Trà,Phường,48,Thành phố Đà Nẵng,50414
+20275,Phường An Hải,Phường,48,Thành phố Đà Nẵng,50413
+20285,Phường Ngũ Hành Sơn,Phường,48,Thành phố Đà Nẵng,50510
+20305,Phường An Khê,Phường,48,Thành phố Đà Nẵng,50309
+20308,Xã Bà Nà,Xã,48,Thành phố Đà Nẵng,50818
+20314,Phường Hòa Xuân,Phường,48,Thành phố Đà Nẵng,50707
+20320,Xã Hòa Vang,Xã,48,Thành phố Đà Nẵng,50817
+20332,Xã Hòa Tiến,Xã,48,Thành phố Đà Nẵng,50814
+20333,Đặc khu Hoàng Sa,Đặc khu,48,Thành phố Đà Nẵng,50906
+20335,Phường Bàn Thạch,Phường,48,Thành phố Đà Nẵng,51121
+20341,Phường Tam Kỳ,Phường,48,Thành phố Đà Nẵng,51119
+20350,Phường Hương Trà,Phường,48,Thành phố Đà Nẵng,51122
+20356,Phường Quảng Phú,Phường,48,Thành phố Đà Nẵng,51120
+20364,Xã Chiên Đàn,Xã,48,Thành phố Đà Nẵng,52718
+20380,Xã Tây Hồ,Xã,48,Thành phố Đà Nẵng,52717
+20392,Xã Phú Ninh,Xã,48,Thành phố Đà Nẵng,52719
+20401,Phường Hội An Tây,Phường,48,Thành phố Đà Nẵng,51321
+20410,Phường Hội An,Phường,48,Thành phố Đà Nẵng,51319
+20413,Phường Hội An Đông,Phường,48,Thành phố Đà Nẵng,51320
+20434,Xã Tân Hiệp,Xã,48,Thành phố Đà Nẵng,51318
+20443,Xã Hùng Sơn,Xã,48,Thành phố Đà Nẵng,51817
+20455,Xã Tây Giang,Xã,48,Thành phố Đà Nẵng,51816
+20458,Xã Avương,Xã,48,Thành phố Đà Nẵng,51807
+20467,Xã Đông Giang,Xã,48,Thành phố Đà Nẵng,51717
+20476,Xã Sông Kôn,Xã,48,Thành phố Đà Nẵng,51708
+20485,Xã Sông Vàng,Xã,48,Thành phố Đà Nẵng,51718
+20494,Xã Bến Hiên,Xã,48,Thành phố Đà Nẵng,51719
+20500,Xã Đại Lộc,Xã,48,Thành phố Đà Nẵng,51624
+20506,Xã Thượng Đức,Xã,48,Thành phố Đà Nẵng,51626
+20515,Xã Hà Nha,Xã,48,Thành phố Đà Nẵng,51625
+20539,Xã Vu Gia,Xã,48,Thành phố Đà Nẵng,51627
+20542,Xã Phú Thuận,Xã,48,Thành phố Đà Nẵng,51628
+20551,Phường Điện Bàn,Phường,48,Thành phố Đà Nẵng,51426
+20557,Phường Điện Bàn Bắc,Phường,48,Thành phố Đà Nẵng,51429
+20569,Xã Điện Bàn Tây,Xã,48,Thành phố Đà Nẵng,51430
+20575,Phường An Thắng,Phường,48,Thành phố Đà Nẵng,51428
+20579,Phường Điện Bàn Đông,Phường,48,Thành phố Đà Nẵng,51427
+20587,Xã Gò Nổi,Xã,48,Thành phố Đà Nẵng,51431
+20599,Xã Nam Phước,Xã,48,Thành phố Đà Nẵng,51506
+20611,Xã Thu Bồn,Xã,48,Thành phố Đà Nẵng,51521
+20623,Xã Duy Xuyên,Xã,48,Thành phố Đà Nẵng,51520
+20635,Xã Duy Nghĩa,Xã,48,Thành phố Đà Nẵng,51510
+20641,Xã Quế Sơn,Xã,48,Thành phố Đà Nẵng,52121
+20650,Xã Xuân Phú,Xã,48,Thành phố Đà Nẵng,52120
+20656,Xã Nông Sơn,Xã,48,Thành phố Đà Nẵng,52123
+20662,Xã Quế Sơn Trung,Xã,48,Thành phố Đà Nẵng,52122
+20669,Xã Quế Phước,Xã,48,Thành phố Đà Nẵng,52124
+20695,Xã Thạnh Mỹ,Xã,48,Thành phố Đà Nẵng,51906
+20698,Xã La Êê,Xã,48,Thành phố Đà Nẵng,51909
+20704,Xã La Dêê,Xã,48,Thành phố Đà Nẵng,51911
+20707,Xã Nam Giang,Xã,48,Thành phố Đà Nẵng,51919
+20710,Xã Bến Giằng,Xã,48,Thành phố Đà Nẵng,51918
+20716,Xã Đắc Pring,Xã,48,Thành phố Đà Nẵng,51915
+20722,Xã Khâm Đức,Xã,48,Thành phố Đà Nẵng,52306
+20728,Xã Phước Hiệp,Xã,48,Thành phố Đà Nẵng,52317
+20734,Xã Phước Năng,Xã,48,Thành phố Đà Nẵng,52309
+20740,Xã Phước Chánh,Xã,48,Thành phố Đà Nẵng,52311
+20752,Xã Phước Thành,Xã,48,Thành phố Đà Nẵng,52314
+20767,Xã Việt An,Xã,48,Thành phố Đà Nẵng,52219
+20770,Xã Phước Trà,Xã,48,Thành phố Đà Nẵng,52214
+20779,Xã Hiệp Đức,Xã,48,Thành phố Đà Nẵng,52218
+20791,Xã Thăng Bình,Xã,48,Thành phố Đà Nẵng,51228
+20794,Xã Thăng An,Xã,48,Thành phố Đà Nẵng,51229
+20818,Xã Đồng Dương,Xã,48,Thành phố Đà Nẵng,51233
+20827,Xã Thăng Phú,Xã,48,Thành phố Đà Nẵng,51232
+20836,Xã Thăng Trường,Xã,48,Thành phố Đà Nẵng,51230
+20848,Xã Thăng Điền,Xã,48,Thành phố Đà Nẵng,51231
+20854,Xã Tiên Phước,Xã,48,Thành phố Đà Nẵng,52622
+20857,Xã Sơn Cẩm Hà,Xã,48,Thành phố Đà Nẵng,52624
+20875,Xã Lãnh Ngọc,Xã,48,Thành phố Đà Nẵng,52621
+20878,Xã Thạnh Bình,Xã,48,Thành phố Đà Nẵng,52623
+20900,Xã Trà My,Xã,48,Thành phố Đà Nẵng,52506
+20908,Xã Trà Liên,Xã,48,Thành phố Đà Nẵng,52519
+20920,Xã Trà Đốc,Xã,48,Thành phố Đà Nẵng,52509
+20923,Xã Trà Tân,Xã,48,Thành phố Đà Nẵng,52511
+20929,Xã Trà Giáp,Xã,48,Thành phố Đà Nẵng,52517
+20938,Xã Trà Leng,Xã,48,Thành phố Đà Nẵng,52409
+20941,Xã Trà Tập,Xã,48,Thành phố Đà Nẵng,52407
+20944,Xã Nam Trà My,Xã,48,Thành phố Đà Nẵng,52416
+20950,Xã Trà Linh,Xã,48,Thành phố Đà Nẵng,52410
+20959,Xã Trà Vân,Xã,48,Thành phố Đà Nẵng,52414
+20965,Xã Núi Thành,Xã,48,Thành phố Đà Nẵng,52806
+20971,Xã Tam Xuân,Xã,48,Thành phố Đà Nẵng,52826
+20977,Xã Đức Phú,Xã,48,Thành phố Đà Nẵng,52825
+20984,Xã Tam Anh,Xã,48,Thành phố Đà Nẵng,52824
+20992,Xã Tam Hải,Xã,48,Thành phố Đà Nẵng,52809
+21004,Xã Tam Mỹ,Xã,48,Thành phố Đà Nẵng,52823
+21025,Phường Cẩm Thành,Phường,51,Tỉnh Quảng Ngãi,53129
+21028,Phường Nghĩa Lộ,Phường,51,Tỉnh Quảng Ngãi,53114
+21034,Xã An Phú,Xã,51,Tỉnh Quảng Ngãi,53122
+21040,Xã Bình Sơn,Xã,51,Tỉnh Quảng Ngãi,53331
+21061,Xã Vạn Tường,Xã,51,Tỉnh Quảng Ngãi,53332
+21085,Xã Bình Minh,Xã,51,Tỉnh Quảng Ngãi,53322
+21100,Xã Bình Chương,Xã,51,Tỉnh Quảng Ngãi,53312
+21109,Xã Đông Sơn,Xã,51,Tỉnh Quảng Ngãi,53333
+21115,Xã Trà Bồng,Xã,51,Tỉnh Quảng Ngãi,53416
+21124,Xã Thanh Bồng,Xã,51,Tỉnh Quảng Ngãi,53420
+21127,Xã Đông Trà Bồng,Xã,51,Tỉnh Quảng Ngãi,53417
+21136,Xã Cà Đam,Xã,51,Tỉnh Quảng Ngãi,53418
+21154,Xã Tây Trà,Xã,51,Tỉnh Quảng Ngãi,53419
+21157,Xã Tây Trà Bồng,Xã,51,Tỉnh Quảng Ngãi,53421
+21172,Phường Trương Quang Trọng,Phường,51,Tỉnh Quảng Ngãi,53111
+21181,Xã Thọ Phong,Xã,51,Tỉnh Quảng Ngãi,53220
+21196,Xã Trường Giang,Xã,51,Tỉnh Quảng Ngãi,53218
+21205,Xã Ba Gia,Xã,51,Tỉnh Quảng Ngãi,53219
+21211,Xã Tịnh Khê,Xã,51,Tỉnh Quảng Ngãi,53125
+21220,Xã Sơn Tịnh,Xã,51,Tỉnh Quảng Ngãi,53217
+21235,Xã Tư Nghĩa,Xã,51,Tỉnh Quảng Ngãi,53921
+21238,Xã Vệ Giang,Xã,51,Tỉnh Quảng Ngãi,53922
+21244,Xã Trà Giang,Xã,51,Tỉnh Quảng Ngãi,53924
+21250,Xã Nghĩa Giang,Xã,51,Tỉnh Quảng Ngãi,53923
+21289,Xã Sơn Hà,Xã,51,Tỉnh Quảng Ngãi,53820
+21292,Xã Sơn Hạ,Xã,51,Tỉnh Quảng Ngãi,53815
+21307,Xã Sơn Linh,Xã,51,Tỉnh Quảng Ngãi,53813
+21319,Xã Sơn Thủy,Xã,51,Tỉnh Quảng Ngãi,53817
+21325,Xã Sơn Kỳ,Xã,51,Tỉnh Quảng Ngãi,53818
+21334,Xã Sơn Tây Thượng,Xã,51,Tỉnh Quảng Ngãi,53616
+21340,Xã Sơn Tây,Xã,51,Tỉnh Quảng Ngãi,53615
+21343,Xã Sơn Tây Hạ,Xã,51,Tỉnh Quảng Ngãi,53617
+21349,Xã Sơn Mai,Xã,51,Tỉnh Quảng Ngãi,53712
+21361,Xã Minh Long,Xã,51,Tỉnh Quảng Ngãi,53711
+21364,Xã Nghĩa Hành,Xã,51,Tỉnh Quảng Ngãi,54018
+21370,Xã Phước Giang,Xã,51,Tỉnh Quảng Ngãi,54021
+21385,Xã Đình Cương,Xã,51,Tỉnh Quảng Ngãi,54019
+21388,Xã Thiện Tín,Xã,51,Tỉnh Quảng Ngãi,54020
+21400,Xã Mộ Đức,Xã,51,Tỉnh Quảng Ngãi,54119
+21409,Xã Long Phụng,Xã,51,Tỉnh Quảng Ngãi,54120
+21421,Xã Mỏ Cày,Xã,51,Tỉnh Quảng Ngãi,54121
+21433,Xã Lân Phong,Xã,51,Tỉnh Quảng Ngãi,54122
+21439,Phường Đức Phổ,Phường,51,Tỉnh Quảng Ngãi,54321
+21451,Phường Trà Câu,Phường,51,Tỉnh Quảng Ngãi,54322
+21457,Xã Nguyễn Nghiêm,Xã,51,Tỉnh Quảng Ngãi,54323
+21472,Xã Khánh Cường,Xã,51,Tỉnh Quảng Ngãi,54324
+21478,Phường Sa Huỳnh,Phường,51,Tỉnh Quảng Ngãi,54325
+21484,Xã Ba Tơ,Xã,51,Tỉnh Quảng Ngãi,54206
+21490,Xã Ba Vinh,Xã,51,Tỉnh Quảng Ngãi,54216
+21496,Xã Ba Động,Xã,51,Tỉnh Quảng Ngãi,54214
+21499,Xã Ba Dinh,Xã,51,Tỉnh Quảng Ngãi,54209
+21520,Xã Đặng Thùy Trâm,Xã,51,Tỉnh Quảng Ngãi,54226
+21523,Xã Ba Tô,Xã,51,Tỉnh Quảng Ngãi,54222
+21529,Xã Ba Vì,Xã,51,Tỉnh Quảng Ngãi,54221
+21538,Xã Ba Xa,Xã,51,Tỉnh Quảng Ngãi,54223
+21548,Đặc khu Lý Sơn,Đặc khu,51,Tỉnh Quảng Ngãi,54409
+23284,Phường Đăk Cấm,Phường,51,Tỉnh Quảng Ngãi,60118
+23293,Phường Kon Tum,Phường,51,Tỉnh Quảng Ngãi,60127
+23302,Phường Đăk Bla,Phường,51,Tỉnh Quảng Ngãi,60128
+23317,Xã Ngọk Bay,Xã,51,Tỉnh Quảng Ngãi,60120
+23326,Xã Ia Chim,Xã,51,Tỉnh Quảng Ngãi,60124
+23332,Xã Đăk Rơ Wa,Xã,51,Tỉnh Quảng Ngãi,60116
+23341,Xã Đăk Pék,Xã,51,Tỉnh Quảng Ngãi,60414
+23344,Xã Đăk Plô,Xã,51,Tỉnh Quảng Ngãi,60412
+23356,Xã Xốp,Xã,51,Tỉnh Quảng Ngãi,60407
+23365,Xã Ngọc Linh,Xã,51,Tỉnh Quảng Ngãi,60408
+23368,Xã Đăk Long,Xã,51,Tỉnh Quảng Ngãi,60417
+23374,Xã Đăk Môn,Xã,51,Tỉnh Quảng Ngãi,60416
+23377,Xã Bờ Y,Xã,51,Tỉnh Quảng Ngãi,60514
+23383,Xã Dục Nông,Xã,51,Tỉnh Quảng Ngãi,60515
+23392,Xã Sa Loong,Xã,51,Tỉnh Quảng Ngãi,60513
+23401,Xã Đăk Tô,Xã,51,Tỉnh Quảng Ngãi,60656
+23416,Xã Đăk Sao,Xã,51,Tỉnh Quảng Ngãi,60313
+23419,Xã Đăk Tờ Kan,Xã,51,Tỉnh Quảng Ngãi,60316
+23425,Xã Tu Mơ Rông,Xã,51,Tỉnh Quảng Ngãi,60307
+23428,Xã Ngọk Tụ,Xã,51,Tỉnh Quảng Ngãi,60661
+23430,Xã Kon Đào,Xã,51,Tỉnh Quảng Ngãi,60657
+23446,Xã Măng Ri,Xã,51,Tỉnh Quảng Ngãi,60311
+23455,Xã Măng Bút,Xã,51,Tỉnh Quảng Ngãi,60262
+23473,Xã Măng Đen,Xã,51,Tỉnh Quảng Ngãi,60256
+23476,Xã Kon Plông,Xã,51,Tỉnh Quảng Ngãi,60265
+23479,Xã Đăk Rve,Xã,51,Tỉnh Quảng Ngãi,60206
+23485,Xã Đăk Kôi,Xã,51,Tỉnh Quảng Ngãi,60207
+23497,Xã Kon Braih,Xã,51,Tỉnh Quảng Ngãi,60213
+23500,Xã Đăk Hà,Xã,51,Tỉnh Quảng Ngãi,60606
+23504,Xã Đăk Pxi,Xã,51,Tỉnh Quảng Ngãi,60608
+23510,Xã Đăk Ui,Xã,51,Tỉnh Quảng Ngãi,60609
+23512,Xã Đăk Mar,Xã,51,Tỉnh Quảng Ngãi,60612
+23515,Xã Ngọk Réo,Xã,51,Tỉnh Quảng Ngãi,60616
+23527,Xã Sa Thầy,Xã,51,Tỉnh Quảng Ngãi,60706
+23530,Xã Rờ Kơi,Xã,51,Tỉnh Quảng Ngãi,60710
+23534,Xã Sa Bình,Xã,51,Tỉnh Quảng Ngãi,60714
+23535,Xã Ia Đal,Xã,51,Tỉnh Quảng Ngãi,60808
+23536,Xã Mô Rai,Xã,51,Tỉnh Quảng Ngãi,60711
+23538,Xã Ia Tơi,Xã,51,Tỉnh Quảng Ngãi,60806
+23548,Xã Ya Ly,Xã,51,Tỉnh Quảng Ngãi,60715
+21553,Phường Quy Nhơn Bắc,Phường,52,Tỉnh Gia Lai,55129
+21583,Phường Quy Nhơn,Phường,52,Tỉnh Gia Lai,55127
+21589,Phường Quy Nhơn Tây,Phường,52,Tỉnh Gia Lai,55130
+21592,Phường Quy Nhơn Nam,Phường,52,Tỉnh Gia Lai,55131
+21601,Phường Quy Nhơn Đông,Phường,52,Tỉnh Gia Lai,55128
+21607,Xã Nhơn Châu,Xã,52,Tỉnh Gia Lai,55126
+21609,Xã An Lão,Xã,52,Tỉnh Gia Lai,55506
+21616,Xã An Vinh,Xã,52,Tỉnh Gia Lai,55510
+21622,Xã An Toàn,Xã,52,Tỉnh Gia Lai,55514
+21628,Xã An Hòa,Xã,52,Tỉnh Gia Lai,55513
+21637,Phường Tam Quan,Phường,52,Tỉnh Gia Lai,55417
+21640,Phường Bồng Sơn,Phường,52,Tỉnh Gia Lai,55406
+21655,Phường Hoài Nhơn Bắc,Phường,52,Tỉnh Gia Lai,55425
+21661,Phường Hoài Nhơn Tây,Phường,52,Tỉnh Gia Lai,55426
+21664,Phường Hoài Nhơn,Phường,52,Tỉnh Gia Lai,55423
+21670,Phường Hoài Nhơn Đông,Phường,52,Tỉnh Gia Lai,55424
+21673,Phường Hoài Nhơn Nam,Phường,52,Tỉnh Gia Lai,55427
+21688,Xã Hoài Ân,Xã,52,Tỉnh Gia Lai,55621
+21697,Xã Ân Hảo,Xã,52,Tỉnh Gia Lai,55625
+21703,Xã Vạn Đức,Xã,52,Tỉnh Gia Lai,55624
+21715,Xã Ân Tường,Xã,52,Tỉnh Gia Lai,55622
+21727,Xã Kim Sơn,Xã,52,Tỉnh Gia Lai,55623
+21730,Xã Phù Mỹ,Xã,52,Tỉnh Gia Lai,55356
+21733,Xã Bình Dương,Xã,52,Tỉnh Gia Lai,55372
+21739,Xã Phù Mỹ Bắc,Xã,52,Tỉnh Gia Lai,55377
+21751,Xã Phù Mỹ Đông,Xã,52,Tỉnh Gia Lai,55376
+21757,Xã Phù Mỹ Tây,Xã,52,Tỉnh Gia Lai,55378
+21769,Xã An Lương,Xã,52,Tỉnh Gia Lai,55375
+21775,Xã Phù Mỹ Nam,Xã,52,Tỉnh Gia Lai,55379
+21786,Xã Vĩnh Thạnh,Xã,52,Tỉnh Gia Lai,55706
+21787,Xã Vĩnh Sơn,Xã,52,Tỉnh Gia Lai,55714
+21796,Xã Vĩnh Thịnh,Xã,52,Tỉnh Gia Lai,55707
+21805,Xã Vĩnh Quang,Xã,52,Tỉnh Gia Lai,55711
+21808,Xã Tây Sơn,Xã,52,Tỉnh Gia Lai,55821
+21817,Xã Bình Hiệp,Xã,52,Tỉnh Gia Lai,55824
+21820,Xã Bình Khê,Xã,52,Tỉnh Gia Lai,55822
+21829,Xã Bình An,Xã,52,Tỉnh Gia Lai,55825
+21835,Xã Bình Phú,Xã,52,Tỉnh Gia Lai,55823
+21853,Xã Phù Cát,Xã,52,Tỉnh Gia Lai,55324
+21859,Xã Đề Gi,Xã,52,Tỉnh Gia Lai,55327
+21868,Xã Hội Sơn,Xã,52,Tỉnh Gia Lai,55329
+21871,Xã Hòa Hội,Xã,52,Tỉnh Gia Lai,55328
+21880,Xã Cát Tiến,Xã,52,Tỉnh Gia Lai,55319
+21892,Xã Xuân An,Xã,52,Tỉnh Gia Lai,55325
+21901,Xã Ngô Mây,Xã,52,Tỉnh Gia Lai,55326
+21907,Phường Bình Định,Phường,52,Tỉnh Gia Lai,55256
+21910,Phường An Nhơn,Phường,52,Tỉnh Gia Lai,55271
+21925,Phường An Nhơn Bắc,Phường,52,Tỉnh Gia Lai,55273
+21934,Phường An Nhơn Đông,Phường,52,Tỉnh Gia Lai,55272
+21940,Xã An Nhơn Tây,Xã,52,Tỉnh Gia Lai,55274
+21943,Phường An Nhơn Nam,Phường,52,Tỉnh Gia Lai,55275
+21952,Xã Tuy Phước,Xã,52,Tỉnh Gia Lai,55206
+21964,Xã Tuy Phước Bắc,Xã,52,Tỉnh Gia Lai,55220
+21970,Xã Tuy Phước Đông,Xã,52,Tỉnh Gia Lai,55219
+21985,Xã Tuy Phước Tây,Xã,52,Tỉnh Gia Lai,55221
+21994,Xã Vân Canh,Xã,52,Tỉnh Gia Lai,55906
+21997,Xã Canh Liên,Xã,52,Tỉnh Gia Lai,55912
+22006,Xã Canh Vinh,Xã,52,Tỉnh Gia Lai,55911
+23563,Phường Diên Hồng,Phường,52,Tỉnh Gia Lai,61112
+23575,Phường Pleiku,Phường,52,Tỉnh Gia Lai,61129
+23584,Phường Thống Nhất,Phường,52,Tỉnh Gia Lai,61110
+23586,Phường Hội Phú,Phường,52,Tỉnh Gia Lai,61114
+23590,Xã Biển Hồ,Xã,52,Tỉnh Gia Lai,61121
+23602,Phường An Phú,Phường,52,Tỉnh Gia Lai,61118
+23611,Xã Gào,Xã,52,Tỉnh Gia Lai,61126
+23614,Phường An Bình,Phường,52,Tỉnh Gia Lai,62516
+23617,Phường An Khê,Phường,52,Tỉnh Gia Lai,62517
+23629,Xã Cửu An,Xã,52,Tỉnh Gia Lai,62511
+23638,Xã Kbang,Xã,52,Tỉnh Gia Lai,62606
+23644,Xã Đak Rong,Xã,52,Tỉnh Gia Lai,62610
+23647,Xã Sơn Lang,Xã,52,Tỉnh Gia Lai,62609
+23650,Xã Krong,Xã,52,Tỉnh Gia Lai,62612
+23668,Xã Tơ Tung,Xã,52,Tỉnh Gia Lai,62614
+23674,Xã Kông Bơ La,Xã,52,Tỉnh Gia Lai,62617
+23677,Xã Đak Đoa,Xã,52,Tỉnh Gia Lai,61206
+23683,Xã Đak Sơmei,Xã,52,Tỉnh Gia Lai,61212
+23701,Xã Kon Gang,Xã,52,Tỉnh Gia Lai,61210
+23710,Xã Ia Băng,Xã,52,Tỉnh Gia Lai,61222
+23714,Xã KDang,Xã,52,Tỉnh Gia Lai,61208
+23722,Xã Chư Păh,Xã,52,Tỉnh Gia Lai,61321
+23728,Xã Ia Khươl,Xã,52,Tỉnh Gia Lai,61312
+23734,Xã Ia Ly,Xã,52,Tỉnh Gia Lai,61315
+23749,Xã Ia Phí,Xã,52,Tỉnh Gia Lai,61314
+23764,Xã Ia Grai,Xã,52,Tỉnh Gia Lai,61419
+23767,Xã Ia Hrung,Xã,52,Tỉnh Gia Lai,61407
+23776,Xã Ia Krái,Xã,52,Tỉnh Gia Lai,61414
+23782,Xã Ia O,Xã,52,Tỉnh Gia Lai,61415
+23788,Xã Ia Chia,Xã,52,Tỉnh Gia Lai,61416
+23794,Xã Mang Yang,Xã,52,Tỉnh Gia Lai,62718
+23798,Xã Ayun,Xã,52,Tỉnh Gia Lai,62711
+23799,Xã Hra,Xã,52,Tỉnh Gia Lai,62709
+23812,Xã Lơ Pang,Xã,52,Tỉnh Gia Lai,62713
+23818,Xã Kon Chiêng,Xã,52,Tỉnh Gia Lai,62717
+23824,Xã Kông Chro,Xã,52,Tỉnh Gia Lai,62306
+23830,Xã Chư Krey,Xã,52,Tỉnh Gia Lai,62311
+23833,Xã Ya Ma,Xã,52,Tỉnh Gia Lai,62307
+23839,Xã SRó,Xã,52,Tỉnh Gia Lai,62317
+23842,Xã Đăk Song,Xã,52,Tỉnh Gia Lai,62318
+23851,Xã Chơ Long,Xã,52,Tỉnh Gia Lai,62314
+23857,Xã Đức Cơ,Xã,52,Tỉnh Gia Lai,61516
+23866,Xã Ia Krêl,Xã,52,Tỉnh Gia Lai,61508
+23869,Xã Ia Dơk,Xã,52,Tỉnh Gia Lai,61507
+23872,Xã Ia Dom,Xã,52,Tỉnh Gia Lai,61511
+23881,Xã Ia Pnôn,Xã,52,Tỉnh Gia Lai,61514
+23884,Xã Ia Nan,Xã,52,Tỉnh Gia Lai,61515
+23887,Xã Chư Prông,Xã,52,Tỉnh Gia Lai,61606
+23896,Xã Bàu Cạn,Xã,52,Tỉnh Gia Lai,61612
+23908,Xã Ia Tôr,Xã,52,Tỉnh Gia Lai,61608
+23911,Xã Ia Boòng,Xã,52,Tỉnh Gia Lai,61617
+23917,Xã Ia Púch,Xã,52,Tỉnh Gia Lai,61623
+23926,Xã Ia Pia,Xã,52,Tỉnh Gia Lai,61619
+23935,Xã Ia Lâu,Xã,52,Tỉnh Gia Lai,61621
+23938,Xã Ia Mơ,Xã,52,Tỉnh Gia Lai,61624
+23941,Xã Chư Sê,Xã,52,Tỉnh Gia Lai,61906
+23942,Xã Chư Pưh,Xã,52,Tỉnh Gia Lai,61815
+23947,Xã Bờ Ngoong,Xã,52,Tỉnh Gia Lai,61909
+23954,Xã Al Bá,Xã,52,Tỉnh Gia Lai,61908
+23971,Xã Ia Hrú,Xã,52,Tỉnh Gia Lai,61808
+23977,Xã Ia Ko,Xã,52,Tỉnh Gia Lai,61915
+23986,Xã Ia Le,Xã,52,Tỉnh Gia Lai,61813
+23995,Xã Đak Pơ,Xã,52,Tỉnh Gia Lai,62406
+24007,Xã Ya Hội,Xã,52,Tỉnh Gia Lai,62410
+24013,Xã Pờ Tó,Xã,52,Tỉnh Gia Lai,62208
+24022,Xã Ia Pa,Xã,52,Tỉnh Gia Lai,62215
+24028,Xã Ia Tul,Xã,52,Tỉnh Gia Lai,62212
+24043,Xã Phú Thiện,Xã,52,Tỉnh Gia Lai,61706
+24044,Phường Ayun Pa,Phường,52,Tỉnh Gia Lai,62014
+24049,Xã Chư A Thai,Xã,52,Tỉnh Gia Lai,61707
+24061,Xã Ia Hiao,Xã,52,Tỉnh Gia Lai,61715
+24065,Xã Ia Rbol,Xã,52,Tỉnh Gia Lai,62011
+24073,Xã Ia Sao,Xã,52,Tỉnh Gia Lai,62012
+24076,Xã Phú Túc,Xã,52,Tỉnh Gia Lai,62106
+24100,Xã Ia Dreh,Xã,52,Tỉnh Gia Lai,62118
+24109,Xã Uar,Xã,52,Tỉnh Gia Lai,62113
+24112,Xã Ia Rsai,Xã,52,Tỉnh Gia Lai,62111
+22333,Phường Bắc Nha Trang,Phường,56,Tỉnh Khánh Hòa,57134
+22366,Phường Nha Trang,Phường,56,Tỉnh Khánh Hòa,57133
+22390,Phường Tây Nha Trang,Phường,56,Tỉnh Khánh Hòa,57135
+22402,Phường Nam Nha Trang,Phường,56,Tỉnh Khánh Hòa,57136
+22411,Phường Bắc Cam Ranh,Phường,56,Tỉnh Khánh Hòa,57822
+22420,Phường Cam Ranh,Phường,56,Tỉnh Khánh Hòa,57821
+22423,Phường Ba Ngòi,Phường,56,Tỉnh Khánh Hòa,57811
+22432,Phường Cam Linh,Phường,56,Tỉnh Khánh Hòa,57809
+22435,Xã Cam Hiệp,Xã,56,Tỉnh Khánh Hòa,57622
+22453,Xã Cam Lâm,Xã,56,Tỉnh Khánh Hòa,57620
+22465,Xã Cam An,Xã,56,Tỉnh Khánh Hòa,57623
+22480,Xã Nam Cam Ranh,Xã,56,Tỉnh Khánh Hòa,57823
+22489,Xã Vạn Ninh,Xã,56,Tỉnh Khánh Hòa,57219
+22498,Xã Tu Bông,Xã,56,Tỉnh Khánh Hòa,57220
+22504,Xã Đại Lãnh,Xã,56,Tỉnh Khánh Hòa,57216
+22516,Xã Vạn Thắng,Xã,56,Tỉnh Khánh Hòa,57212
+22525,Xã Vạn Hưng,Xã,56,Tỉnh Khánh Hòa,57207
+22528,Phường Ninh Hòa,Phường,56,Tỉnh Khánh Hòa,57333
+22546,Xã Bắc Ninh Hòa,Xã,56,Tỉnh Khánh Hòa,57336
+22552,Xã Tây Ninh Hòa,Xã,56,Tỉnh Khánh Hòa,57337
+22558,Xã Hòa Trí,Xã,56,Tỉnh Khánh Hòa,57340
+22561,Phường Đông Ninh Hòa,Phường,56,Tỉnh Khánh Hòa,57335
+22576,Xã Tân Định,Xã,56,Tỉnh Khánh Hòa,57339
+22591,Phường Hòa Thắng,Phường,56,Tỉnh Khánh Hòa,57334
+22597,Xã Nam Ninh Hòa,Xã,56,Tỉnh Khánh Hòa,57338
+22609,Xã Khánh Vĩnh,Xã,56,Tỉnh Khánh Hòa,57406
+22612,Xã Trung Khánh Vĩnh,Xã,56,Tỉnh Khánh Hòa,57421
+22615,Xã Bắc Khánh Vĩnh,Xã,56,Tỉnh Khánh Hòa,57420
+22624,Xã Tây Khánh Vĩnh,Xã,56,Tỉnh Khánh Hòa,57422
+22648,Xã Nam Khánh Vĩnh,Xã,56,Tỉnh Khánh Hòa,57423
+22651,Xã Diên Khánh,Xã,56,Tỉnh Khánh Hòa,57506
+22657,Xã Diên Điền,Xã,56,Tỉnh Khánh Hòa,57508
+22660,Xã Diên Lâm,Xã,56,Tỉnh Khánh Hòa,57510
+22672,Xã Diên Thọ,Xã,56,Tỉnh Khánh Hòa,57513
+22678,Xã Diên Lạc,Xã,56,Tỉnh Khánh Hòa,57519
+22702,Xã Suối Hiệp,Xã,56,Tỉnh Khánh Hòa,57522
+22708,Xã Suối Dầu,Xã,56,Tỉnh Khánh Hòa,57621
+22714,Xã Khánh Sơn,Xã,56,Tỉnh Khánh Hòa,57564
+22720,Xã Tây Khánh Sơn,Xã,56,Tỉnh Khánh Hòa,57565
+22732,Xã Đông Khánh Sơn,Xã,56,Tỉnh Khánh Hòa,57566
+22736,Đặc khu Trường Sa,Đặc khu,56,Tỉnh Khánh Hòa,57906
+22738,Phường Đô Vinh,Phường,56,Tỉnh Khánh Hòa,59121
+22741,Phường Bảo An,Phường,56,Tỉnh Khánh Hòa,59117
+22759,Phường Phan Rang,Phường,56,Tỉnh Khánh Hòa,59122
+22780,Phường Đông Hải,Phường,56,Tỉnh Khánh Hòa,59119
+22786,Xã Bác Ái Tây,Xã,56,Tỉnh Khánh Hòa,59417
+22795,Xã Bác Ái,Xã,56,Tỉnh Khánh Hòa,59415
+22801,Xã Bác Ái Đông,Xã,56,Tỉnh Khánh Hòa,59416
+22810,Xã Ninh Sơn,Xã,56,Tỉnh Khánh Hòa,59514
+22813,Xã Lâm Sơn,Xã,56,Tỉnh Khánh Hòa,59508
+22822,Xã Mỹ Sơn,Xã,56,Tỉnh Khánh Hòa,59511
+22828,Xã Anh Dũng,Xã,56,Tỉnh Khánh Hòa,59515
+22834,Phường Ninh Chử,Phường,56,Tỉnh Khánh Hòa,59123
+22840,Xã Công Hải,Xã,56,Tỉnh Khánh Hòa,59307
+22846,Xã Vĩnh Hải,Xã,56,Tỉnh Khánh Hòa,59214
+22849,Xã Thuận Bắc,Xã,56,Tỉnh Khánh Hòa,59312
+22852,Xã Ninh Hải,Xã,56,Tỉnh Khánh Hòa,59215
+22861,Xã Xuân Hải,Xã,56,Tỉnh Khánh Hòa,59210
+22870,Xã Ninh Phước,Xã,56,Tỉnh Khánh Hòa,59615
+22873,Xã Phước Hậu,Xã,56,Tỉnh Khánh Hòa,59609
+22888,Xã Phước Dinh,Xã,56,Tỉnh Khánh Hòa,59713
+22891,Xã Phước Hữu,Xã,56,Tỉnh Khánh Hòa,59613
+22897,Xã Thuận Nam,Xã,56,Tỉnh Khánh Hòa,59714
+22900,Xã Phước Hà,Xã,56,Tỉnh Khánh Hòa,59707
+22909,Xã Cà Ná,Xã,56,Tỉnh Khánh Hòa,59711
+22015,Phường Tuy Hòa,Phường,66,Tỉnh Đắk Lắk,56122
+22045,Phường Bình Kiến,Phường,66,Tỉnh Đắk Lắk,56119
+22051,Phường Sông Cầu,Phường,66,Tỉnh Đắk Lắk,56320
+22057,Xã Xuân Lộc,Xã,66,Tỉnh Đắk Lắk,56318
+22060,Xã Xuân Cảnh,Xã,66,Tỉnh Đắk Lắk,56315
+22075,Xã Xuân Thọ,Xã,66,Tỉnh Đắk Lắk,56321
+22076,Phường Xuân Đài,Phường,66,Tỉnh Đắk Lắk,56308
+22081,Xã Đồng Xuân,Xã,66,Tỉnh Đắk Lắk,56417
+22090,Xã Xuân Lãnh,Xã,66,Tỉnh Đắk Lắk,56415
+22096,Xã Phú Mỡ,Xã,66,Tỉnh Đắk Lắk,56416
+22111,Xã Xuân Phước,Xã,66,Tỉnh Đắk Lắk,56410
+22114,Xã Tuy An Bắc,Xã,66,Tỉnh Đắk Lắk,56222
+22120,Xã Tuy An Đông,Xã,66,Tỉnh Đắk Lắk,56223
+22132,Xã Tuy An Tây,Xã,66,Tỉnh Đắk Lắk,56226
+22147,Xã Ô Loan,Xã,66,Tỉnh Đắk Lắk,56224
+22153,Xã Tuy An Nam,Xã,66,Tỉnh Đắk Lắk,56225
+22165,Xã Sơn Hòa,Xã,66,Tỉnh Đắk Lắk,56520
+22171,Xã Tây Sơn,Xã,66,Tỉnh Đắk Lắk,56522
+22177,Xã Vân Hòa,Xã,66,Tỉnh Đắk Lắk,56521
+22192,Xã Suối Trai,Xã,66,Tỉnh Đắk Lắk,56518
+22207,Xã Sông Hinh,Xã,66,Tỉnh Đắk Lắk,56611
+22222,Xã Đức Bình,Xã,66,Tỉnh Đắk Lắk,56618
+22225,Xã Ea Bá,Xã,66,Tỉnh Đắk Lắk,56615
+22237,Xã Ea Ly,Xã,66,Tỉnh Đắk Lắk,56614
+22240,Phường Phú Yên,Phường,66,Tỉnh Đắk Lắk,56123
+22250,Xã Sơn Thành,Xã,66,Tỉnh Đắk Lắk,56719
+22255,Xã Tây Hòa,Xã,66,Tỉnh Đắk Lắk,56717
+22258,Phường Đông Hòa,Phường,66,Tỉnh Đắk Lắk,56816
+22261,Phường Hòa Hiệp,Phường,66,Tỉnh Đắk Lắk,56817
+22276,Xã Hòa Thịnh,Xã,66,Tỉnh Đắk Lắk,56710
+22285,Xã Hòa Mỹ,Xã,66,Tỉnh Đắk Lắk,56718
+22291,Xã Hòa Xuân,Xã,66,Tỉnh Đắk Lắk,56818
+22303,Xã Phú Hòa 2,Xã,66,Tỉnh Đắk Lắk,56916
+22319,Xã Phú Hòa 1,Xã,66,Tỉnh Đắk Lắk,56915
+24121,Phường Tân Lập,Phường,66,Tỉnh Đắk Lắk,63108
+24133,Phường Buôn Ma Thuột,Phường,66,Tỉnh Đắk Lắk,63127
+24154,Phường Thành Nhất,Phường,66,Tỉnh Đắk Lắk,63116
+24163,Phường Tân An,Phường,66,Tỉnh Đắk Lắk,63109
+24169,Phường Ea Kao,Phường,66,Tỉnh Đắk Lắk,63123
+24175,Xã Hòa Phú,Xã,66,Tỉnh Đắk Lắk,63121
+24181,Xã Ea Drăng,Xã,66,Tỉnh Đắk Lắk,63606
+24184,Xã Ea H'Leo,Xã,66,Tỉnh Đắk Lắk,63614
+24187,Xã Ea Hiao,Xã,66,Tỉnh Đắk Lắk,63612
+24193,Xã Ea Wy,Xã,66,Tỉnh Đắk Lắk,63615
+24208,Xã Ea Khăl,Xã,66,Tỉnh Đắk Lắk,63609
+24211,Xã Ea Súp,Xã,66,Tỉnh Đắk Lắk,63706
+24214,Xã Ia Lốp,Xã,66,Tỉnh Đắk Lắk,63711
+24217,Xã Ea Rốk,Xã,66,Tỉnh Đắk Lắk,63709
+24221,Xã Ia Rvê,Xã,66,Tỉnh Đắk Lắk,63713
+24229,Xã Ea Bung,Xã,66,Tỉnh Đắk Lắk,63714
+24235,Xã Buôn Đôn,Xã,66,Tỉnh Đắk Lắk,63812
+24241,Xã Ea Wer,Xã,66,Tỉnh Đắk Lắk,63806
+24250,Xã Ea Nuôl,Xã,66,Tỉnh Đắk Lắk,63808
+24259,Xã Quảng Phú,Xã,66,Tỉnh Đắk Lắk,63906
+24265,Xã Ea Kiết,Xã,66,Tỉnh Đắk Lắk,63916
+24277,Xã Ea Tul,Xã,66,Tỉnh Đắk Lắk,63920
+24280,Xã Cư M'gar,Xã,66,Tỉnh Đắk Lắk,63912
+24286,Xã Ea M'Droh,Xã,66,Tỉnh Đắk Lắk,63915
+24301,Xã Cuôr Đăng,Xã,66,Tỉnh Đắk Lắk,63922
+24305,Phường Buôn Hồ,Phường,66,Tỉnh Đắk Lắk,64018
+24310,Xã Krông Búk,Xã,66,Tỉnh Đắk Lắk,63513
+24313,Xã Cư Pơng,Xã,66,Tỉnh Đắk Lắk,63509
+24316,Xã Pơng Drang,Xã,66,Tỉnh Đắk Lắk,63511
+24328,Xã Ea Drông,Xã,66,Tỉnh Đắk Lắk,64017
+24340,Phường Cư Bao,Phường,66,Tỉnh Đắk Lắk,64014
+24343,Xã Krông Năng,Xã,66,Tỉnh Đắk Lắk,63406
+24346,Xã Dliê Ya,Xã,66,Tỉnh Đắk Lắk,63415
+24352,Xã Tam Giang,Xã,66,Tỉnh Đắk Lắk,63410
+24364,Xã Phú Xuân,Xã,66,Tỉnh Đắk Lắk,63407
+24373,Xã Ea Kar,Xã,66,Tỉnh Đắk Lắk,63306
+24376,Xã Ea Knốp,Xã,66,Tỉnh Đắk Lắk,63313
+24400,Xã Ea Păl,Xã,66,Tỉnh Đắk Lắk,63317
+24403,Xã Ea Ô,Xã,66,Tỉnh Đắk Lắk,63316
+24406,Xã Cư Yang,Xã,66,Tỉnh Đắk Lắk,63319
+24412,Xã M'Drắk,Xã,66,Tỉnh Đắk Lắk,64506
+24415,Xã Cư Prao,Xã,66,Tỉnh Đắk Lắk,64518
+24433,Xã Ea Riêng,Xã,66,Tỉnh Đắk Lắk,64508
+24436,Xã Cư M'ta,Xã,66,Tỉnh Đắk Lắk,64507
+24444,Xã Krông Á,Xã,66,Tỉnh Đắk Lắk,64510
+24445,Xã Ea Trang,Xã,66,Tỉnh Đắk Lắk,64512
+24448,Xã Krông Bông,Xã,66,Tỉnh Đắk Lắk,64420
+24454,Xã Dang Kang,Xã,66,Tỉnh Đắk Lắk,64413
+24472,Xã Hòa Sơn,Xã,66,Tỉnh Đắk Lắk,64408
+24478,Xã Cư Pui,Xã,66,Tỉnh Đắk Lắk,64417
+24484,Xã Yang Mao,Xã,66,Tỉnh Đắk Lắk,64419
+24490,Xã Krông Pắc,Xã,66,Tỉnh Đắk Lắk,63222
+24496,Xã Ea Kly,Xã,66,Tỉnh Đắk Lắk,63210
+24502,Xã Ea Phê,Xã,66,Tỉnh Đắk Lắk,63208
+24505,Xã Ea Knuếc,Xã,66,Tỉnh Đắk Lắk,63220
+24526,Xã Tân Tiến,Xã,66,Tỉnh Đắk Lắk,63216
+24529,Xã Vụ Bổn,Xã,66,Tỉnh Đắk Lắk,63212
+24538,Xã Krông Ana,Xã,66,Tỉnh Đắk Lắk,64214
+24540,Xã Ea Ning,Xã,66,Tỉnh Đắk Lắk,64112
+24544,Xã Ea Ktur,Xã,66,Tỉnh Đắk Lắk,64113
+24559,Xã Ea Na,Xã,66,Tỉnh Đắk Lắk,64212
+24561,Xã Dray Bhăng,Xã,66,Tỉnh Đắk Lắk,64106
+24568,Xã Dur Kmăl,Xã,66,Tỉnh Đắk Lắk,64209
+24580,Xã Liên Sơn Lắk,Xã,66,Tỉnh Đắk Lắk,64317
+24595,Xã Đắk Liêng,Xã,66,Tỉnh Đắk Lắk,64307
+24598,Xã Đắk Phơi,Xã,66,Tỉnh Đắk Lắk,64313
+24604,Xã Krông Nô,Xã,66,Tỉnh Đắk Lắk,64314
+24607,Xã Nam Ka,Xã,66,Tỉnh Đắk Lắk,64311
+22918,Phường Mũi Né,Phường,68,Tỉnh Lâm Đồng,77118
+22924,Phường Phú Thủy,Phường,68,Tỉnh Lâm Đồng,77120
+22933,Phường Hàm Thắng,Phường,68,Tỉnh Lâm Đồng,77420
+22945,Phường Phan Thiết,Phường,68,Tỉnh Lâm Đồng,77124
+22954,Phường Tiến Thành,Phường,68,Tỉnh Lâm Đồng,77123
+22960,Phường Bình Thuận,Phường,68,Tỉnh Lâm Đồng,77125
+22963,Xã Tuyên Quang,Xã,68,Tỉnh Lâm Đồng,77425
+22969,Xã Liên Hương,Xã,68,Tỉnh Lâm Đồng,77206
+22972,Xã Phan Rí Cửa,Xã,68,Tỉnh Lâm Đồng,77216
+22978,Xã Tuy Phong,Xã,68,Tỉnh Lâm Đồng,77218
+22981,Xã Vĩnh Hảo,Xã,68,Tỉnh Lâm Đồng,77209
+23005,Xã Bắc Bình,Xã,68,Tỉnh Lâm Đồng,77324
+23008,Xã Phan Sơn,Xã,68,Tỉnh Lâm Đồng,77312
+23020,Xã Hải Ninh,Xã,68,Tỉnh Lâm Đồng,77314
+23023,Xã Sông Lũy,Xã,68,Tỉnh Lâm Đồng,77317
+23032,Xã Lương Sơn,Xã,68,Tỉnh Lâm Đồng,77320
+23041,Xã Hồng Thái,Xã,68,Tỉnh Lâm Đồng,77321
+23053,Xã Hòa Thắng,Xã,68,Tỉnh Lâm Đồng,77322
+23059,Xã Hàm Thuận,Xã,68,Tỉnh Lâm Đồng,77423
+23065,Xã La Dạ,Xã,68,Tỉnh Lâm Đồng,77413
+23074,Xã Đông Giang,Xã,68,Tỉnh Lâm Đồng,77414
+23086,Xã Hồng Sơn,Xã,68,Tỉnh Lâm Đồng,77407
+23089,Xã Hàm Thuận Bắc,Xã,68,Tỉnh Lâm Đồng,77424
+23095,Xã Hàm Liêm,Xã,68,Tỉnh Lâm Đồng,77417
+23110,Xã Hàm Thuận Nam,Xã,68,Tỉnh Lâm Đồng,77719
+23122,Xã Hàm Thạnh,Xã,68,Tỉnh Lâm Đồng,77714
+23128,Xã Hàm Kiệm,Xã,68,Tỉnh Lâm Đồng,77711
+23134,Xã Tân Lập,Xã,68,Tỉnh Lâm Đồng,77715
+23143,Xã Tân Thành,Xã,68,Tỉnh Lâm Đồng,77718
+23149,Xã Tánh Linh,Xã,68,Tỉnh Lâm Đồng,77520
+23152,Xã Bắc Ruộng,Xã,68,Tỉnh Lâm Đồng,77511
+23158,Xã Nghị Đức,Xã,68,Tỉnh Lâm Đồng,77513
+23173,Xã Đồng Kho,Xã,68,Tỉnh Lâm Đồng,77508
+23188,Xã Suối Kiết,Xã,68,Tỉnh Lâm Đồng,77519
+23191,Xã Đức Linh,Xã,68,Tỉnh Lâm Đồng,77569
+23194,Xã Hoài Đức,Xã,68,Tỉnh Lâm Đồng,77571
+23200,Xã Nam Thành,Xã,68,Tỉnh Lâm Đồng,77570
+23227,Xã Trà Tân,Xã,68,Tỉnh Lâm Đồng,77567
+23230,Xã Tân Minh,Xã,68,Tỉnh Lâm Đồng,77609
+23231,Phường Phước Hội,Phường,68,Tỉnh Lâm Đồng,77656
+23235,Phường La Gi,Phường,68,Tỉnh Lâm Đồng,77665
+23236,Xã Hàm Tân,Xã,68,Tỉnh Lâm Đồng,77616
+23246,Xã Tân Hải,Xã,68,Tỉnh Lâm Đồng,77660
+23266,Xã Sơn Mỹ,Xã,68,Tỉnh Lâm Đồng,77613
+23272,Đặc khu Phú Quý,Đặc khu,68,Tỉnh Lâm Đồng,77809
+24611,Phường Bắc Gia Nghĩa,Phường,68,Tỉnh Lâm Đồng,65115
+24615,Phường Nam Gia Nghĩa,Phường,68,Tỉnh Lâm Đồng,65116
+24616,Xã Quảng Sơn,Xã,68,Tỉnh Lâm Đồng,65211
+24617,Phường Đông Gia Nghĩa,Phường,68,Tỉnh Lâm Đồng,65114
+24620,Xã Quảng Hòa,Xã,68,Tỉnh Lâm Đồng,65212
+24631,Xã Quảng Khê,Xã,68,Tỉnh Lâm Đồng,65206
+24637,Xã Tà Đùng,Xã,68,Tỉnh Lâm Đồng,65213
+24640,Xã Cư Jút,Xã,68,Tỉnh Lâm Đồng,65414
+24646,Xã Đắk Wil,Xã,68,Tỉnh Lâm Đồng,65413
+24649,Xã Nam Dong,Xã,68,Tỉnh Lâm Đồng,65410
+24664,Xã Đức Lập,Xã,68,Tỉnh Lâm Đồng,65516
+24670,Xã Đắk Mil,Xã,68,Tỉnh Lâm Đồng,65517
+24678,Xã Đắk Sắk,Xã,68,Tỉnh Lâm Đồng,65509
+24682,Xã Thuận An,Xã,68,Tỉnh Lâm Đồng,65507
+24688,Xã Krông Nô,Xã,68,Tỉnh Lâm Đồng,65318
+24697,Xã Nam Đà,Xã,68,Tỉnh Lâm Đồng,65308
+24703,Xã Nâm Nung,Xã,68,Tỉnh Lâm Đồng,65313
+24712,Xã Quảng Phú,Xã,68,Tỉnh Lâm Đồng,65317
+24717,Xã Đức An,Xã,68,Tỉnh Lâm Đồng,65606
+24718,Xã Đắk Song,Xã,68,Tỉnh Lâm Đồng,65615
+24722,Xã Thuận Hạnh,Xã,68,Tỉnh Lâm Đồng,65610
+24730,Xã Trường Xuân,Xã,68,Tỉnh Lâm Đồng,65614
+24733,Xã Kiến Đức,Xã,68,Tỉnh Lâm Đồng,65806
+24736,Xã Quảng Trực,Xã,68,Tỉnh Lâm Đồng,65711
+24739,Xã Tuy Đức,Xã,68,Tỉnh Lâm Đồng,65712
+24748,Xã Quảng Tân,Xã,68,Tỉnh Lâm Đồng,65709
+24751,Xã Nhân Cơ,Xã,68,Tỉnh Lâm Đồng,65810
+24760,Xã Quảng Tín,Xã,68,Tỉnh Lâm Đồng,65807
+24778,Phường Lâm Viên - Đà Lạt,Phường,68,Tỉnh Lâm Đồng,66124
+24781,Phường Xuân Hương - Đà Lạt,Phường,68,Tỉnh Lâm Đồng,66122
+24787,Phường Cam Ly - Đà Lạt,Phường,68,Tỉnh Lâm Đồng,66123
+24805,Phường Xuân Trường - Đà Lạt,Phường,68,Tỉnh Lâm Đồng,66125
+24820,Phường 2 Bảo Lộc,Phường,68,Tỉnh Lâm Đồng,66468
+24823,Phường 1 Bảo Lộc,Phường,68,Tỉnh Lâm Đồng,66467
+24829,Phường B'Lao,Phường,68,Tỉnh Lâm Đồng,66459
+24841,Phường 3 Bảo Lộc,Phường,68,Tỉnh Lâm Đồng,66469
+24846,Phường Lang Biang - Đà Lạt,Phường,68,Tỉnh Lâm Đồng,66126
+24848,Xã Lạc Dương,Xã,68,Tỉnh Lâm Đồng,66917
+24853,Xã Đam Rông 4,Xã,68,Tỉnh Lâm Đồng,66267
+24868,Xã Nam Ban Lâm Hà,Xã,68,Tỉnh Lâm Đồng,66313
+24871,Xã Đinh Văn Lâm Hà,Xã,68,Tỉnh Lâm Đồng,66322
+24875,Xã Đam Rông 3,Xã,68,Tỉnh Lâm Đồng,66266
+24877,Xã Đam Rông 2,Xã,68,Tỉnh Lâm Đồng,66265
+24883,Xã Nam Hà Lâm Hà,Xã,68,Tỉnh Lâm Đồng,66307
+24886,Xã Đam Rông 1,Xã,68,Tỉnh Lâm Đồng,66264
+24895,Xã Phú Sơn Lâm Hà,Xã,68,Tỉnh Lâm Đồng,66316
+24907,Xã Phúc Thọ Lâm Hà,Xã,68,Tỉnh Lâm Đồng,66317
+24916,Xã Tân Hà Lâm Hà,Xã,68,Tỉnh Lâm Đồng,66311
+24931,Xã Đơn Dương,Xã,68,Tỉnh Lâm Đồng,66916
+24934,Xã D'Ran,Xã,68,Tỉnh Lâm Đồng,66915
+24943,Xã Ka Đô,Xã,68,Tỉnh Lâm Đồng,66913
+24955,Xã Quảng Lập,Xã,68,Tỉnh Lâm Đồng,66907
+24958,Xã Đức Trọng,Xã,68,Tỉnh Lâm Đồng,66821
+24967,Xã Hiệp Thạnh,Xã,68,Tỉnh Lâm Đồng,66807
+24976,Xã Tân Hội,Xã,68,Tỉnh Lâm Đồng,66810
+24985,Xã Ninh Gia,Xã,68,Tỉnh Lâm Đồng,66815
+24988,Xã Tà Năng,Xã,68,Tỉnh Lâm Đồng,66819
+24991,Xã Tà Hine,Xã,68,Tỉnh Lâm Đồng,66816
+25000,Xã Di Linh,Xã,68,Tỉnh Lâm Đồng,66706
+25007,Xã Đinh Trang Thượng,Xã,68,Tỉnh Lâm Đồng,66716
+25015,Xã Gia Hiệp,Xã,68,Tỉnh Lâm Đồng,66713
+25018,Xã Bảo Thuận,Xã,68,Tỉnh Lâm Đồng,66711
+25036,Xã Hòa Ninh,Xã,68,Tỉnh Lâm Đồng,66720
+25042,Xã Hòa Bắc,Xã,68,Tỉnh Lâm Đồng,66722
+25051,Xã Sơn Điền,Xã,68,Tỉnh Lâm Đồng,66723
+25054,Xã Bảo Lâm 1,Xã,68,Tỉnh Lâm Đồng,66420
+25057,Xã Bảo Lâm 5,Xã,68,Tỉnh Lâm Đồng,66424
+25063,Xã Bảo Lâm 4,Xã,68,Tỉnh Lâm Đồng,66423
+25084,Xã Bảo Lâm 2,Xã,68,Tỉnh Lâm Đồng,66421
+25093,Xã Bảo Lâm 3,Xã,68,Tỉnh Lâm Đồng,66422
+25099,Xã Đạ Huoai,Xã,68,Tỉnh Lâm Đồng,66666
+25105,Xã Đạ Huoai 2,Xã,68,Tỉnh Lâm Đồng,66667
+25114,Xã Đạ Huoai 3,Xã,68,Tỉnh Lâm Đồng,66662
+25126,Xã Đạ Tẻh,Xã,68,Tỉnh Lâm Đồng,66606
+25135,Xã Đạ Tẻh 3,Xã,68,Tỉnh Lâm Đồng,66618
+25138,Xã Đạ Tẻh 2,Xã,68,Tỉnh Lâm Đồng,66617
+25159,Xã Cát Tiên,Xã,68,Tỉnh Lâm Đồng,66506
+25162,Xã Cát Tiên 3,Xã,68,Tỉnh Lâm Đồng,66518
+25180,Xã Cát Tiên 2,Xã,68,Tỉnh Lâm Đồng,66517
+25195,Phường Bình Phước,Phường,75,Thành phố Đồng Nai,67114
+25210,Phường Đồng Xoài,Phường,75,Thành phố Đồng Nai,67115
+25217,Phường Phước Long,Phường,75,Thành phố Đồng Nai,67716
+25220,Phường Phước Bình,Phường,75,Thành phố Đồng Nai,67407
+25222,Xã Bù Gia Mập,Xã,75,Thành phố Đồng Nai,67513
+25225,Xã Đăk Ơ,Xã,75,Thành phố Đồng Nai,67512
+25231,Xã Đa Kia,Xã,75,Thành phố Đồng Nai,67509
+25246,Xã Bình Tân,Xã,75,Thành phố Đồng Nai,67714
+25252,Xã Phú Riềng,Xã,75,Thành phố Đồng Nai,67706
+25255,Xã Long Hà,Xã,75,Thành phố Đồng Nai,67711
+25261,Xã Phú Trung,Xã,75,Thành phố Đồng Nai,67707
+25267,Xã Phú Nghĩa,Xã,75,Thành phố Đồng Nai,67506
+25270,Phường Lộc Ninh,Phường,75,Thành phố Đồng Nai,67606
+25279,Xã Lộc Tấn,Xã,75,Thành phố Đồng Nai,67612
+25280,Xã Lộc Thạnh,Xã,75,Thành phố Đồng Nai,67611
+25292,Xã Lộc Quang,Xã,75,Thành phố Đồng Nai,67620
+25294,Xã Lộc Thành,Xã,75,Thành phố Đồng Nai,67614
+25303,Xã Lộc Hưng,Xã,75,Thành phố Đồng Nai,67616
+25308,Xã Thiện Hưng,Xã,75,Thành phố Đồng Nai,67659
+25309,Xã Hưng Phước,Xã,75,Thành phố Đồng Nai,67658
+25318,Xã Tân Tiến,Xã,75,Thành phố Đồng Nai,67662
+25326,Phường Bình Long,Phường,75,Thành phố Đồng Nai,67862
+25333,Phường An Lộc,Phường,75,Thành phố Đồng Nai,67863
+25345,Xã Tân Hưng,Xã,75,Thành phố Đồng Nai,67809
+25349,Xã Minh Đức,Xã,75,Thành phố Đồng Nai,67816
+25351,Xã Tân Quan,Xã,75,Thành phố Đồng Nai,67807
+25357,Phường Tân Khai,Phường,75,Thành phố Đồng Nai,67806
+25363,Phường Đồng Phú,Phường,75,Thành phố Đồng Nai,67217
+25378,Xã Tân Lợi,Xã,75,Thành phố Đồng Nai,67210
+25387,Xã Thuận Lợi,Xã,75,Thành phố Đồng Nai,67216
+25390,Xã Đồng Tâm,Xã,75,Thành phố Đồng Nai,67213
+25396,Xã Bù Đăng,Xã,75,Thành phố Đồng Nai,67322
+25399,Xã Đak Nhau,Xã,75,Thành phố Đồng Nai,67310
+25402,Xã Thọ Sơn,Xã,75,Thành phố Đồng Nai,67308
+25405,Xã Bom Bo,Xã,75,Thành phố Đồng Nai,67312
+25417,Xã Nghĩa Trung,Xã,75,Thành phố Đồng Nai,67317
+25420,Xã Phước Sơn,Xã,75,Thành phố Đồng Nai,67320
+25432,Phường Chơn Thành,Phường,75,Thành phố Đồng Nai,67915
+25441,Phường Minh Hưng,Phường,75,Thành phố Đồng Nai,67912
+25450,Xã Nha Bích,Xã,75,Thành phố Đồng Nai,67908
+25993,Phường Trảng Dài,Phường,75,Thành phố Đồng Nai,76116
+26005,Phường Hố Nai,Phường,75,Thành phố Đồng Nai,76138
+26017,Phường Tam Hiệp,Phường,75,Thành phố Đồng Nai,76109
+26020,Phường Long Bình,Phường,75,Thành phố Đồng Nai,76134
+26041,Phường Trấn Biên,Phường,75,Thành phố Đồng Nai,76137
+26068,Phường Biên Hòa,Phường,75,Thành phố Đồng Nai,76136
+26080,Phường Long Khánh,Phường,75,Thành phố Đồng Nai,76471
+26089,Phường Bình Lộc,Phường,75,Thành phố Đồng Nai,76461
+26098,Phường Bảo Vinh,Phường,75,Thành phố Đồng Nai,76459
+26104,Phường Xuân Lập,Phường,75,Thành phố Đồng Nai,76468
+26113,Phường Hàng Gòn,Phường,75,Thành phố Đồng Nai,76470
+26116,Phường Tân Phú,Phường,75,Thành phố Đồng Nai,76806
+26119,Xã Đak Lua,Xã,75,Thành phố Đồng Nai,76814
+26122,Xã Nam Cát Tiên,Xã,75,Thành phố Đồng Nai,76813
+26134,Xã Tà Lài,Xã,75,Thành phố Đồng Nai,76817
+26158,Xã Phú Lâm,Xã,75,Thành phố Đồng Nai,76821
+26170,Phường Trị An,Phường,75,Thành phố Đồng Nai,76910
+26173,Xã Phú Lý,Xã,75,Thành phố Đồng Nai,76908
+26179,Xã Tân An,Xã,75,Thành phố Đồng Nai,76911
+26188,Phường Tân Triều,Phường,75,Thành phố Đồng Nai,76139
+26206,Xã Định Quán,Xã,75,Thành phố Đồng Nai,76706
+26209,Xã Thanh Sơn,Xã,75,Thành phố Đồng Nai,76711
+26215,Xã Phú Vinh,Xã,75,Thành phố Đồng Nai,76709
+26221,Xã Phú Hòa,Xã,75,Thành phố Đồng Nai,76707
+26227,Xã La Ngà,Xã,75,Thành phố Đồng Nai,76714
+26248,Phường Trảng Bom,Phường,75,Thành phố Đồng Nai,76306
+26254,Xã Bàu Hàm,Xã,75,Thành phố Đồng Nai,76309
+26278,Xã Bình Minh,Xã,75,Thành phố Đồng Nai,76315
+26281,Xã Hưng Thịnh,Xã,75,Thành phố Đồng Nai,76322
+26296,Xã An Viễn,Xã,75,Thành phố Đồng Nai,76320
+26299,Xã Thống Nhất,Xã,75,Thành phố Đồng Nai,76323
+26311,Xã Gia Kiệm,Xã,75,Thành phố Đồng Nai,76412
+26326,Phường Dầu Giây,Phường,75,Thành phố Đồng Nai,76406
+26332,Xã Xuân Quế,Xã,75,Thành phố Đồng Nai,76507
+26341,Xã Cẩm Mỹ,Xã,75,Thành phố Đồng Nai,76519
+26347,Xã Xuân Đường,Xã,75,Thành phố Đồng Nai,76516
+26359,Xã Xuân Đông,Xã,75,Thành phố Đồng Nai,76513
+26362,Xã Sông Ray,Xã,75,Thành phố Đồng Nai,76509
+26368,Phường Long Thành,Phường,75,Thành phố Đồng Nai,76206
+26374,Phường Tam Phước,Phường,75,Thành phố Đồng Nai,76133
+26377,Phường Phước Tân,Phường,75,Thành phố Đồng Nai,76132
+26380,Phường Long Hưng,Phường,75,Thành phố Đồng Nai,76131
+26383,Xã An Phước,Xã,75,Thành phố Đồng Nai,76210
+26389,Xã Bình An,Xã,75,Thành phố Đồng Nai,76208
+26413,Xã Long Phước,Xã,75,Thành phố Đồng Nai,76213
+26422,Xã Phước Thái,Xã,75,Thành phố Đồng Nai,76214
+26425,Phường Xuân Lộc,Phường,75,Thành phố Đồng Nai,76621
+26428,Xã Xuân Bắc,Xã,75,Thành phố Đồng Nai,76610
+26434,Xã Xuân Thành,Xã,75,Thành phố Đồng Nai,76608
+26446,Xã Xuân Hòa,Xã,75,Thành phố Đồng Nai,76619
+26458,Xã Xuân Phú,Xã,75,Thành phố Đồng Nai,76615
+26461,Xã Xuân Định,Xã,75,Thành phố Đồng Nai,76614
+26485,Phường Nhơn Trạch,Phường,75,Thành phố Đồng Nai,76268
+26491,Xã Đại Phước,Xã,75,Thành phố Đồng Nai,76259
+26503,Xã Phước An,Xã,75,Thành phố Đồng Nai,76267
+25747,Phường Thủ Dầu Một,Phường,79,Thành phố Hồ Chí Minh,75123
+25750,Phường Phú Lợi,Phường,79,Thành phố Hồ Chí Minh,75110
+25760,Phường Bình Dương,Phường,79,Thành phố Hồ Chí Minh,75121
+25768,Phường Phú An,Phường,79,Thành phố Hồ Chí Minh,75124
+25771,Phường Chánh Hiệp,Phường,79,Thành phố Hồ Chí Minh,75122
+25777,Xã Dầu Tiếng,Xã,79,Thành phố Hồ Chí Minh,75806
+25780,Xã Minh Thạnh,Xã,79,Thành phố Hồ Chí Minh,75815
+25792,Xã Long Hòa,Xã,79,Thành phố Hồ Chí Minh,75812
+25807,Xã Thanh An,Xã,79,Thành phố Hồ Chí Minh,75807
+25813,Phường Bến Cát,Phường,79,Thành phố Hồ Chí Minh,75915
+25819,Xã Trừ Văn Thố,Xã,79,Thành phố Hồ Chí Minh,75707
+25822,Xã Bàu Bàng,Xã,79,Thành phố Hồ Chí Minh,75713
+25837,Phường Chánh Phú Hòa,Phường,79,Thành phố Hồ Chí Minh,75913
+25840,Phường Long Nguyên,Phường,79,Thành phố Hồ Chí Minh,75709
+25843,Phường Tây Nam,Phường,79,Thành phố Hồ Chí Minh,75914
+25846,Phường Thới Hòa,Phường,79,Thành phố Hồ Chí Minh,75911
+25849,Phường Hòa Lợi,Phường,79,Thành phố Hồ Chí Minh,75912
+25858,Xã Phú Giáo,Xã,79,Thành phố Hồ Chí Minh,75618
+25864,Xã Phước Thành,Xã,79,Thành phố Hồ Chí Minh,75617
+25867,Xã An Long,Xã,79,Thành phố Hồ Chí Minh,75610
+25882,Xã Phước Hòa,Xã,79,Thành phố Hồ Chí Minh,75614
+25888,Phường Tân Uyên,Phường,79,Thành phố Hồ Chí Minh,75419
+25891,Phường Tân Khánh,Phường,79,Thành phố Hồ Chí Minh,75420
+25906,Xã Bắc Tân Uyên,Xã,79,Thành phố Hồ Chí Minh,75516
+25909,Xã Thường Tân,Xã,79,Thành phố Hồ Chí Minh,75515
+25912,Phường Vĩnh Tân,Phường,79,Thành phố Hồ Chí Minh,75409
+25915,Phường Bình Cơ,Phường,79,Thành phố Hồ Chí Minh,75418
+25920,Phường Tân Hiệp,Phường,79,Thành phố Hồ Chí Minh,75408
+25942,Phường Dĩ An,Phường,79,Thành phố Hồ Chí Minh,75306
+25945,Phường Tân Đông Hiệp,Phường,79,Thành phố Hồ Chí Minh,75311
+25951,Phường Đông Hòa,Phường,79,Thành phố Hồ Chí Minh,75308
+25966,Phường Lái Thiêu,Phường,79,Thành phố Hồ Chí Minh,75206
+25969,Phường Thuận Giao,Phường,79,Thành phố Hồ Chí Minh,75211
+25975,Phường An Phú,Phường,79,Thành phố Hồ Chí Minh,75209
+25978,Phường Thuận An,Phường,79,Thành phố Hồ Chí Minh,75216
+25987,Phường Bình Hòa,Phường,79,Thành phố Hồ Chí Minh,75208
+26506,Phường Vũng Tàu,Phường,79,Thành phố Hồ Chí Minh,78223
+26526,Phường Tam Thắng,Phường,79,Thành phố Hồ Chí Minh,78224
+26536,Phường Rạch Dừa,Phường,79,Thành phố Hồ Chí Minh,78219
+26542,Phường Phước Thắng,Phường,79,Thành phố Hồ Chí Minh,78225
+26545,Xã Long Sơn,Xã,79,Thành phố Hồ Chí Minh,78222
+26560,Phường Bà Rịa,Phường,79,Thành phố Hồ Chí Minh,78117
+26566,Phường Long Hương,Phường,79,Thành phố Hồ Chí Minh,78116
+26572,Phường Tam Long,Phường,79,Thành phố Hồ Chí Minh,78118
+26575,Xã Ngãi Giao,Xã,79,Thành phố Hồ Chí Minh,78606
+26584,Xã Xuân Sơn,Xã,79,Thành phố Hồ Chí Minh,78619
+26590,Xã Bình Giã,Xã,79,Thành phố Hồ Chí Minh,78607
+26596,Xã Châu Đức,Xã,79,Thành phố Hồ Chí Minh,78622
+26608,Xã Kim Long,Xã,79,Thành phố Hồ Chí Minh,78611
+26617,Xã Nghĩa Thành,Xã,79,Thành phố Hồ Chí Minh,78617
+26620,Xã Hồ Tràm,Xã,79,Thành phố Hồ Chí Minh,78519
+26632,Xã Xuyên Mộc,Xã,79,Thành phố Hồ Chí Minh,78518
+26638,Xã Bàu Lâm,Xã,79,Thành phố Hồ Chí Minh,78514
+26641,Xã Hòa Hội,Xã,79,Thành phố Hồ Chí Minh,78511
+26647,Xã Hòa Hiệp,Xã,79,Thành phố Hồ Chí Minh,78512
+26656,Xã Bình Châu,Xã,79,Thành phố Hồ Chí Minh,78510
+26659,Xã Long Điền,Xã,79,Thành phố Hồ Chí Minh,78406
+26662,Xã Long Hải,Xã,79,Thành phố Hồ Chí Minh,78412
+26680,Xã Đất Đỏ,Xã,79,Thành phố Hồ Chí Minh,78306
+26686,Xã Phước Hải,Xã,79,Thành phố Hồ Chí Minh,78313
+26704,Phường Phú Mỹ,Phường,79,Thành phố Hồ Chí Minh,78706
+26710,Phường Tân Hải,Phường,79,Thành phố Hồ Chí Minh,78714
+26713,Phường Tân Phước,Phường,79,Thành phố Hồ Chí Minh,78711
+26725,Phường Tân Thành,Phường,79,Thành phố Hồ Chí Minh,78716
+26728,Xã Châu Pha,Xã,79,Thành phố Hồ Chí Minh,78712
+26732,Đặc khu Côn Đảo,Đặc khu,79,Thành phố Hồ Chí Minh,78807
+26737,Phường Tân Định,Phường,79,Thành phố Hồ Chí Minh,71008
+26740,Phường Sài Gòn,Phường,79,Thành phố Hồ Chí Minh,71016
+26743,Phường Bến Thành,Phường,79,Thành phố Hồ Chí Minh,71009
+26758,Phường Cầu Ông Lãnh,Phường,79,Thành phố Hồ Chí Minh,71011
+26767,Phường An Phú Đông,Phường,79,Thành phố Hồ Chí Minh,71516
+26773,Phường Thới An,Phường,79,Thành phố Hồ Chí Minh,71513
+26782,Phường Tân Thới Hiệp,Phường,79,Thành phố Hồ Chí Minh,71511
+26785,Phường Trung Mỹ Tây,Phường,79,Thành phố Hồ Chí Minh,71507
+26791,Phường Đông Hưng Thuận,Phường,79,Thành phố Hồ Chí Minh,71508
+26800,Phường Linh Xuân,Phường,79,Thành phố Hồ Chí Minh,71309
+26803,Phường Tam Bình,Phường,79,Thành phố Hồ Chí Minh,71312
+26809,Phường Hiệp Bình,Phường,79,Thành phố Hồ Chí Minh,71318
+26824,Phường Thủ Đức,Phường,79,Thành phố Hồ Chí Minh,71319
+26833,Phường Long Bình,Phường,79,Thành phố Hồ Chí Minh,71217
+26842,Phường Tăng Nhơn Phú,Phường,79,Thành phố Hồ Chí Minh,71320
+26848,Phường Phước Long,Phường,79,Thành phố Hồ Chí Minh,71321
+26857,Phường Long Phước,Phường,79,Thành phố Hồ Chí Minh,71214
+26860,Phường Long Trường,Phường,79,Thành phố Hồ Chí Minh,71213
+26876,Phường An Nhơn,Phường,79,Thành phố Hồ Chí Minh,71424
+26878,Phường An Hội Đông,Phường,79,Thành phố Hồ Chí Minh,71425
+26882,Phường An Hội Tây,Phường,79,Thành phố Hồ Chí Minh,71427
+26884,Phường Gò Vấp,Phường,79,Thành phố Hồ Chí Minh,71422
+26890,Phường Hạnh Thông,Phường,79,Thành phố Hồ Chí Minh,71423
+26898,Phường Thông Tây Hội,Phường,79,Thành phố Hồ Chí Minh,71426
+26905,Phường Bình Lợi Trung,Phường,79,Thành phố Hồ Chí Minh,72329
+26911,Phường Bình Quới,Phường,79,Thành phố Hồ Chí Minh,72328
+26929,Phường Bình Thạnh,Phường,79,Thành phố Hồ Chí Minh,72326
+26944,Phường Gia Định,Phường,79,Thành phố Hồ Chí Minh,72330
+26956,Phường Thạnh Mỹ Tây,Phường,79,Thành phố Hồ Chí Minh,72331
+26968,Phường Tân Sơn Nhất,Phường,79,Thành phố Hồ Chí Minh,72121
+26977,Phường Tân Sơn Hòa,Phường,79,Thành phố Hồ Chí Minh,72122
+26983,Phường Bảy Hiền,Phường,79,Thành phố Hồ Chí Minh,72124
+26995,Phường Tân Hòa,Phường,79,Thành phố Hồ Chí Minh,72125
+27004,Phường Tân Bình,Phường,79,Thành phố Hồ Chí Minh,72123
+27007,Phường Tân Sơn,Phường,79,Thành phố Hồ Chí Minh,72126
+27013,Phường Tây Thạnh,Phường,79,Thành phố Hồ Chí Minh,72009
+27019,Phường Tân Sơn Nhì,Phường,79,Thành phố Hồ Chí Minh,72008
+27022,Phường Phú Thọ Hòa,Phường,79,Thành phố Hồ Chí Minh,72012
+27028,Phường Phú Thạnh,Phường,79,Thành phố Hồ Chí Minh,72013
+27031,Phường Tân Phú,Phường,79,Thành phố Hồ Chí Minh,72017
+27043,Phường Đức Nhuận,Phường,79,Thành phố Hồ Chí Minh,72223
+27058,Phường Cầu Kiệu,Phường,79,Thành phố Hồ Chí Minh,72222
+27073,Phường Phú Nhuận,Phường,79,Thành phố Hồ Chí Minh,72221
+27094,Phường An Khánh,Phường,79,Thành phố Hồ Chí Minh,71108
+27097,Phường Bình Trưng,Phường,79,Thành phố Hồ Chí Minh,71322
+27112,Phường Cát Lái,Phường,79,Thành phố Hồ Chí Minh,71115
+27139,Phường Xuân Hòa,Phường,79,Thành phố Hồ Chí Minh,72421
+27142,Phường Nhiêu Lộc,Phường,79,Thành phố Hồ Chí Minh,72422
+27154,Phường Bàn Cờ,Phường,79,Thành phố Hồ Chí Minh,72420
+27163,Phường Hòa Hưng,Phường,79,Thành phố Hồ Chí Minh,72523
+27169,Phường Diên Hồng,Phường,79,Thành phố Hồ Chí Minh,72521
+27190,Phường Vườn Lài,Phường,79,Thành phố Hồ Chí Minh,72522
+27211,Phường Hòa Bình,Phường,79,Thành phố Hồ Chí Minh,72623
+27226,Phường Phú Thọ,Phường,79,Thành phố Hồ Chí Minh,72625
+27232,Phường Bình Thới,Phường,79,Thành phố Hồ Chí Minh,72622
+27238,Phường Minh Phụng,Phường,79,Thành phố Hồ Chí Minh,72624
+27259,Phường Xóm Chiếu,Phường,79,Thành phố Hồ Chí Minh,72823
+27265,Phường Khánh Hội,Phường,79,Thành phố Hồ Chí Minh,72822
+27286,Phường Vĩnh Hội,Phường,79,Thành phố Hồ Chí Minh,72821
+27301,Phường Chợ Quán,Phường,79,Thành phố Hồ Chí Minh,72722
+27316,Phường An Đông,Phường,79,Thành phố Hồ Chí Minh,72721
+27343,Phường Chợ Lớn,Phường,79,Thành phố Hồ Chí Minh,72723
+27349,Phường Phú Lâm,Phường,79,Thành phố Hồ Chí Minh,73123
+27364,Phường Bình Phú,Phường,79,Thành phố Hồ Chí Minh,73122
+27367,Phường Bình Tây,Phường,79,Thành phố Hồ Chí Minh,73121
+27373,Phường Bình Tiên,Phường,79,Thành phố Hồ Chí Minh,73120
+27418,Phường Chánh Hưng,Phường,79,Thành phố Hồ Chí Minh,73023
+27424,Phường Bình Đông,Phường,79,Thành phố Hồ Chí Minh,73024
+27427,Phường Phú Định,Phường,79,Thành phố Hồ Chí Minh,73022
+27439,Phường Bình Hưng Hòa,Phường,79,Thành phố Hồ Chí Minh,71913
+27442,Phường Bình Tân,Phường,79,Thành phố Hồ Chí Minh,71916
+27448,Phường Bình Trị Đông,Phường,79,Thành phố Hồ Chí Minh,71910
+27457,Phường Tân Tạo,Phường,79,Thành phố Hồ Chí Minh,71915
+27460,Phường An Lạc,Phường,79,Thành phố Hồ Chí Minh,71906
+27475,Phường Tân Hưng,Phường,79,Thành phố Hồ Chí Minh,72912
+27478,Phường Tân Thuận,Phường,79,Thành phố Hồ Chí Minh,72917
+27484,Phường Phú Thuận,Phường,79,Thành phố Hồ Chí Minh,72907
+27487,Phường Tân Mỹ,Phường,79,Thành phố Hồ Chí Minh,72916
+27496,Xã Tân An Hội,Xã,79,Thành phố Hồ Chí Minh,71607
+27508,Xã An Nhơn Tây,Xã,79,Thành phố Hồ Chí Minh,71619
+27511,Xã Nhuận Đức,Xã,79,Thành phố Hồ Chí Minh,71618
+27526,Xã Thái Mỹ,Xã,79,Thành phố Hồ Chí Minh,71625
+27541,Xã Phú Hòa Đông,Xã,79,Thành phố Hồ Chí Minh,71616
+27544,Xã Bình Mỹ,Xã,79,Thành phố Hồ Chí Minh,71611
+27553,Xã Củ Chi,Xã,79,Thành phố Hồ Chí Minh,71627
+27559,Xã Hóc Môn,Xã,79,Thành phố Hồ Chí Minh,71706
+27568,Xã Đông Thạnh,Xã,79,Thành phố Hồ Chí Minh,71708
+27577,Xã Xuân Thới Sơn,Xã,79,Thành phố Hồ Chí Minh,71712
+27592,Xã Bà Điểm,Xã,79,Thành phố Hồ Chí Minh,71714
+27595,Xã Tân Nhựt,Xã,79,Thành phố Hồ Chí Minh,71816
+27601,Xã Vĩnh Lộc,Xã,79,Thành phố Hồ Chí Minh,71823
+27604,Xã Tân Vĩnh Lộc,Xã,79,Thành phố Hồ Chí Minh,71822
+27610,Xã Bình Lợi,Xã,79,Thành phố Hồ Chí Minh,71818
+27619,Xã Bình Hưng,Xã,79,Thành phố Hồ Chí Minh,71813
+27628,Xã Hưng Long,Xã,79,Thành phố Hồ Chí Minh,71809
+27637,Xã Bình Chánh,Xã,79,Thành phố Hồ Chí Minh,71814
+27655,Xã Nhà Bè,Xã,79,Thành phố Hồ Chí Minh,73206
+27658,Xã Hiệp Phước,Xã,79,Thành phố Hồ Chí Minh,73212
+27664,Xã Cần Giờ,Xã,79,Thành phố Hồ Chí Minh,72018
+27667,Xã Bình Khánh,Xã,79,Thành phố Hồ Chí Minh,73310
+27673,Xã An Thới Đông,Xã,79,Thành phố Hồ Chí Minh,73311
+27676,Xã Thạnh An,Xã,79,Thành phố Hồ Chí Minh,73308
+25459,Phường Tân Ninh,Phường,80,Tỉnh Tây Ninh,80116
+25480,Phường Bình Minh,Phường,80,Tỉnh Tây Ninh,80115
+25486,Xã Tân Biên,Xã,80,Tỉnh Tây Ninh,80406
+25489,Xã Tân Lập,Xã,80,Tỉnh Tây Ninh,80409
+25498,Xã Thạnh Bình,Xã,80,Tỉnh Tây Ninh,80407
+25510,Xã Trà Vong,Xã,80,Tỉnh Tây Ninh,80415
+25516,Xã Tân Châu,Xã,80,Tỉnh Tây Ninh,80306
+25522,Xã Tân Đông,Xã,80,Tỉnh Tây Ninh,80311
+25525,Xã Tân Hội,Xã,80,Tỉnh Tây Ninh,80313
+25531,Xã Tân Hòa,Xã,80,Tỉnh Tây Ninh,80309
+25534,Xã Tân Thành,Xã,80,Tỉnh Tây Ninh,80308
+25549,Xã Tân Phú,Xã,80,Tỉnh Tây Ninh,80316
+25552,Xã Dương Minh Châu,Xã,80,Tỉnh Tây Ninh,80206
+25567,Phường Ninh Thạnh,Phường,80,Tỉnh Tây Ninh,80111
+25573,Xã Cầu Khởi,Xã,80,Tỉnh Tây Ninh,80210
+25579,Xã Lộc Ninh,Xã,80,Tỉnh Tây Ninh,80212
+25585,Xã Châu Thành,Xã,80,Tỉnh Tây Ninh,80506
+25588,Xã Hảo Đước,Xã,80,Tỉnh Tây Ninh,80509
+25591,Xã Phước Vinh,Xã,80,Tỉnh Tây Ninh,80511
+25606,Xã Hòa Hội,Xã,80,Tỉnh Tây Ninh,80514
+25621,Xã Ninh Điền,Xã,80,Tỉnh Tây Ninh,80517
+25630,Phường Long Hoa,Phường,80,Tỉnh Tây Ninh,80606
+25633,Phường Thanh Điền,Phường,80,Tỉnh Tây Ninh,80615
+25645,Phường Hòa Thành,Phường,80,Tỉnh Tây Ninh,80614
+25654,Phường Gò Dầu,Phường,80,Tỉnh Tây Ninh,80706
+25657,Xã Thạnh Đức,Xã,80,Tỉnh Tây Ninh,80712
+25663,Xã Phước Thạnh,Xã,80,Tỉnh Tây Ninh,80708
+25666,Xã Truông Mít,Xã,80,Tỉnh Tây Ninh,80211
+25672,Phường Gia Lộc,Phường,80,Tỉnh Tây Ninh,80907
+25681,Xã Bến Cầu,Xã,80,Tỉnh Tây Ninh,80806
+25684,Xã Long Chữ,Xã,80,Tỉnh Tây Ninh,80808
+25702,Xã Long Thuận,Xã,80,Tỉnh Tây Ninh,80812
+25708,Phường Trảng Bàng,Phường,80,Tỉnh Tây Ninh,80906
+25711,Xã Hưng Thuận,Xã,80,Tỉnh Tây Ninh,80909
+25729,Xã Phước Chỉ,Xã,80,Tỉnh Tây Ninh,80914
+25732,Phường An Tịnh,Phường,80,Tỉnh Tây Ninh,80916
+27694,Phường Long An,Phường,80,Tỉnh Tây Ninh,82120
+27712,Phường Tân An,Phường,80,Tỉnh Tây Ninh,82121
+27715,Phường Khánh Hậu,Phường,80,Tỉnh Tây Ninh,82113
+27721,Xã Tân Hưng,Xã,80,Tỉnh Tây Ninh,83306
+27727,Xã Hưng Điền,Xã,80,Tỉnh Tây Ninh,83311
+27736,Xã Vĩnh Thạnh,Xã,80,Tỉnh Tây Ninh,83318
+27748,Xã Vĩnh Châu,Xã,80,Tỉnh Tây Ninh,83319
+27757,Xã Vĩnh Hưng,Xã,80,Tỉnh Tây Ninh,83206
+27763,Xã Khánh Hưng,Xã,80,Tỉnh Tây Ninh,83210
+27775,Xã Tuyên Bình,Xã,80,Tỉnh Tây Ninh,83215
+27787,Phường Kiến Tường,Phường,80,Tỉnh Tây Ninh,83014
+27793,Xã Bình Hiệp,Xã,80,Tỉnh Tây Ninh,83009
+27811,Xã Bình Hòa,Xã,80,Tỉnh Tây Ninh,83113
+27817,Xã Tuyên Thạnh,Xã,80,Tỉnh Tây Ninh,83012
+27823,Xã Mộc Hóa,Xã,80,Tỉnh Tây Ninh,83114
+27826,Xã Tân Thạnh,Xã,80,Tỉnh Tây Ninh,83406
+27838,Xã Nhơn Hòa Lập,Xã,80,Tỉnh Tây Ninh,83410
+27841,Xã Hậu Thạnh,Xã,80,Tỉnh Tây Ninh,83419
+27856,Xã Nhơn Ninh,Xã,80,Tỉnh Tây Ninh,83416
+27865,Xã Thạnh Hóa,Xã,80,Tỉnh Tây Ninh,82906
+27868,Xã Bình Thành,Xã,80,Tỉnh Tây Ninh,82917
+27877,Xã Thạnh Phước,Xã,80,Tỉnh Tây Ninh,82911
+27889,Xã Tân Tây,Xã,80,Tỉnh Tây Ninh,82915
+27898,Xã Đông Thành,Xã,80,Tỉnh Tây Ninh,82806
+27907,Xã Mỹ Quý,Xã,80,Tỉnh Tây Ninh,82817
+27925,Xã Đức Huệ,Xã,80,Tỉnh Tây Ninh,82818
+27931,Xã Hậu Nghĩa,Xã,80,Tỉnh Tây Ninh,82706
+27937,Xã Đức Hòa,Xã,80,Tỉnh Tây Ninh,82722
+27943,Xã An Ninh,Xã,80,Tỉnh Tây Ninh,82726
+27952,Xã Hiệp Hòa,Xã,80,Tỉnh Tây Ninh,82713
+27964,Xã Đức Lập,Xã,80,Tỉnh Tây Ninh,82728
+27976,Xã Mỹ Hạnh,Xã,80,Tỉnh Tây Ninh,82729
+27979,Xã Hòa Khánh,Xã,80,Tỉnh Tây Ninh,82727
+27991,Xã Bến Lức,Xã,80,Tỉnh Tây Ninh,82606
+27994,Xã Thạnh Lợi,Xã,80,Tỉnh Tây Ninh,82612
+28003,Xã Lương Hòa,Xã,80,Tỉnh Tây Ninh,82614
+28015,Xã Bình Đức,Xã,80,Tỉnh Tây Ninh,82615
+28018,Xã Mỹ Yên,Xã,80,Tỉnh Tây Ninh,82607
+28036,Xã Thủ Thừa,Xã,80,Tỉnh Tây Ninh,83506
+28051,Xã Mỹ Thạnh,Xã,80,Tỉnh Tây Ninh,83513
+28066,Xã Mỹ An,Xã,80,Tỉnh Tây Ninh,83514
+28072,Xã Tân Long,Xã,80,Tỉnh Tây Ninh,83508
+28075,Xã Tân Trụ,Xã,80,Tỉnh Tây Ninh,82306
+28087,Xã Nhựt Tảo,Xã,80,Tỉnh Tây Ninh,82318
+28093,Xã Vàm Cỏ,Xã,80,Tỉnh Tây Ninh,82317
+28108,Xã Cần Đước,Xã,80,Tỉnh Tây Ninh,82406
+28114,Xã Rạch Kiến,Xã,80,Tỉnh Tây Ninh,82423
+28126,Xã Long Cang,Xã,80,Tỉnh Tây Ninh,82420
+28132,Xã Mỹ Lệ,Xã,80,Tỉnh Tây Ninh,82408
+28138,Xã Tân Lân,Xã,80,Tỉnh Tây Ninh,82407
+28144,Xã Long Hựu,Xã,80,Tỉnh Tây Ninh,82424
+28159,Xã Cần Giuộc,Xã,80,Tỉnh Tây Ninh,82506
+28165,Xã Phước Lý,Xã,80,Tỉnh Tây Ninh,82511
+28177,Xã Mỹ Lộc,Xã,80,Tỉnh Tây Ninh,82509
+28201,Xã Phước Vĩnh Tây,Xã,80,Tỉnh Tây Ninh,82518
+28207,Xã Tân Tập,Xã,80,Tỉnh Tây Ninh,82522
+28210,Xã Tầm Vu,Xã,80,Tỉnh Tây Ninh,82206
+28222,Xã Vĩnh Công,Xã,80,Tỉnh Tây Ninh,82214
+28225,Xã Thuận Mỹ,Xã,80,Tỉnh Tây Ninh,82210
+28243,Xã An Lục Long,Xã,80,Tỉnh Tây Ninh,82218
+28249,Phường Đạo Thạnh,Phường,82,Tỉnh Đồng Tháp,84113
+28261,Phường Mỹ Tho,Phường,82,Tỉnh Đồng Tháp,84123
+28270,Phường Thới Sơn,Phường,82,Tỉnh Đồng Tháp,84122
+28273,Phường Mỹ Phong,Phường,82,Tỉnh Đồng Tháp,84112
+28285,Phường Trung An,Phường,82,Tỉnh Đồng Tháp,84118
+28297,Phường Long Thuận,Phường,82,Tỉnh Đồng Tháp,84308
+28306,Phường Gò Công,Phường,82,Tỉnh Đồng Tháp,84318
+28315,Phường Bình Xuân,Phường,82,Tỉnh Đồng Tháp,84312
+28321,Xã Tân Phước 1,Xã,82,Tỉnh Đồng Tháp,84719
+28327,Xã Tân Phước 2,Xã,82,Tỉnh Đồng Tháp,84720
+28336,Xã Hưng Thạnh,Xã,82,Tỉnh Đồng Tháp,84712
+28345,Xã Tân Phước 3,Xã,82,Tỉnh Đồng Tháp,84721
+28360,Xã Cái Bè,Xã,82,Tỉnh Đồng Tháp,84906
+28366,Xã Hậu Mỹ,Xã,82,Tỉnh Đồng Tháp,84934
+28378,Xã Mỹ Thiện,Xã,82,Tỉnh Đồng Tháp,84933
+28393,Xã Hội Cư,Xã,82,Tỉnh Đồng Tháp,84935
+28405,Xã Mỹ Đức Tây,Xã,82,Tỉnh Đồng Tháp,84921
+28414,Xã Mỹ Lợi,Xã,82,Tỉnh Đồng Tháp,84932
+28426,Xã Thanh Hưng,Xã,82,Tỉnh Đồng Tháp,84931
+28429,Xã An Hữu,Xã,82,Tỉnh Đồng Tháp,84927
+28435,Phường Mỹ Phước Tây,Phường,82,Tỉnh Đồng Tháp,84864
+28436,Phường Thanh Hòa,Phường,82,Tỉnh Đồng Tháp,84867
+28439,Phường Cai Lậy,Phường,82,Tỉnh Đồng Tháp,84872
+28444,Xã Thạnh Phú,Xã,82,Tỉnh Đồng Tháp,84823
+28456,Xã Mỹ Thành,Xã,82,Tỉnh Đồng Tháp,84822
+28468,Xã Tân Phú,Xã,82,Tỉnh Đồng Tháp,84861
+28471,Xã Bình Phú,Xã,82,Tỉnh Đồng Tháp,84806
+28477,Phường Nhị Quý,Phường,82,Tỉnh Đồng Tháp,84871
+28501,Xã Hiệp Đức,Xã,82,Tỉnh Đồng Tháp,84816
+28504,Xã Long Tiên,Xã,82,Tỉnh Đồng Tháp,84815
+28516,Xã Ngũ Hiệp,Xã,82,Tỉnh Đồng Tháp,84821
+28519,Xã Châu Thành,Xã,82,Tỉnh Đồng Tháp,84629
+28525,Xã Tân Hương,Xã,82,Tỉnh Đồng Tháp,84608
+28537,Xã Long Hưng,Xã,82,Tỉnh Đồng Tháp,84621
+28543,Xã Long Định,Xã,82,Tỉnh Đồng Tháp,84614
+28564,Xã Bình Trưng,Xã,82,Tỉnh Đồng Tháp,84619
+28576,Xã Vĩnh Kim,Xã,82,Tỉnh Đồng Tháp,84625
+28582,Xã Kim Sơn,Xã,82,Tỉnh Đồng Tháp,84627
+28594,Xã Chợ Gạo,Xã,82,Tỉnh Đồng Tháp,84506
+28603,Xã Mỹ Tịnh An,Xã,82,Tỉnh Đồng Tháp,84520
+28615,Xã Lương Hòa Lạc,Xã,82,Tỉnh Đồng Tháp,84523
+28627,Xã Tân Thuận Bình,Xã,82,Tỉnh Đồng Tháp,84510
+28633,Xã An Thạnh Thủy,Xã,82,Tỉnh Đồng Tháp,84514
+28648,Xã Bình Ninh,Xã,82,Tỉnh Đồng Tháp,84515
+28651,Xã Vĩnh Bình,Xã,82,Tỉnh Đồng Tháp,84406
+28660,Xã Đồng Sơn,Xã,82,Tỉnh Đồng Tháp,84411
+28663,Xã Phú Thành,Xã,82,Tỉnh Đồng Tháp,84419
+28678,Xã Vĩnh Hựu,Xã,82,Tỉnh Đồng Tháp,84415
+28687,Xã Long Bình,Xã,82,Tỉnh Đồng Tháp,84417
+28693,Xã Tân Thới,Xã,82,Tỉnh Đồng Tháp,84210
+28696,Xã Tân Phú Đông,Xã,82,Tỉnh Đồng Tháp,84212
+28702,Xã Tân Hòa,Xã,82,Tỉnh Đồng Tháp,84356
+28720,Xã Gia Thuận,Xã,82,Tỉnh Đồng Tháp,84362
+28723,Xã Tân Đông,Xã,82,Tỉnh Đồng Tháp,84365
+28729,Phường Sơn Qui,Phường,82,Tỉnh Đồng Tháp,84319
+28738,Xã Tân Điền,Xã,82,Tỉnh Đồng Tháp,84359
+28747,Xã Gò Công Đông,Xã,82,Tỉnh Đồng Tháp,84369
+29869,Phường Cao Lãnh,Phường,82,Tỉnh Đồng Tháp,81121
+29884,Phường Mỹ Ngãi,Phường,82,Tỉnh Đồng Tháp,81110
+29888,Phường Mỹ Trà,Phường,82,Tỉnh Đồng Tháp,81108
+29905,Phường Sa Đéc,Phường,82,Tỉnh Đồng Tháp,81815
+29926,Xã Tân Hồng,Xã,82,Tỉnh Đồng Tháp,81415
+29929,Xã Tân Hộ Cơ,Xã,82,Tỉnh Đồng Tháp,81410
+29938,Xã Tân Thành,Xã,82,Tỉnh Đồng Tháp,81416
+29944,Xã An Phước,Xã,82,Tỉnh Đồng Tháp,81413
+29954,Phường An Bình,Phường,82,Tỉnh Đồng Tháp,81513
+29955,Phường Hồng Ngự,Phường,82,Tỉnh Đồng Tháp,81514
+29971,Xã Thường Phước,Xã,82,Tỉnh Đồng Tháp,81567
+29978,Phường Thường Lạc,Phường,82,Tỉnh Đồng Tháp,81561
+29983,Xã Long Khánh,Xã,82,Tỉnh Đồng Tháp,81568
+29992,Xã Long Phú Thuận,Xã,82,Tỉnh Đồng Tháp,81569
+30001,Xã Tràm Chim,Xã,82,Tỉnh Đồng Tháp,81306
+30010,Xã Tam Nông,Xã,82,Tỉnh Đồng Tháp,81318
+30019,Xã An Hòa,Xã,82,Tỉnh Đồng Tháp,81312
+30025,Xã Phú Cường,Xã,82,Tỉnh Đồng Tháp,81307
+30028,Xã An Long,Xã,82,Tỉnh Đồng Tháp,81313
+30034,Xã Phú Thọ,Xã,82,Tỉnh Đồng Tháp,81316
+30037,Xã Tháp Mười,Xã,82,Tỉnh Đồng Tháp,81219
+30043,Xã Phương Thịnh,Xã,82,Tỉnh Đồng Tháp,81161
+30046,Xã Trường Xuân,Xã,82,Tỉnh Đồng Tháp,81209
+30055,Xã Mỹ Quí,Xã,82,Tỉnh Đồng Tháp,81212
+30061,Xã Đốc Binh Kiều,Xã,82,Tỉnh Đồng Tháp,81217
+30073,Xã Thanh Mỹ,Xã,82,Tỉnh Đồng Tháp,81215
+30076,Xã Mỹ Thọ,Xã,82,Tỉnh Đồng Tháp,81157
+30085,Xã Ba Sao,Xã,82,Tỉnh Đồng Tháp,81160
+30088,Xã Phong Mỹ,Xã,82,Tỉnh Đồng Tháp,81163
+30112,Xã Mỹ Hiệp,Xã,82,Tỉnh Đồng Tháp,81172
+30118,Xã Bình Hàng Trung,Xã,82,Tỉnh Đồng Tháp,81169
+30130,Xã Thanh Bình,Xã,82,Tỉnh Đồng Tháp,81606
+30154,Xã Tân Long,Xã,82,Tỉnh Đồng Tháp,81616
+30157,Xã Tân Thạnh,Xã,82,Tỉnh Đồng Tháp,81617
+30163,Xã Bình Thành,Xã,82,Tỉnh Đồng Tháp,81607
+30169,Xã Lấp Vò,Xã,82,Tỉnh Đồng Tháp,81706
+30178,Xã Mỹ An Hưng,Xã,82,Tỉnh Đồng Tháp,81719
+30184,Xã Tân Khánh Trung,Xã,82,Tỉnh Đồng Tháp,81718
+30208,Xã Hòa Long,Xã,82,Tỉnh Đồng Tháp,81763
+30214,Xã Tân Dương,Xã,82,Tỉnh Đồng Tháp,81758
+30226,Xã Lai Vung,Xã,82,Tỉnh Đồng Tháp,81768
+30235,Xã Phong Hòa,Xã,82,Tỉnh Đồng Tháp,81767
+30244,Xã Phú Hựu,Xã,82,Tỉnh Đồng Tháp,81914
+30253,Xã Tân Nhuận Đông,Xã,82,Tỉnh Đồng Tháp,81909
+30259,Xã Tân Phú Trung,Xã,82,Tỉnh Đồng Tháp,81911
+28756,Phường Phú Khương,Phường,86,Tỉnh Vĩnh Long,86111
+28777,Phường An Hội,Phường,86,Tỉnh Vĩnh Long,86106
+28783,Phường Sơn Đông,Phường,86,Tỉnh Vĩnh Long,86113
+28789,Phường Bến Tre,Phường,86,Tỉnh Vĩnh Long,86123
+28807,Xã Giao Long,Xã,86,Tỉnh Vĩnh Long,86213
+28810,Xã Phú Túc,Xã,86,Tỉnh Vĩnh Long,86222
+28840,Xã Tân Phú,Xã,86,Tỉnh Vĩnh Long,86227
+28858,Phường Phú Tân,Phường,86,Tỉnh Vĩnh Long,86112
+28861,Xã Tiên Thủy,Xã,86,Tỉnh Vĩnh Long,86225
+28870,Xã Chợ Lách,Xã,86,Tỉnh Vĩnh Long,86306
+28879,Xã Phú Phụng,Xã,86,Tỉnh Vĩnh Long,86314
+28894,Xã Vĩnh Thành,Xã,86,Tỉnh Vĩnh Long,86311
+28901,Xã Hưng Khánh Trung,Xã,86,Tỉnh Vĩnh Long,86317
+28903,Xã Mỏ Cày,Xã,86,Tỉnh Vĩnh Long,86506
+28915,Xã Phước Mỹ Trung,Xã,86,Tỉnh Vĩnh Long,86406
+28921,Xã Tân Thành Bình,Xã,86,Tỉnh Vĩnh Long,86409
+28945,Xã Đồng Khởi,Xã,86,Tỉnh Vĩnh Long,86523
+28948,Xã Nhuận Phú Tân,Xã,86,Tỉnh Vĩnh Long,86415
+28957,Xã An Định,Xã,86,Tỉnh Vĩnh Long,86514
+28969,Xã Thành Thới,Xã,86,Tỉnh Vĩnh Long,86524
+28981,Xã Hương Mỹ,Xã,86,Tỉnh Vĩnh Long,86522
+28984,Xã Giồng Trôm,Xã,86,Tỉnh Vĩnh Long,86606
+28987,Xã Lương Hòa,Xã,86,Tỉnh Vĩnh Long,86613
+28993,Xã Lương Phú,Xã,86,Tỉnh Vĩnh Long,86615
+28996,Xã Châu Hòa,Xã,86,Tỉnh Vĩnh Long,86609
+29020,Xã Phước Long,Xã,86,Tỉnh Vĩnh Long,86619
+29029,Xã Tân Hào,Xã,86,Tỉnh Vĩnh Long,86623
+29044,Xã Hưng Nhượng,Xã,86,Tỉnh Vĩnh Long,86626
+29050,Xã Bình Đại,Xã,86,Tỉnh Vĩnh Long,86706
+29062,Xã Phú Thuận,Xã,86,Tỉnh Vĩnh Long,86718
+29077,Xã Lộc Thuận,Xã,86,Tỉnh Vĩnh Long,86713
+29083,Xã Châu Hưng,Xã,86,Tỉnh Vĩnh Long,86719
+29089,Xã Thạnh Trị,Xã,86,Tỉnh Vĩnh Long,86710
+29104,Xã Thạnh Phước,Xã,86,Tỉnh Vĩnh Long,86723
+29107,Xã Thới Thuận,Xã,86,Tỉnh Vĩnh Long,86725
+29110,Xã Ba Tri,Xã,86,Tỉnh Vĩnh Long,86806
+29122,Xã Mỹ Chánh Hòa,Xã,86,Tỉnh Vĩnh Long,86830
+29125,Xã Bảo Thạnh,Xã,86,Tỉnh Vĩnh Long,86809
+29137,Xã Tân Xuân,Xã,86,Tỉnh Vĩnh Long,86811
+29143,Xã An Ngãi Trung,Xã,86,Tỉnh Vĩnh Long,86819
+29158,Xã An Hiệp,Xã,86,Tỉnh Vĩnh Long,86823
+29167,Xã Tân Thủy,Xã,86,Tỉnh Vĩnh Long,86828
+29182,Xã Thạnh Phú,Xã,86,Tỉnh Vĩnh Long,86906
+29191,Xã Quới Điền,Xã,86,Tỉnh Vĩnh Long,86910
+29194,Xã Đại Điền,Xã,86,Tỉnh Vĩnh Long,86912
+29221,Xã Thạnh Hải,Xã,86,Tỉnh Vĩnh Long,86921
+29224,Xã An Qui,Xã,86,Tỉnh Vĩnh Long,86923
+29227,Xã Thạnh Phong,Xã,86,Tỉnh Vĩnh Long,86920
+29242,Phường Trà Vinh,Phường,86,Tỉnh Vĩnh Long,87116
+29254,Phường Nguyệt Hoá,Phường,86,Tỉnh Vĩnh Long,87117
+29263,Phường Long Đức,Phường,86,Tỉnh Vĩnh Long,87115
+29266,Xã Càng Long,Xã,86,Tỉnh Vĩnh Long,87206
+29275,Xã An Trường,Xã,86,Tỉnh Vĩnh Long,87213
+29278,Xã Tân An,Xã,86,Tỉnh Vĩnh Long,87215
+29287,Xã Bình Phú,Xã,86,Tỉnh Vĩnh Long,87219
+29302,Xã Nhị Long,Xã,86,Tỉnh Vĩnh Long,87207
+29308,Xã Cầu Kè,Xã,86,Tỉnh Vĩnh Long,87306
+29317,Xã An Phú Tân,Xã,86,Tỉnh Vĩnh Long,87311
+29329,Xã Phong Thạnh,Xã,86,Tỉnh Vĩnh Long,87314
+29335,Xã Tam Ngãi,Xã,86,Tỉnh Vĩnh Long,87310
+29341,Xã Tiểu Cần,Xã,86,Tỉnh Vĩnh Long,87406
+29362,Xã Hùng Hoà,Xã,86,Tỉnh Vĩnh Long,87414
+29365,Xã Tập Ngãi,Xã,86,Tỉnh Vĩnh Long,87407
+29371,Xã Tân Hoà,Xã,86,Tỉnh Vĩnh Long,87413
+29374,Xã Châu Thành,Xã,86,Tỉnh Vĩnh Long,87906
+29386,Xã Song Lộc,Xã,86,Tỉnh Vĩnh Long,87915
+29398,Phường Hoà Thuận,Phường,86,Tỉnh Vĩnh Long,87118
+29407,Xã Hưng Mỹ,Xã,86,Tỉnh Vĩnh Long,87908
+29410,Xã Hòa Minh,Xã,86,Tỉnh Vĩnh Long,87918
+29413,Xã Long Hòa,Xã,86,Tỉnh Vĩnh Long,87919
+29416,Xã Cầu Ngang,Xã,86,Tỉnh Vĩnh Long,87806
+29419,Xã Mỹ Long,Xã,86,Tỉnh Vĩnh Long,87807
+29431,Xã Vinh Kim,Xã,86,Tỉnh Vĩnh Long,87809
+29446,Xã Nhị Trường,Xã,86,Tỉnh Vĩnh Long,87815
+29455,Xã Hiệp Mỹ,Xã,86,Tỉnh Vĩnh Long,87821
+29461,Xã Trà Cú,Xã,86,Tỉnh Vĩnh Long,87506
+29467,Xã Tập Sơn,Xã,86,Tỉnh Vĩnh Long,87511
+29476,Xã Lưu Nghiệp Anh,Xã,86,Tỉnh Vĩnh Long,87514
+29489,Xã Hàm Giang,Xã,86,Tỉnh Vĩnh Long,87521
+29491,Xã Đại An,Xã,86,Tỉnh Vĩnh Long,87520
+29497,Xã Đôn Châu,Xã,86,Tỉnh Vĩnh Long,87708
+29506,Xã Long Hiệp,Xã,86,Tỉnh Vĩnh Long,87508
+29512,Phường Duyên Hải,Phường,86,Tỉnh Vĩnh Long,87613
+29513,Xã Long Thành,Xã,86,Tỉnh Vĩnh Long,87706
+29516,Phường Trường Long Hoà,Phường,86,Tỉnh Vĩnh Long,87612
+29518,Xã Long Hữu,Xã,86,Tỉnh Vĩnh Long,87609
+29530,Xã Ngũ Lạc,Xã,86,Tỉnh Vĩnh Long,87710
+29533,Xã Long Vĩnh,Xã,86,Tỉnh Vĩnh Long,87711
+29536,Xã Đông Hải,Xã,86,Tỉnh Vĩnh Long,87712
+29551,Phường Long Châu,Phường,86,Tỉnh Vĩnh Long,85118
+29557,Phường Phước Hậu,Phường,86,Tỉnh Vĩnh Long,85119
+29566,Phường Tân Ngãi,Phường,86,Tỉnh Vĩnh Long,85114
+29584,Xã An Bình,Xã,86,Tỉnh Vĩnh Long,85211
+29590,Phường Thanh Đức,Phường,86,Tỉnh Vĩnh Long,85117
+29593,Phường Tân Hạnh,Phường,86,Tỉnh Vĩnh Long,85120
+29602,Xã Long Hồ,Xã,86,Tỉnh Vĩnh Long,85206
+29611,Xã Phú Quới,Xã,86,Tỉnh Vĩnh Long,85216
+29623,Xã Nhơn Phú,Xã,86,Tỉnh Vĩnh Long,85813
+29638,Xã Bình Phước,Xã,86,Tỉnh Vĩnh Long,85815
+29641,Xã Cái Nhum,Xã,86,Tỉnh Vĩnh Long,85806
+29653,Xã Tân Long Hội,Xã,86,Tỉnh Vĩnh Long,85818
+29659,Xã Trung Thành,Xã,86,Tỉnh Vĩnh Long,85714
+29668,Xã Quới An,Xã,86,Tỉnh Vĩnh Long,85708
+29677,Xã Quới Thiện,Xã,86,Tỉnh Vĩnh Long,85722
+29683,Xã Trung Hiệp,Xã,86,Tỉnh Vĩnh Long,85712
+29698,Xã Trung Ngãi,Xã,86,Tỉnh Vĩnh Long,85719
+29701,Xã Hiếu Phụng,Xã,86,Tỉnh Vĩnh Long,85716
+29713,Xã Hiếu Thành,Xã,86,Tỉnh Vĩnh Long,85724
+29719,Xã Tam Bình,Xã,86,Tỉnh Vĩnh Long,85306
+29728,Xã Cái Ngang,Xã,86,Tỉnh Vĩnh Long,85323
+29734,Xã Hòa Hiệp,Xã,86,Tỉnh Vĩnh Long,85308
+29740,Xã Song Phú,Xã,86,Tỉnh Vĩnh Long,85314
+29767,Xã Ngãi Tứ,Xã,86,Tỉnh Vĩnh Long,85321
+29770,Phường Cái Vồn,Phường,86,Tỉnh Vĩnh Long,85506
+29771,Phường Bình Minh,Phường,86,Tỉnh Vĩnh Long,85514
+29785,Xã Tân Lược,Xã,86,Tỉnh Vĩnh Long,85414
+29788,Xã Mỹ Thuận,Xã,86,Tỉnh Vĩnh Long,85408
+29800,Xã Tân Quới,Xã,86,Tỉnh Vĩnh Long,85406
+29812,Phường Đông Thành,Phường,86,Tỉnh Vĩnh Long,85513
+29821,Xã Trà Ôn,Xã,86,Tỉnh Vĩnh Long,85606
+29830,Xã Hòa Bình,Xã,86,Tỉnh Vĩnh Long,85615
+29836,Xã Trà Côn,Xã,86,Tỉnh Vĩnh Long,85611
+29845,Xã Vĩnh Xuân,Xã,86,Tỉnh Vĩnh Long,85609
+29857,Xã Lục Sĩ Thành,Xã,86,Tỉnh Vĩnh Long,85618
+30292,Phường Bình Đức,Phường,91,Tỉnh An Giang,90112
+30301,Phường Mỹ Thới,Phường,91,Tỉnh An Giang,90117
+30307,Phường Long Xuyên,Phường,91,Tỉnh An Giang,90119
+30313,Xã Mỹ Hòa Hưng,Xã,91,Tỉnh An Giang,90111
+30316,Phường Châu Đốc,Phường,91,Tỉnh An Giang,90513
+30325,Phường Vĩnh Tế,Phường,91,Tỉnh An Giang,90509
+30337,Xã An Phú,Xã,91,Tỉnh An Giang,90456
+30341,Xã Khánh Bình,Xã,91,Tỉnh An Giang,90461
+30346,Xã Nhơn Hội,Xã,91,Tỉnh An Giang,90462
+30352,Xã Phú Hữu,Xã,91,Tỉnh An Giang,90458
+30367,Xã Vĩnh Hậu,Xã,91,Tỉnh An Giang,90469
+30376,Phường Tân Châu,Phường,91,Tỉnh An Giang,90420
+30377,Phường Long Phú,Phường,91,Tỉnh An Giang,90418
+30385,Xã Vĩnh Xương,Xã,91,Tỉnh An Giang,90410
+30388,Xã Tân An,Xã,91,Tỉnh An Giang,90413
+30403,Xã Châu Phong,Xã,91,Tỉnh An Giang,90415
+30406,Xã Phú Tân,Xã,91,Tỉnh An Giang,90324
+30409,Xã Chợ Vàm,Xã,91,Tỉnh An Giang,90310
+30421,Xã Phú Lâm,Xã,91,Tỉnh An Giang,90311
+30430,Xã Hòa Lạc,Xã,91,Tỉnh An Giang,90315
+30436,Xã Phú An,Xã,91,Tỉnh An Giang,90308
+30445,Xã Bình Thạnh Đông,Xã,91,Tỉnh An Giang,90320
+30463,Xã Châu Phú,Xã,91,Tỉnh An Giang,90619
+30469,Xã Mỹ Đức,Xã,91,Tỉnh An Giang,90610
+30478,Xã Vĩnh Thạnh Trung,Xã,91,Tỉnh An Giang,90607
+30481,Xã Thạnh Mỹ Tây,Xã,91,Tỉnh An Giang,90613
+30487,Xã Bình Mỹ,Xã,91,Tỉnh An Giang,90617
+30502,Phường Thới Sơn,Phường,91,Tỉnh An Giang,90712
+30505,Phường Chi Lăng,Phường,91,Tỉnh An Giang,90715
+30520,Phường Tịnh Biên,Phường,91,Tỉnh An Giang,90706
+30526,Xã An Cư,Xã,91,Tỉnh An Giang,90708
+30538,Xã Núi Cấm,Xã,91,Tỉnh An Giang,90720
+30544,Xã Tri Tôn,Xã,91,Tỉnh An Giang,90806
+30547,Xã Ba Chúc,Xã,91,Tỉnh An Giang,90809
+30568,Xã Vĩnh Gia,Xã,91,Tỉnh An Giang,90811
+30577,Xã Ô Lâm,Xã,91,Tỉnh An Giang,90817
+30580,Xã Cô Tô,Xã,91,Tỉnh An Giang,90818
+30589,Xã An Châu,Xã,91,Tỉnh An Giang,90906
+30595,Xã Cần Đăng,Xã,91,Tỉnh An Giang,90910
+30604,Xã Vĩnh An,Xã,91,Tỉnh An Giang,90913
+30607,Xã Bình Hòa,Xã,91,Tỉnh An Giang,90908
+30619,Xã Vĩnh Hanh,Xã,91,Tỉnh An Giang,90911
+30628,Xã Chợ Mới,Xã,91,Tỉnh An Giang,90206
+30631,Xã Long Điền,Xã,91,Tỉnh An Giang,90225
+30643,Xã Cù Lao Giêng,Xã,91,Tỉnh An Giang,90224
+30658,Xã Nhơn Mỹ,Xã,91,Tỉnh An Giang,90209
+30664,Xã Long Kiến,Xã,91,Tỉnh An Giang,90217
+30673,Xã Hội An,Xã,91,Tỉnh An Giang,90221
+30682,Xã Thoại Sơn,Xã,91,Tỉnh An Giang,90973
+30685,Xã Phú Hòa,Xã,91,Tỉnh An Giang,90961
+30688,Xã Óc Eo,Xã,91,Tỉnh An Giang,90969
+30691,Xã Tây Phú,Xã,91,Tỉnh An Giang,90966
+30697,Xã Vĩnh Trạch,Xã,91,Tỉnh An Giang,90962
+30709,Xã Định Mỹ,Xã,91,Tỉnh An Giang,90963
+30742,Phường Rạch Giá,Phường,91,Tỉnh An Giang,91118
+30760,Phường Vĩnh Thông,Phường,91,Tỉnh An Giang,91110
+30766,Phường Tô Châu,Phường,91,Tỉnh An Giang,91510
+30769,Phường Hà Tiên,Phường,91,Tỉnh An Giang,91513
+30781,Xã Tiên Hải,Xã,91,Tỉnh An Giang,91511
+30787,Xã Kiên Lương,Xã,91,Tỉnh An Giang,91606
+30790,Xã Hòa Điền,Xã,91,Tỉnh An Giang,91608
+30793,Xã Vĩnh Điều,Xã,91,Tỉnh An Giang,91408
+30796,Xã Giang Thành,Xã,91,Tỉnh An Giang,91411
+30811,Xã Sơn Hải,Xã,91,Tỉnh An Giang,91612
+30814,Xã Hòn Nghệ,Xã,91,Tỉnh An Giang,91613
+30817,Xã Hòn Đất,Xã,91,Tỉnh An Giang,91306
+30823,Xã Bình Sơn,Xã,91,Tỉnh An Giang,91309
+30826,Xã Bình Giang,Xã,91,Tỉnh An Giang,91310
+30835,Xã Sơn Kiên,Xã,91,Tỉnh An Giang,91313
+30838,Xã Mỹ Thuận,Xã,91,Tỉnh An Giang,91319
+30850,Xã Tân Hiệp,Xã,91,Tỉnh An Giang,91206
+30856,Xã Tân Hội,Xã,91,Tỉnh An Giang,91210
+30874,Xã Thạnh Đông,Xã,91,Tỉnh An Giang,91217
+30880,Xã Châu Thành,Xã,91,Tỉnh An Giang,91717
+30886,Xã Thạnh Lộc,Xã,91,Tỉnh An Giang,91711
+30898,Xã Bình An,Xã,91,Tỉnh An Giang,91714
+30904,Xã Giồng Riềng,Xã,91,Tỉnh An Giang,92306
+30910,Xã Thạnh Hưng,Xã,91,Tỉnh An Giang,92308
+30928,Xã Ngọc Chúc,Xã,91,Tỉnh An Giang,92317
+30934,Xã Hòa Hưng,Xã,91,Tỉnh An Giang,92320
+30943,Xã Long Thạnh,Xã,91,Tỉnh An Giang,92313
+30949,Xã Hòa Thuận,Xã,91,Tỉnh An Giang,92316
+30952,Xã Gò Quao,Xã,91,Tỉnh An Giang,92206
+30958,Xã Định Hòa,Xã,91,Tỉnh An Giang,92210
+30970,Xã Vĩnh Hòa Hưng,Xã,91,Tỉnh An Giang,92217
+30982,Xã Vĩnh Tuy,Xã,91,Tỉnh An Giang,92216
+30985,Xã An Biên,Xã,91,Tỉnh An Giang,91815
+30988,Xã Tây Yên,Xã,91,Tỉnh An Giang,91809
+31006,Xã Đông Thái,Xã,91,Tỉnh An Giang,91813
+31012,Xã Vĩnh Hòa,Xã,91,Tỉnh An Giang,92008
+31018,Xã An Minh,Xã,91,Tỉnh An Giang,91917
+31024,Xã Đông Hòa,Xã,91,Tỉnh An Giang,91908
+31027,Xã U Minh Thượng,Xã,91,Tỉnh An Giang,92012
+31031,Xã Tân Thạnh,Xã,91,Tỉnh An Giang,91910
+31036,Xã Đông Hưng,Xã,91,Tỉnh An Giang,91918
+31042,Xã Vân Khánh,Xã,91,Tỉnh An Giang,91913
+31051,Xã Vĩnh Phong,Xã,91,Tỉnh An Giang,92113
+31064,Xã Vĩnh Bình,Xã,91,Tỉnh An Giang,92114
+31069,Xã Vĩnh Thuận,Xã,91,Tỉnh An Giang,92112
+31078,Đặc khu Phú Quốc,Đặc khu,91,Tỉnh An Giang,92516
+31105,Đặc khu Thổ Châu,Đặc khu,91,Tỉnh An Giang,92515
+31108,Đặc khu Kiên Hải,Đặc khu,91,Tỉnh An Giang,92410
+31120,Phường Cái Khế,Phường,92,Thành phố Cần Thơ,94107
+31135,Phường Ninh Kiều,Phường,92,Thành phố Cần Thơ,94119
+31147,Phường Tân An,Phường,92,Thành phố Cần Thơ,94120
+31150,Phường An Bình,Phường,92,Thành phố Cần Thơ,94118
+31153,Phường Ô Môn,Phường,92,Thành phố Cần Thơ,94313
+31157,Phường Thới Long,Phường,92,Thành phố Cần Thơ,94310
+31162,Phường Phước Thới,Phường,92,Thành phố Cần Thơ,94308
+31168,Phường Bình Thủy,Phường,92,Thành phố Cần Thơ,94206
+31174,Phường Thới An Đông,Phường,92,Thành phố Cần Thơ,94210
+31183,Phường Long Tuyền,Phường,92,Thành phố Cần Thơ,94211
+31186,Phường Cái Răng,Phường,92,Thành phố Cần Thơ,94913
+31201,Phường Hưng Phú,Phường,92,Thành phố Cần Thơ,94912
+31207,Phường Thốt Nốt,Phường,92,Thành phố Cần Thơ,94406
+31213,Phường Tân Lộc,Phường,92,Thành phố Cần Thơ,94412
+31217,Phường Trung Nhứt,Phường,92,Thành phố Cần Thơ,94409
+31228,Phường Thuận Hưng,Phường,92,Thành phố Cần Thơ,94413
+31231,Xã Thạnh An,Xã,92,Thành phố Cần Thơ,94512
+31232,Xã Vĩnh Thạnh,Xã,92,Thành phố Cần Thơ,94506
+31237,Xã Vĩnh Trinh,Xã,92,Thành phố Cần Thơ,94516
+31246,Xã Thạnh Quới,Xã,92,Thành phố Cần Thơ,94508
+31249,Xã Thạnh Phú,Xã,92,Thành phố Cần Thơ,94611
+31255,Xã Trung Hưng,Xã,92,Thành phố Cần Thơ,94610
+31258,Xã Thới Lai,Xã,92,Thành phố Cần Thơ,94706
+31261,Xã Cờ Đỏ,Xã,92,Thành phố Cần Thơ,94606
+31264,Xã Thới Hưng,Xã,92,Thành phố Cần Thơ,94607
+31273,Xã Đông Hiệp,Xã,92,Thành phố Cần Thơ,94615
+31282,Xã Đông Thuận,Xã,92,Thành phố Cần Thơ,94712
+31288,Xã Trường Thành,Xã,92,Thành phố Cần Thơ,94718
+31294,Xã Trường Xuân,Xã,92,Thành phố Cần Thơ,94716
+31299,Xã Phong Điền,Xã,92,Thành phố Cần Thơ,94806
+31309,Xã Trường Long,Xã,92,Thành phố Cần Thơ,94810
+31315,Xã Nhơn Ái,Xã,92,Thành phố Cần Thơ,94811
+31321,Phường Vị Thanh,Phường,92,Thành phố Cần Thơ,95115
+31333,Phường Vị Tân,Phường,92,Thành phố Cần Thơ,95109
+31338,Xã Hỏa Lựu,Xã,92,Thành phố Cần Thơ,95112
+31340,Phường Ngã Bảy,Phường,92,Thành phố Cần Thơ,95606
+31342,Xã Tân Hòa,Xã,92,Thành phố Cần Thơ,95811
+31348,Xã Trường Long Tây,Xã,92,Thành phố Cần Thơ,95810
+31360,Xã Thạnh Xuân,Xã,92,Thành phố Cần Thơ,95813
+31366,Xã Châu Thành,Xã,92,Thành phố Cần Thơ,95715
+31369,Xã Đông Phước,Xã,92,Thành phố Cần Thơ,95716
+31378,Xã Phú Hữu,Xã,92,Thành phố Cần Thơ,95707
+31393,Xã Hòa An,Xã,92,Thành phố Cần Thơ,95518
+31396,Xã Hiệp Hưng,Xã,92,Thành phố Cần Thơ,95509
+31399,Xã Tân Bình,Xã,92,Thành phố Cần Thơ,95516
+31408,Xã Thạnh Hòa,Xã,92,Thành phố Cần Thơ,95514
+31411,Phường Đại Thành,Phường,92,Thành phố Cần Thơ,95607
+31420,Xã Phụng Hiệp,Xã,92,Thành phố Cần Thơ,95507
+31426,Xã Phương Bình,Xã,92,Thành phố Cần Thơ,95519
+31432,Xã Tân Phước Hưng,Xã,92,Thành phố Cần Thơ,95511
+31441,Xã Vị Thủy,Xã,92,Thành phố Cần Thơ,95216
+31453,Xã Vĩnh Thuận Đông,Xã,92,Thành phố Cần Thơ,95313
+31459,Xã Vĩnh Tường,Xã,92,Thành phố Cần Thơ,95209
+31465,Xã Vị Thanh 1,Xã,92,Thành phố Cần Thơ,95212
+31471,Phường Long Mỹ,Phường,92,Thành phố Cần Thơ,95415
+31473,Phường Long Bình,Phường,92,Thành phố Cần Thơ,95411
+31480,Phường Long Phú 1,Phường,92,Thành phố Cần Thơ,95409
+31489,Xã Vĩnh Viễn,Xã,92,Thành phố Cần Thơ,95306
+31492,Xã Lương Tâm,Xã,92,Thành phố Cần Thơ,95309
+31495,Xã Xà Phiên,Xã,92,Thành phố Cần Thơ,95310
+31507,Phường Sóc Trăng,Phường,92,Thành phố Cần Thơ,96117
+31510,Phường Phú Lợi,Phường,92,Thành phố Cần Thơ,96116
+31528,Xã Kế Sách,Xã,92,Thành phố Cần Thơ,96306
+31531,Xã An Lạc Thôn,Xã,92,Thành phố Cần Thơ,96313
+31537,Xã Phong Nẫm,Xã,92,Thành phố Cần Thơ,96312
+31540,Xã Thới An Hội,Xã,92,Thành phố Cần Thơ,96307
+31552,Xã Nhơn Mỹ,Xã,92,Thành phố Cần Thơ,96310
+31561,Xã Đại Hải,Xã,92,Thành phố Cần Thơ,96317
+31567,Xã Mỹ Tú,Xã,92,Thành phố Cần Thơ,96460
+31569,Xã Phú Tâm,Xã,92,Thành phố Cần Thơ,96407
+31570,Xã Hồ Đắc Kiện,Xã,92,Thành phố Cần Thơ,96408
+31579,Xã Long Hưng,Xã,92,Thành phố Cần Thơ,96457
+31582,Xã Thuận Hòa,Xã,92,Thành phố Cần Thơ,96409
+31591,Xã Mỹ Hương,Xã,92,Thành phố Cần Thơ,96459
+31594,Xã An Ninh,Xã,92,Thành phố Cần Thơ,96411
+31603,Xã Mỹ Phước,Xã,92,Thành phố Cần Thơ,96461
+31615,Xã An Thạnh,Xã,92,Thành phố Cần Thơ,96914
+31633,Xã Cù Lao Dung,Xã,92,Thành phố Cần Thơ,96915
+31639,Xã Long Phú,Xã,92,Thành phố Cần Thơ,96216
+31645,Xã Đại Ngãi,Xã,92,Thành phố Cần Thơ,96209
+31654,Xã Trường Khánh,Xã,92,Thành phố Cần Thơ,96211
+31666,Xã Tân Thạnh,Xã,92,Thành phố Cần Thơ,96214
+31673,Xã Trần Đề,Xã,92,Thành phố Cần Thơ,96706
+31675,Xã Liêu Tú,Xã,92,Thành phố Cần Thơ,96711
+31679,Xã Lịch Hội Thượng,Xã,92,Thành phố Cần Thơ,96709
+31684,Phường Mỹ Xuyên,Phường,92,Thành phố Cần Thơ,96118
+31687,Xã Tài Văn,Xã,92,Thành phố Cần Thơ,96714
+31699,Xã Thạnh Thới An,Xã,92,Thành phố Cần Thơ,96715
+31708,Xã Nhu Gia,Xã,92,Thành phố Cần Thơ,96619
+31717,Xã Hòa Tú,Xã,92,Thành phố Cần Thơ,96617
+31723,Xã Ngọc Tố,Xã,92,Thành phố Cần Thơ,96612
+31726,Xã Gia Hòa,Xã,92,Thành phố Cần Thơ,96618
+31732,Phường Ngã Năm,Phường,92,Thành phố Cần Thơ,96514
+31741,Xã Tân Long,Xã,92,Thành phố Cần Thơ,96513
+31753,Phường Mỹ Quới,Phường,92,Thành phố Cần Thơ,96510
+31756,Xã Phú Lộc,Xã,92,Thành phố Cần Thơ,96556
+31759,Xã Lâm Tân,Xã,92,Thành phố Cần Thơ,96560
+31777,Xã Vĩnh Lợi,Xã,92,Thành phố Cần Thơ,96564
+31783,Phường Vĩnh Châu,Phường,92,Thành phố Cần Thơ,96816
+31789,Phường Khánh Hòa,Phường,92,Thành phố Cần Thơ,96811
+31795,Xã Vĩnh Hải,Xã,92,Thành phố Cần Thơ,96809
+31804,Phường Vĩnh Phước,Phường,92,Thành phố Cần Thơ,96813
+31810,Xã Lai Hòa,Xã,92,Thành phố Cần Thơ,96815
+31825,Phường Bạc Liêu,Phường,96,Tỉnh Cà Mau,97116
+31834,Phường Vĩnh Trạch,Phường,96,Tỉnh Cà Mau,97112
+31840,Phường Hiệp Thành,Phường,96,Tỉnh Cà Mau,97114
+31843,Xã Hồng Dân,Xã,96,Tỉnh Cà Mau,97315
+31849,Xã Ninh Quới,Xã,96,Tỉnh Cà Mau,97313
+31858,Xã Vĩnh Lộc,Xã,96,Tỉnh Cà Mau,97307
+31864,Xã Ninh Thạnh Lợi,Xã,96,Tỉnh Cà Mau,97310
+31867,Xã Phước Long,Xã,96,Tỉnh Cà Mau,97406
+31876,Xã Vĩnh Phước,Xã,96,Tỉnh Cà Mau,97414
+31882,Xã Vĩnh Thanh,Xã,96,Tỉnh Cà Mau,97411
+31885,Xã Phong Hiệp,Xã,96,Tỉnh Cà Mau,97415
+31891,Xã Hoà Bình,Xã,96,Tỉnh Cà Mau,97706
+31894,Xã Châu Thới,Xã,96,Tỉnh Cà Mau,97206
+31900,Xã Vĩnh Lợi,Xã,96,Tỉnh Cà Mau,97214
+31906,Xã Hưng Hội,Xã,96,Tỉnh Cà Mau,97209
+31918,Xã Vĩnh Mỹ,Xã,96,Tỉnh Cà Mau,97714
+31927,Xã Vĩnh Hậu,Xã,96,Tỉnh Cà Mau,97712
+31942,Phường Giá Rai,Phường,96,Tỉnh Cà Mau,97516
+31951,Phường Láng Tròn,Phường,96,Tỉnh Cà Mau,97508
+31957,Xã Phong Thạnh,Xã,96,Tỉnh Cà Mau,97517
+31972,Xã Gành Hào,Xã,96,Tỉnh Cà Mau,97606
+31975,Xã Đông Hải,Xã,96,Tỉnh Cà Mau,97617
+31985,Xã Long Điền,Xã,96,Tỉnh Cà Mau,97611
+31988,Xã An Trạch,Xã,96,Tỉnh Cà Mau,97613
+31993,Xã Định Thành,Xã,96,Tỉnh Cà Mau,97614
+32002,Phường An Xuyên,Phường,96,Tỉnh Cà Mau,98113
+32014,Phường Lý Văn Lâm,Phường,96,Tỉnh Cà Mau,98121
+32025,Phường Tân Thành,Phường,96,Tỉnh Cà Mau,98112
+32041,Phường Hoà Thành,Phường,96,Tỉnh Cà Mau,98120
+32044,Xã Nguyễn Phích,Xã,96,Tỉnh Cà Mau,98312
+32047,Xã U Minh,Xã,96,Tỉnh Cà Mau,98314
+32059,Xã Khánh An,Xã,96,Tỉnh Cà Mau,98313
+32062,Xã Khánh Lâm,Xã,96,Tỉnh Cà Mau,98311
+32065,Xã Thới Bình,Xã,96,Tỉnh Cà Mau,98206
+32069,Xã Biển Bạch,Xã,96,Tỉnh Cà Mau,98211
+32071,Xã Trí Phải,Xã,96,Tỉnh Cà Mau,98207
+32083,Xã Tân Lộc,Xã,96,Tỉnh Cà Mau,98216
+32092,Xã Hồ Thị Kỷ,Xã,96,Tỉnh Cà Mau,98217
+32095,Xã Trần Văn Thời,Xã,96,Tỉnh Cà Mau,98406
+32098,Xã Sông Đốc,Xã,96,Tỉnh Cà Mau,98417
+32104,Xã Đá Bạc,Xã,96,Tỉnh Cà Mau,98419
+32110,Xã Khánh Bình,Xã,96,Tỉnh Cà Mau,98413
+32119,Xã Khánh Hưng,Xã,96,Tỉnh Cà Mau,98409
+32128,Xã Cái Nước,Xã,96,Tỉnh Cà Mau,98606
+32134,Xã Lương Thế Trân,Xã,96,Tỉnh Cà Mau,98616
+32137,Xã Tân Hưng,Xã,96,Tỉnh Cà Mau,98611
+32140,Xã Hưng Mỹ,Xã,96,Tỉnh Cà Mau,98613
+32152,Xã Đầm Dơi,Xã,96,Tỉnh Cà Mau,98706
+32155,Xã Tạ An Khương,Xã,96,Tỉnh Cà Mau,98708
+32161,Xã Trần Phán,Xã,96,Tỉnh Cà Mau,98710
+32167,Xã Tân Thuận,Xã,96,Tỉnh Cà Mau,98721
+32182,Xã Quách Phẩm,Xã,96,Tỉnh Cà Mau,98716
+32185,Xã Thanh Tùng,Xã,96,Tỉnh Cà Mau,98717
+32188,Xã Tân Tiến,Xã,96,Tỉnh Cà Mau,98720
+32191,Xã Năm Căn,Xã,96,Tỉnh Cà Mau,98806
+32201,Xã Đất Mới,Xã,96,Tỉnh Cà Mau,98810
+32206,Xã Tam Giang,Xã,96,Tỉnh Cà Mau,98812
+32212,Xã Cái Đôi Vàm,Xã,96,Tỉnh Cà Mau,98507
+32214,Xã Phú Mỹ,Xã,96,Tỉnh Cà Mau,98512
+32218,Xã Phú Tân,Xã,96,Tỉnh Cà Mau,98511
+32227,Xã Nguyễn Việt Khái,Xã,96,Tỉnh Cà Mau,98515
+32236,Xã Tân Ân,Xã,96,Tỉnh Cà Mau,98914
+32244,Xã Phan Ngọc Hiển,Xã,96,Tỉnh Cà Mau,98913
+32248,Xã Đất Mũi,Xã,96,Tỉnh Cà Mau,98912

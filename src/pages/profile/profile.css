@@ -1,0 +1,717 @@
+.PAGE-PROFILE {
+    background: linear-gradient(180deg,
+            rgba(255, 186, 226, 1) 0%,
+            rgba(255, 217, 239, 1) 2%,
+            rgba(255, 230, 245, 1) 4%,
+            rgba(255, 255, 255, 1) 7%);
+    width: 100%;
+    min-width: 430px;
+    min-height: 932px;
+    display: flex;
+}
+
+.PAGE-PROFILE .content {
+    display: flex;
+    margin-top: 22px;
+    width: 430px;
+    height: 778px;
+    position: relative;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 24px 24px;
+    transform: translateY(25px);
+
+}
+
+.PAGE-PROFILE .avatar-section {
+    display: flex;
+    flex-direction: column;
+    height: 176px;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+}
+
+.PAGE-PROFILE .nh-i-din-b {
+    position: relative;
+    width: 150px;
+    height: 144px;
+    transform: translateY(-20px);
+}
+
+.PAGE-PROFILE .avatar-b-trai {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    height: 150px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 100%;
+}
+
+.PAGE-PROFILE .tittle {
+    display: flex;
+    flex-direction: column;
+    height: 25px;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    transform: translateY(-10px);
+}
+
+.PAGE-PROFILE .text-wrapper {
+    position: relative;
+    width: 340px;
+    height: 16px;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 25px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-PROFILE .card-basic-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 24px;
+    border: 1px solid;
+    border-color: #73036457;
+}
+
+.PAGE-PROFILE .div {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-PROFILE .frame {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.PAGE-PROFILE .frame-2 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.PAGE-PROFILE .text-wrapper-2 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Light", Helvetica;
+    font-weight: 300;
+    color: #800064;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-PROFILE .text-wrapper-3 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-PROFILE .text-wrapper-4 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Light", Helvetica;
+    font-weight: 300;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-PROFILE .div-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 24px;
+    border: 1px solid;
+    border-color: #73036457;
+}
+
+.PAGE-PROFILE .frame-3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.PAGE-PROFILE .p {
+    position: relative;
+    width: 234px;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-PROFILE .frame-4 {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.PAGE-PROFILE .pencil {
+    position: relative;
+    width: 16px;
+    height: 16px;
+}
+
+.PAGE-PROFILE .vector {
+    position: absolute;
+    width: 97.92%;
+    height: 97.92%;
+    top: 2.08%;
+    left: 2.08%;
+}
+
+.PAGE-PROFILE .text-wrapper-5 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-PROFILE .frame-5 {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.PAGE-PROFILE .frame-6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+    background-color: #fff0f8;
+    border-radius: 16px;
+    border: 1px solid;
+    border-color: #f6d5eb;
+}
+
+.PAGE-PROFILE .vector-wrapper {
+    position: relative;
+    width: 24px;
+    height: 24px;
+}
+
+.PAGE-PROFILE .img {
+    width: 95.69%;
+    left: 4.31%;
+    position: absolute;
+    height: 95.84%;
+    top: 4.16%;
+}
+
+.PAGE-PROFILE .text-wrapper-6 {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-PROFILE .text-wrapper-7 {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-PROFILE .vector-2 {
+    width: 95.84%;
+    left: 4.16%;
+    position: absolute;
+    height: 95.84%;
+    top: 4.16%;
+}
+
+.PAGE-PROFILE .div-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.PAGE-PROFILE .text-wrapper-8 {
+    position: relative;
+    flex: 1;
+    margin-top: -1px;
+    font-family: "Montserrat-Light", Helvetica;
+    font-weight: 300;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-PROFILE .card-medical {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    margin-bottom: -3px;
+    background-color: #ffffff;
+    border-radius: 24px;
+    border: 1px solid;
+    border-color: #73036457;
+}
+
+/* Existing style.css content is injected above this section. */
+
+.PAGE-PROFILE .frame-4 {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    text-align: left;
+}
+
+.PAGE-PROFILE .frame-4:focus-visible {
+    outline: 2px solid #730364;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.PAGE-PROFILE .frame-4:hover .text-wrapper-5,
+.PAGE-PROFILE .frame-4:focus-visible .text-wrapper-5 {
+    text-decoration: underline;
+}
+
+.PAGE-PROFILE .frame-4 img {
+    display: block;
+}
+
+.PAGE-PROFILE h1,
+.PAGE-PROFILE h2,
+.PAGE-PROFILE p,
+.PAGE-PROFILE dl,
+.PAGE-PROFILE dd {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.PAGE-PROFILE dl {
+    margin-bottom: 0;
+}
+
+.PAGE-PROFILE dd {
+    margin-bottom: 0;
+}
+
+.PAGE-PROFILE .avatar-b-trai {
+    display: block;
+}
+
+@media (max-width: 430px) {
+    .PAGE-PROFILE {
+        min-width: 0;
+    }
+
+    .PAGE-PROFILE .content {
+        width: 100%;
+        max-width: 430px;
+        height: auto;
+        min-height: 778px;
+    }
+}
+
+@media (max-width: 380px) {
+    .PAGE-PROFILE .content {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .PAGE-PROFILE .text-wrapper {
+        width: 100%;
+        font-size: 22px;
+    }
+
+    .PAGE-PROFILE .frame-3 {
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .PAGE-PROFILE .p {
+        width: auto;
+        flex: 1;
+    }
+
+    .PAGE-PROFILE .frame-4 {
+        flex-shrink: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .PAGE-PROFILE *,
+    .PAGE-PROFILE *::before,
+    .PAGE-PROFILE *::after {
+        scroll-behavior: auto;
+        transition-duration: 0.01ms;
+        animation-duration: 0.01ms;
+        animation-iteration-count: 1;
+    }
+}
+
+/* ========================================
+   POPUP CHỈNH SỬA TIỀN SỬ Y TẾ
+======================================== */
+
+.medical-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.medical-modal.open {
+    display: flex;
+}
+
+.medical-modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(40, 10, 35, 0.45);
+    backdrop-filter: blur(3px);
+}
+
+.medical-modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 380px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 26px 22px;
+    background: #ffffff;
+    border: 1px solid #ead3e7;
+    border-radius: 50px;
+    box-shadow: 0 12px 40px rgba(115, 3, 100, 0.18);
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+}
+
+.medical-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.medical-modal-title {
+    margin: 0;
+    color: #730364;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.medical-modal-close {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 50%;
+    background: #fff0f8;
+    color: #730364;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.medical-modal-description {
+    margin: 12px 0 18px;
+    color: #800064;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.medical-input-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.medical-input-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.medical-edit-input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    padding: 0 16px;
+    border: 1px solid #e3c5df;
+    border-radius: 50px;
+    outline: none;
+    color: #730364;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-size: 13px;
+}
+
+.medical-edit-input:focus {
+    border-color: #730364;
+    box-shadow: 0 0 0 3px #73036412;
+}
+
+.medical-edit-input::placeholder {
+    color: #b99ab3;
+}
+
+.medical-remove-button {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 50%;
+    background: #fff0f8;
+    color: #730364;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.medical-add-button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 13px;
+    border: 1px solid #d9b5d3;
+    border-radius: 50px;
+    background: #fff7fc;
+    color: #730364;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.medical-add-button:hover {
+    background: #fceefa;
+    border-color: #c99ac1;
+}
+
+.medical-modal-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.medical-cancel-button,
+.medical-save-button {
+    flex: 1;
+    min-height: 60px;
+    border-radius: 50px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.medical-cancel-button {
+    border: 1px solid #e3c5df;
+    background: #ffffff;
+    color: #730364;
+}
+
+.medical-save-button {
+    border: 1px solid #730364;
+    background: #730364;
+    color: #ffffff;
+}
+
+.medical-save-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   ĐĂNG XUẤT
+======================================== */
+
+.logout-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+    padding-bottom: 24px;
+    transform: translateY(-15px);
+}
+
+.logout-text {
+    color: #730364;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* ========================================
+   POPUP XÁC NHẬN ĐĂNG XUẤT
+======================================== */
+
+.logout-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.logout-modal.open {
+    display: flex;
+}
+
+.logout-modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.logout-modal-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 340px;
+    padding: 28px 22px;
+    background: #ffffff;
+    border-radius: 50px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.logout-modal-title {
+    margin: 0 0 12px;
+    color: #730364;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.logout-modal-description {
+    margin: 0 0 24px;
+    color: #730364;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.logout-modal-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.logout-cancel-button,
+.logout-confirm-button {
+    flex: 1;
+    padding: 20px 8px;
+    border-radius: 50px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.logout-cancel-button {
+    background: #ffffff;
+    color: #730364;
+    border: 1px solid #730364;
+}
+
+.logout-confirm-button {
+    background: #730364;
+    color: #ffffff;
+    border: 1px solid #730364;
+}

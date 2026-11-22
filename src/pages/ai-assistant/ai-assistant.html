@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>Trợ lý AI</title>
+    <link rel="stylesheet" href="../../styles/globals.css">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="./ai-assistant.css">
+</head>
+
+<body>
+    <main class="PAGE-TR-l-AI">
+
+        <!-- HEADER -->
+        <header class="u-trang-v-h-s-b">
+            <div class="div">
+                <div class="tn-v-trng-thi">
+                    <h1 class="ti-u">Trợ lý y tế AI</h1>
+
+                    <div class="trng-thi-sn-sng" aria-label="Trạng thái: Sẵn sàng hỗ trợ">
+                        <span class="sn-sng" aria-hidden="true"></span>
+                        <span class="tr-ng-th-i">Đang hoạt động</span>
+                    </div>
+                </div>
+
+                <button class="avatar-tr-l-AI" type="button" id="open-chat-history" aria-label="Mở lịch sử trò chuyện">
+
+                    <div class="ng-ten"></div>
+                    <div class="u-ng-ten"></div>
+                    <div class="tai-robot"></div>
+                    <div class="gng-mt-robot"></div>
+                    <div class="mt"></div>
+                    <div class="mt-2"></div>
+                    <div class="m"></div>
+                    <div class="m-2"></div>
+
+                    <img class="n-ci" src="img/n-c-i.svg" alt="">
+                </button>
+            </div>
+        </header>
+
+
+        <!-- KHU VỰC HỘI THOẠI -->
+        <section class="vng-ni-dung-hi-thoi" aria-labelledby="chat-title">
+
+            <!-- TIÊU ĐỀ CHAT VÀ NÚT HỎI MỚI -->
+            <div class="div">
+
+                <h2 id="chat-title" class="text-wrapper">
+                    Chat
+                </h2>
+
+                <button class="nh-n" type="button" data-new-chat aria-label="Bắt đầu cuộc trò chuyện mới">
+
+                    <span class="vector-wrapper" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16"
+                            class="vector">
+                            <path
+                                d="M5.31,20.5q-0.76,0-1.28-0.52T3.5,18.69V5.31q0-0.76 0.52-1.28T5.31,3.5h8.66L12.46,5H5.31Q5.19,5 5.1,5.1T5,5.31V18.69q0,0.12 0.1,0.21T5.31,19H18.69q0.12 0 0.21-0.1T19,18.69V11.47l1.5-1.5v8.72q0,0.76-0.52,1.28T18.69,20.5H5.31ZM12,12ZM9.5,14.5V11.07l9.06-9.06q0.23-0.23 0.51-0.34t0.57-0.11T20.2,1.67T20.7,2l1.26,1.25q0.22,0.23 0.33,0.51T22.4,4.33T22.3,4.89T21.97,5.4l-9.09,9.1H9.5ZM20.92,4.34L19.66,3.06l1.26,1.28ZM11,13h1.25l6.23-6.23L17.86,6.14L17.19,5.5L11,11.69V13Zm6.86-6.86L17.19,5.5l0.67,0.64l0.62,0.62L17.86,6.14Z" />
+                        </svg>
+                    </span>
+
+                    <span>Hỏi mới</span>
+                </button>
+
+            </div>
+
+
+            <!-- DANH SÁCH TIN NHẮN ĐỘNG -->
+            <div id="chat-messages" class="danh-sach-tin-nhan" data-chat-messages aria-live="polite"
+                aria-relevant="additions">
+
+                <!--
+                    JavaScript sẽ render các bản ghi AI_CHAT_LOG tại đây.
+
+                    Mỗi bản ghi gồm:
+                    log_id
+                    user_id
+                    child_id
+                    prompt
+                    response
+                    created_at
+
+                    user_id và child_id là dữ liệu ngữ cảnh,
+                    không hiển thị trực tiếp trên giao diện.
+                -->
+
+            </div>
+
+
+            <!-- TEMPLATE HIỂN THỊ MỘT LƯỢT CHAT -->
+            <template id="chat-log-template">
+
+                <div class="nhom-tin-nhan" data-log-id="">
+
+                    <!-- THỜI GIAN -->
+                    <time class="th-i-gian-h-i-tho-i" data-created-at>
+                    </time>
+
+
+                    <!-- CÂU HỎI CỦA PHỤ HUYNH -->
+                    <div class="tin-nhn-ph-huynh">
+
+                        <div class="bong-bng-ph-huynh" role="article" aria-label="Tin nhắn của phụ huynh">
+
+                            <p class="c-u-h-i" data-prompt></p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHẢN HỒI CỦA AI -->
+                    <article class="tin-nhn-tr-l" aria-label="Phản hồi từ Trợ lý AI">
+
+                        <!-- AVATAR ROBOT -->
+                        <div class="avatar-tr-l-AI-2" aria-hidden="true">
+
+                            <div class="ng-ten-2"></div>
+                            <div class="u-ng-ten-2"></div>
+                            <div class="tai-robot-2"></div>
+                            <div class="gng-mt-robot-2"></div>
+                            <div class="mt-3"></div>
+                            <div class="mt-4"></div>
+                            <div class="m-3"></div>
+                            <div class="m-4"></div>
+
+                            <img class="img" src="img/n-c-i-2.svg" alt="">
+
+                        </div>
+
+
+                        <!-- NỘI DUNG PHẢN HỒI -->
+                        <div class="phn-hi-AI">
+
+                            <p class="t-n-tr-l">
+                                Trợ lý y tế AI
+                            </p>
+
+                            <div class="bong-bng-AI">
+
+                                <p class="noi-dung-phan-hoi" data-response>
+                                </p>
+
+                            </div>
+
+
+                            <!-- ĐÁNH GIÁ PHẢN HỒI -->
+                            <div class="phn-hi-hu-ch">
+
+                                <button class="thumbs-up" type="button" data-feedback
+                                    aria-label="Đánh dấu phản hồi hữu ích" aria-pressed="false">
+
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+                                        fill="#e3e3e3" class="vector-2">
+                                        <path
+                                            d="M17.73,20.5H7.21V8.5l6.63-6.6l0.85,0.85q0.16,0.16 0.26,0.41t0.1,0.48V3.9L13.99,8.5h6.7q0.71,0 1.26,0.55t0.55,1.26v1.62q0,0.16-0.04,0.34T22.37,12.6L19.5,19.36q-0.22,0.48-0.72,0.81T17.73,20.5ZM8.71,19h9.02q0.11,0 0.22-0.06t0.17-0.19L21,12V10.31q0-0.13-0.09-0.22T20.69,10H12.1l1.25-5.48L8.71,9.14V19Zm0-9.86V10q0 0 0 0.09t0 0.22V12v6.75q0 0.13 0 0.19t0 0.06V9.14ZM7.21,8.5V10H4v9H7.21v1.5H2.5V8.5H7.21Z" />
+                                    </svg>
+
+                                </button>
+
+                                <span class="nh-n-nh-gi">
+                                    Hữu ích
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </template>
+
+        </section>
+
+
+        <!-- GỢI Ý CÂU HỎI -->
+        <section class="danh-mc-v-gi" aria-labelledby="suggestions-title">
+
+            <div class="cu-hi-gi">
+
+                <!-- TIÊU ĐỀ GỢI Ý -->
+                <div class="tiu-gi">
+                    <h2 id="suggestions-title" class="p">
+                        Câu hỏi gợi ý
+                    </h2>
+
+                </div>
+
+
+                <!-- GỢI Ý 1: ĂN DẶM -->
+                <button class="cu-hi-gi-2" type="button" data-question="Bé nên bắt đầu ăn dặm thế nào?">
+
+                    <span class="n-i-dung-c-u-h-i">
+                        Bé nên bắt đầu ăn dặm thế nào?
+                    </span>
+
+                    <span class="vector-wrapper" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+                            fill="#730364" class="vector-4">
+                            <path
+                                d="M3.5,19.25V4.75L20.71,12L3.5,19.25ZM5,17l11.85-5L5,7v3.69L10.42,12L5,13.31V17Zm0,0V12V7v3.69v2.62V17Z" />
+                        </svg>
+                    </span>
+
+                </button>
+
+
+                <!-- GỢI Ý 2: GIẤC NGỦ -->
+                <button class="cu-hi-gi-2" type="button" data-question="Làm sao để bé ngủ ngon?">
+
+                    <span class="n-i-dung-c-u-h-i">
+                        Làm sao để bé ngủ ngon?
+                    </span>
+
+                    <span class="vector-wrapper" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+                            fill="#730364" class="vector-4">
+                            <path
+                                d="M3.5,19.25V4.75L20.71,12L3.5,19.25ZM5,17l11.85-5L5,7v3.69L10.42,12L5,13.31V17Zm0,0V12V7v3.69v2.62V17Z" />
+                        </svg>
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="hi-v-iu-hng-cui-mn">
+
+            <!-- LƯU Ý Y TẾ -->
+            <aside class="cnh-bo-y-t" aria-label="Lưu ý y tế">
+
+                <span class="img-wrapper" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#730364"
+                        class="vector-5">
+                        <path
+                            d="M12.57,16.5q0.23-0.23 0.23-0.57t-0.23-0.57T12,15.12t-0.57,0.23t-0.23,0.57t0.23,0.57T12,16.73t0.57-0.23Zm-1.32-3.42h1.5v-6h-1.5v6ZM12,21.5q-1.97,0-3.71-0.75T5.28,18.72T3.25,15.71T2.5,12T3.25,8.3T5.28,5.28T8.29,3.25T12,2.5T15.7,3.25t3.02,2.03t2.03,3.02T21.5,12T20.75,15.7t-2.03,3.02t-3.02,2.03T12,21.5ZM12,20q3.35,0 5.68-2.32T20,12T17.68,6.32T12,4T6.33,6.32T4,12t2.33,5.68T12,20Zm0-8Z" />
+                    </svg>
+                </span>
+
+                <p class="n-i-dung-c-nh-b-o">
+                    Trợ lý y tế AI không thể thay thế chẩn đoán và điều trị của bác sĩ.
+                </p>
+
+            </aside>
+
+
+            <!-- FORM NHẬP CÂU HỎI -->
+            <form class="nhp-cu-hi" id="chat-form" autocomplete="off">
+
+                <label class="nhp-cu-hi-2" for="question">
+
+                    <input class="g-i-nh-p" id="question" name="prompt" type="text" placeholder="Nhập câu hỏi"
+                        autocomplete="off" required>
+
+                </label>
+
+
+                <!-- NÚT GỬI -->
+                <button class="gi-cu-hi" type="submit">
+
+                    <span class="n-t-b-m">Gửi</span>
+
+                </button>
+
+            </form>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="./ai-assistant.js"></script>
+
+</body>
+
+</html>

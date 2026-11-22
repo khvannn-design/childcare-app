@@ -1,0 +1,1597 @@
+.HOME {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    align-items: flex-start;
+    position: relative;
+    background-color: #fffbff;
+    overflow: hidden;
+}
+
+.HOME .vng-cun-dc {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+    flex: 1;
+    align-items: flex-start;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+}
+
+.HOME .vng-cun-dc::-webkit-scrollbar {
+    width: 0;
+    display: none;
+}
+
+.HOME .tng-quan-sc-khe {
+    display: flex;
+    flex-direction: column;
+    width: 430px;
+    height: auto;
+    min-height: 0;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 0px 8px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.HOME .li-cho-v-h-s-b {
+    display: flex;
+    width: 398px;
+    height: 72px;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+}
+
+.HOME .gemini-generated {
+    position: relative;
+    width: 58px;
+    height: 58px;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.HOME .li-cho {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.HOME .xin-ch-o-b-o-an {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 17px;
+    letter-spacing: 0;
+    line-height: 24.7px;
+    white-space: nowrap;
+}
+
+.HOME .ch-c-b-c-m-t-ng-y-th {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 17.4px;
+    white-space: nowrap;
+}
+
+.HOME .thng-bo {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.HOME .chung-thng-bo {
+    position: relative;
+    width: 21px;
+    height: 21px;
+}
+
+.HOME .group {
+    position: relative;
+    width: 75.00%;
+    height: 79.17%;
+    top: 8.33%;
+    left: 12.50%;
+    background-image: url(./img/vector-4.svg);
+    background-size: 100% 100%;
+}
+
+.HOME .ellipse {
+    position: absolute;
+    top: 7px;
+    left: 25px;
+    width: 5px;
+    height: 5px;
+    background-color: #d96ca3;
+    border-radius: 2.5px;
+}
+
+.HOME .lch-tim-chng-sp-ti {
+    display: flex;
+    flex-direction: column;
+    width: 398px;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px 18px 28px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #fceaf5;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #f8daed;
+}
+
+.HOME .tiu-lch-nhc {
+    display: flex;
+    width: 362px;
+    height: 30px;
+    align-items: center;
+    gap: 9px;
+    position: relative;
+    margin-right: -1px;
+}
+
+.HOME .biu-tng-tim-chng {
+    display: flex;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #730364;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.HOME .ng-tim {
+    position: relative;
+    width: 18px;
+    height: 18px;
+    transform: translate(-2px, -2px);
+}
+
+.HOME .div {
+    position: relative;
+    width: 75.00%;
+    height: 75.00%;
+    top: 12.50%;
+    left: 12.50%;
+    background-image: url(./img/vector-10.svg);
+    background-size: 100% 100%;
+}
+
+.HOME .text-wrapper {
+    position: relative;
+    flex: 1;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 18.9px;
+}
+
+.HOME .ni-dung-lch-nhc {
+    display: flex;
+    flex-direction: column;
+    width: 362px;
+    align-items: flex-start;
+    gap: 5px;
+    position: relative;
+    flex: 0 0 auto;
+    margin-right: -1px;
+}
+
+.HOME .p {
+    position: relative;
+    width: 255px;
+    margin-top: -1px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 20.3px;
+}
+
+.HOME .text-wrapper-2 {
+    position: relative;
+    width: 250px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #730364;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: 16px;
+    transform: translateY(-2px);
+}
+
+.HOME .cn-ngy {
+    display: inline-flex;
+    height: 24px;
+    align-items: flex-start;
+    padding: 4px 10px;
+    position: relative;
+    background-color: #f38ec1;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.HOME .text-wrapper-3 {
+    position: relative;
+    width: fit-content;
+    margin-top: 2px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 10px;
+    letter-spacing: 0;
+    line-height: 14.5px;
+    white-space: nowrap;
+}
+
+.HOME .illustration-baby {
+    position: absolute;
+    top: -9px;
+    left: 224px;
+    width: 150px;
+    height: 170px;
+    transform: translateY(5px);
+}
+
+.HOME .home-tng-trng-ca-b {
+    display: flex;
+    flex-direction: column;
+    width: 398px;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #f0e7f6;
+    box-shadow: 0px 5px 18px #3d234f0b;
+}
+
+.HOME .tiu-tng-trng {
+    display: flex;
+    width: 362px;
+    height: 30px;
+    align-items: center;
+    gap: 7px;
+    position: relative;
+    margin-right: -1px;
+}
+
+.HOME .vector {
+    position: relative;
+    width: 14px;
+    height: 12px;
+}
+
+.HOME .text-wrapper-4 {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 20.3px;
+    white-space: nowrap;
+}
+
+.HOME .khong-linh-hot {
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+    height: 1px;
+}
+
+.HOME .ch-s-thng-ny {
+    display: inline-flex;
+    height: 124px;
+    align-items: flex-start;
+    gap: 10px;
+    position: relative;
+    margin-right: -1px;
+}
+
+.HOME .cn-nng {
+    display: flex;
+    flex-direction: column;
+    width: 176px;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 12px 13px;
+    position: relative;
+    background-color: #f9d5f4;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.HOME .tn-ch-s {
+    display: inline-flex;
+    height: 20px;
+    align-items: center;
+    gap: 6px;
+    position: relative;
+}
+
+.HOME .div-2 {
+    position: relative;
+    width: 17px;
+    height: 17px;
+}
+
+.HOME .img {
+    position: absolute;
+    width: 83.33%;
+    height: 83.33%;
+    top: 16.67%;
+    left: 16.67%;
+}
+
+.HOME .vector-2 {
+    position: absolute;
+    width: 66.67%;
+    height: 75.00%;
+    top: 25.00%;
+    left: 33.33%;
+}
+
+.HOME .text-wrapper-5 {
+    position: relative;
+    width: fit-content;
+    margin-top: -2px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.8px;
+    white-space: nowrap;
+    transform: translateY(3px);
+}
+
+.HOME .gi-tr-hin-ti {
+    display: inline-flex;
+    height: 34px;
+    align-items: baseline;
+    gap: 5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.HOME .text-wrapper-6 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    margin-bottom: -4px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 27px;
+    line-height: 39.2px;
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-7 {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.8px;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-8 {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #269d29;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: 16px;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-9 {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 17.4px;
+    white-space: nowrap;
+}
+
+.HOME .chiu-cao {
+    display: flex;
+    flex-direction: column;
+    width: 176px;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 12px 13px;
+    position: relative;
+    background-color: #ffdaef;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.HOME .vector-3 {
+    position: absolute;
+    width: 75.00%;
+    height: 87.50%;
+    top: 12.50%;
+    left: 25.00%;
+}
+
+.HOME .vector-4 {
+    position: absolute;
+    width: 75.00%;
+    height: 70.83%;
+    top: 29.17%;
+    left: 25.00%;
+}
+
+.HOME .text-wrapper-10 {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #377e64;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: 16px;
+    white-space: nowrap;
+}
+
+.HOME .xu-hng-cn-nng-v-chiu {
+    position: relative;
+    width: 362px;
+    height: 191px;
+    margin-right: -1px;
+}
+
+.HOME .ch-thch-biu {
+    display: inline-flex;
+    height: 18px;
+    align-items: flex-start;
+    gap: 14px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.HOME .div-3 {
+    display: inline-flex;
+    height: 18px;
+    align-items: center;
+    gap: 6px;
+    position: relative;
+    flex: 0 0 auto;
+    transform: translateY(-8px);
+}
+
+.HOME .mu-cn-nng-kg {
+    position: relative;
+    width: 14px;
+    height: 3px;
+    background-color: #730364;
+    border-radius: 2px;
+}
+
+.HOME .text-wrapper-11 {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #730364;
+    font-size: 10px;
+    letter-spacing: 0;
+    line-height: 14.5px;
+    white-space: nowrap;
+}
+
+.HOME .mu-chiu-cao-cm {
+    position: relative;
+    width: 14px;
+    height: 3px;
+    background-color: #ec83b6;
+    border-radius: 2px;
+}
+
+.HOME .text-wrapper-12 {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #ec83b6;
+    font-size: 10px;
+    letter-spacing: 0;
+    line-height: 14.5px;
+    white-space: nowrap;
+}
+
+.HOME .ng-li {
+    top: 39px;
+    position: absolute;
+    left: 33px;
+    width: 292px;
+    height: 1px;
+    background-color: #f1ebf5;
+}
+
+.HOME .text-wrapper-13 {
+    position: absolute;
+    top: 33px;
+    left: 0;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    line-height: 13.1px;
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-14 {
+    top: 33px;
+    position: absolute;
+    left: 337px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    letter-spacing: 0;
+    line-height: 13.1px;
+    white-space: nowrap;
+}
+
+.HOME .ng-li-2 {
+    top: 76px;
+    position: absolute;
+    left: 33px;
+    width: 292px;
+    height: 1px;
+    background-color: #f1ebf5;
+}
+
+.HOME .text-wrapper-15 {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    line-height: 13.1px;
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-16 {
+    top: 70px;
+    position: absolute;
+    left: 337px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    letter-spacing: 0;
+    line-height: 13.1px;
+    white-space: nowrap;
+}
+
+.HOME .ng-li-3 {
+    top: 114px;
+    position: absolute;
+    left: 33px;
+    width: 292px;
+    height: 1px;
+    background-color: #f1ebf5;
+}
+
+.HOME .text-wrapper-17 {
+    position: absolute;
+    top: 108px;
+    left: 0;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    line-height: 13.1px;
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-18 {
+    top: 108px;
+    position: absolute;
+    left: 337px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    letter-spacing: 0;
+    line-height: 13.1px;
+    white-space: nowrap;
+}
+
+.HOME .ng-li-4 {
+    top: 151px;
+    position: absolute;
+    left: 33px;
+    width: 292px;
+    height: 1px;
+    background-color: #f1ebf5;
+}
+
+.HOME .text-wrapper-19 {
+    position: absolute;
+    top: 145px;
+    left: 0;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    line-height: 13.1px;
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-20 {
+    top: 145px;
+    position: absolute;
+    left: 337px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    letter-spacing: 0;
+    line-height: 13.1px;
+    white-space: nowrap;
+}
+
+.HOME .ng-cn-nng {
+    position: absolute;
+    top: 61px;
+    left: 33px;
+    width: 292px;
+    height: 82px;
+}
+
+.HOME .cn-nng-2 {
+    position: absolute;
+    top: 140px;
+    left: 30px;
+    width: 7px;
+    height: 7px;
+    background-color: #ffffff;
+    border-radius: 3.5px;
+    border: 2px solid;
+    border-color: #a180cf;
+}
+
+.HOME .cn-nng-3 {
+    position: absolute;
+    top: 110px;
+    left: 127px;
+    width: 7px;
+    height: 7px;
+    background-color: #ffffff;
+    border-radius: 3.5px;
+    border: 2px solid;
+    border-color: #a180cf;
+}
+
+.HOME .cn-nng-4 {
+    position: absolute;
+    top: 80px;
+    left: 224px;
+    width: 7px;
+    height: 7px;
+    background-color: #ffffff;
+    border-radius: 3.5px;
+    border: 2px solid;
+    border-color: #a180cf;
+}
+
+.HOME .cn-nng-5 {
+    position: absolute;
+    top: 58px;
+    left: 322px;
+    width: 7px;
+    height: 7px;
+    background-color: #ffffff;
+    border-radius: 3.5px;
+    border: 2px solid;
+    border-color: #a180cf;
+}
+
+.HOME .ng-chiu-cao {
+    position: absolute;
+    top: 67px;
+    left: 33px;
+    width: 292px;
+    height: 88px;
+}
+
+.HOME .chiu-cao-2 {
+    position: absolute;
+    top: 151px;
+    left: 30px;
+    width: 7px;
+    height: 7px;
+    background-color: #ffffff;
+    border-radius: 3.5px;
+    border: 2px solid;
+    border-color: #da7fae;
+}
+
+.HOME .chiu-cao-3 {
+    position: absolute;
+    top: 118px;
+    left: 127px;
+    width: 7px;
+    height: 7px;
+    background-color: #ffffff;
+    border-radius: 3.5px;
+    border: 2px solid;
+    border-color: #da7fae;
+}
+
+.HOME .chiu-cao-4 {
+    position: absolute;
+    top: 86px;
+    left: 224px;
+    width: 7px;
+    height: 7px;
+    background-color: #ffffff;
+    border-radius: 3.5px;
+    border: 2px solid;
+    border-color: #da7fae;
+}
+
+.HOME .chiu-cao-5 {
+    position: absolute;
+    top: 64px;
+    left: 322px;
+    width: 7px;
+    height: 7px;
+    background-color: #ffffff;
+    border-radius: 3.5px;
+    border: 2px solid;
+    border-color: #da7fae;
+}
+
+.HOME .text-wrapper-21 {
+    position: absolute;
+    top: 164px;
+    left: 20px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    line-height: 13.1px;
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-22 {
+    position: absolute;
+    top: 164px;
+    left: 117px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    line-height: 13.1px;
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-23 {
+    position: absolute;
+    top: 164px;
+    left: 216px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    line-height: 13.1px;
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-24 {
+    position: absolute;
+    top: 164px;
+    left: 314px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #92859e;
+    font-size: 9px;
+    line-height: 13.1px;
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+.HOME .nhn-xt-t-nh-gi-tng {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    min-width: 0;
+    flex: 1 1 0;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 16px 14px;
+    position: relative;
+    margin: 0;
+    background-color: #ffb9e2;
+    border-radius: 16px;
+    overflow: hidden;
+    transform: translateY(5px);
+    box-sizing: border-box;
+}
+
+.HOME .assessment-layout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.HOME .assessment-image {
+    width: 85px;
+    height: auto;
+    flex: 0 0 85px;
+    object-fit: contain;
+}
+
+.HOME .tiu-nhn-xt {
+    display: inline-flex;
+    height: 18px;
+    align-items: flex-start;
+    gap: 6px;
+    position: relative;
+    overflow: hidden;
+}
+
+.HOME .nh-n-x-t {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    margin-bottom: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 20.3px;
+    white-space: nowrap;
+}
+
+.HOME .text-wrapper-25 {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: 18.9px;
+    text-align: justify;
+    overflow-wrap: break-word;
+    box-sizing: border-box;
+}
+
+.HOME .notebook-paper {
+    position: relative;
+    width: 390px;
+    height: 520px;
+    background-color: #fffcff;
+    border-radius: 32px;
+    border: 1px solid;
+    border-color: #f0d7f3;
+    box-shadow: 0px 8px 24px #7c3aed26;
+}
+
+.HOME .group-2 {
+    position: absolute;
+    top: -9px;
+    left: 34px;
+    width: 322px;
+    height: 34px;
+}
+
+.HOME .vector-wrapper {
+    display: flex;
+    width: 39px;
+    height: 39px;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 28px;
+    left: 16px;
+    background-color: #730364;
+    border-radius: 100px;
+    overflow: hidden;
+}
+
+.HOME .text-wrapper-26 {
+    position: absolute;
+    top: 32px;
+    left: 65px;
+    width: 285px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 28px;
+}
+
+.HOME .vector-5 {
+    position: absolute;
+    width: 12.62%;
+    height: 93.52%;
+    top: 6.48%;
+    left: 87.38%;
+}
+
+.HOME .th {
+    position: static;
+    width: fit-content;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 18.9px;
+    white-space: nowrap;
+}
+
+.HOME .vector-6 {
+    position: absolute;
+    width: 89.49%;
+    height: 85.06%;
+    top: 14.94%;
+    left: 10.51%;
+}
+
+.HOME .vector-7 {
+    position: absolute;
+    width: 13.08%;
+    height: 85.06%;
+    top: 14.94%;
+    left: 86.92%;
+}
+
+.HOME .mealcard-breakfast {
+    position: absolute;
+    top: 118px;
+    left: 31px;
+    width: 156px;
+    height: 200px;
+    background-color: #fff1cc;
+    border-radius: 24px;
+}
+
+.HOME .text-wrapper-27 {
+    position: absolute;
+    top: 15px;
+    left: 13px;
+    width: 78px;
+    letter-spacing: 0;
+    line-height: 21px;
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #ff9000;
+    font-size: 18px;
+    letter-spacing: 0;
+}
+
+.HOME .ch-o-y-n-m-ch-chu-i {
+    position: absolute;
+    top: 36px;
+    left: 13px;
+    width: 83px;
+    font-family: var(--baby-care-small-body-font-family);
+    font-weight: var(--baby-care-small-body-font-weight);
+    color: #fb923c;
+    font-size: var(--baby-care-small-body-font-size);
+    letter-spacing: var(--baby-care-small-body-letter-spacing);
+    line-height: var(--baby-care-small-body-line-height);
+    font-style: var(--baby-care-small-body-font-style);
+}
+
+.HOME .image-removebg {
+    top: 73px;
+    left: 13px;
+    width: 126px;
+    height: 127px;
+    position: absolute;
+    aspect-ratio: 0.99;
+}
+
+.HOME .mealcard-breakfast-2 {
+    top: 118px;
+    left: 203px;
+    background-color: #ff900026;
+    position: absolute;
+    width: 156px;
+    height: 200px;
+    border-radius: 24px;
+}
+
+.HOME .b-a-s-ng {
+    color: #ef4444;
+    position: absolute;
+    top: 15px;
+    left: 13px;
+    width: 78px;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21px;
+    position: absolute;
+    line-height: 21px;
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0;
+}
+
+.HOME .ch-o-y-n-m-ch-chu-i-2 {
+    color: #ef4444;
+    position: absolute;
+    top: 36px;
+    left: 13px;
+    width: 83px;
+    font-family: var(--baby-care-small-body-font-family);
+    font-weight: var(--baby-care-small-body-font-weight);
+    font-size: var(--baby-care-small-body-font-size);
+    letter-spacing: var(--baby-care-small-body-letter-spacing);
+    line-height: var(--baby-care-small-body-line-height);
+    font-style: var(--baby-care-small-body-font-style);
+}
+
+.HOME .image-removebg-2 {
+    top: 73px;
+    left: 15px;
+    width: 126px;
+    height: 127px;
+    position: absolute;
+    aspect-ratio: 0.99;
+}
+
+.HOME .mealcard-breakfast-3 {
+    top: 329px;
+    left: 31px;
+    background-color: #11c31726;
+    position: absolute;
+    width: 156px;
+    height: 200px;
+    border-radius: 24px;
+}
+
+.HOME .b-a-s-ng-2 {
+    color: #1c6d1e;
+    position: absolute;
+    top: 15px;
+    left: 13px;
+    width: 78px;
+    font-family: "Montserrat-ExtraBold", Helvetica;
+    position: absolute;
+    font-size: 15px;
+    line-height: 21px;
+    position: absolute;
+    width: fit-content;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0;
+}
+
+.HOME .ch-o-y-n-m-ch-chu-i-3 {
+    color: #1c6d1e;
+    position: absolute;
+    top: 36px;
+    left: 13px;
+    width: 83px;
+    font-family: var(--baby-care-small-body-font-family);
+    font-weight: var(--baby-care-small-body-font-weight);
+    font-size: var(--baby-care-small-body-font-size);
+    letter-spacing: var(--baby-care-small-body-letter-spacing);
+    line-height: var(--baby-care-small-body-line-height);
+    font-style: var(--baby-care-small-body-font-style);
+}
+
+.HOME .image-removebg-3 {
+    top: 74px;
+    left: 16px;
+    width: 125px;
+    height: 126px;
+    position: absolute;
+    aspect-ratio: 0.99;
+}
+
+.HOME .mealcard-breakfast-4 {
+    top: 330px;
+    left: 203px;
+    background-color: #ffbae28f;
+    position: absolute;
+    width: 156px;
+    height: 200px;
+    border-radius: 24px;
+}
+
+.HOME .b-a-s-ng-3 {
+    color: #730364;
+    position: absolute;
+    top: 15px;
+    left: 13px;
+    width: 78px;
+    line-height: 21px;
+    font-family: "Montserrat-ExtraBold", Helvetica;
+    position: absolute;
+    font-size: 15px;
+    width: fit-content;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0;
+}
+
+.HOME .ch-o-y-n-m-ch-chu-i-4 {
+    color: #730364;
+    position: absolute;
+    top: 36px;
+    left: 13px;
+    width: 83px;
+    font-family: var(--baby-care-small-body-font-family);
+    font-weight: var(--baby-care-small-body-font-weight);
+    font-size: var(--baby-care-small-body-font-size);
+    letter-spacing: var(--baby-care-small-body-letter-spacing);
+    line-height: var(--baby-care-small-body-line-height);
+    font-style: var(--baby-care-small-body-font-style);
+}
+
+.HOME .image-removebg-4 {
+    top: 77px;
+    left: 17px;
+    width: 122px;
+    height: 123px;
+    position: absolute;
+    aspect-ratio: 0.99;
+}
+
+/* Existing style.css content is retained above this section. */
+
+.HOME .thng-bo {
+    appearance: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    color: inherit;
+    font: inherit;
+}
+
+.HOME .thng-bo:focus-visible {
+    outline: 2px solid #730364;
+    outline-offset: 3px;
+}
+
+.HOME h1,
+.HOME h2,
+.HOME p,
+.HOME figure {
+    margin-block-start: 0;
+    margin-block-end: 0;
+}
+
+.HOME .xu-hng-cn-nng-v-chiu {
+    margin-block: 0;
+}
+
+.HOME img {
+    display: block;
+}
+
+@media (max-width: 430px) {
+    .HOME .tng-quan-sc-khe {
+        width: 100%;
+    }
+
+    .HOME .li-cho-v-h-s-b,
+    .HOME .lch-tim-chng-sp-ti,
+    .HOME .home-tng-trng-ca-b {
+        max-width: calc(100% - 32px);
+    }
+
+    .HOME .notebook-paper {
+        max-width: calc(100% - 40px);
+    }
+}
+
+.date-navigation {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.date-navigation svg {
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.date-navigation .th {
+    white-space: nowrap;
+}
+
+
+#app .HOME .date-navigation .th {
+    position: static;
+    width: fit-content;
+    white-space: nowrap;
+}
+
+.assessment-layout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.assessment-image {
+    width: 90px;
+    height: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.assessment-layout .nhn-xt-t-nh-gi-tng {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Linh vật */
+.HOME .meal-mascot {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-width: 0;
+}
+
+.HOME .meal-mascot-image {
+    display: block;
+    width: 100%;
+    max-width: 140px;
+    height: auto;
+    object-fit: contain;
+    transform: translate(10px, 50px);
+}
+
+/* Nội dung bên phải */
+.HOME .meal-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+}
+
+.HOME .meal-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Ngày */
+.HOME .date-navigation {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 7px;
+    width: 100%;
+}
+
+.HOME .meal-nav-btn {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffb9e2;
+    color: #730364;
+    cursor: pointer;
+    transform: translate(-25px, -400px);
+}
+
+.HOME .th {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 10px;
+    border-radius: 20px;
+    background: #ffe0f1;
+    color: #730364;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+    width: auto;
+    transform: translate(-25px, -400px);
+}
+
+.HOME .meal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Khung từng bữa */
+.HOME .mealcard-breakfast {
+    position: absolute;
+    top: 115px;
+    left: 167px;
+    width: 206px;
+    height: 83px;
+    background-color: #fff1cc;
+    border-radius: 24px;
+}
+
+.HOME .mealcard-breakfast-2 {
+    top: 205px;
+    left: 167px;
+    background-color: #fcd7b9;
+    position: absolute;
+    width: 206px;
+    height: 87px;
+    border-radius: 24px;
+}
+
+.HOME .mealcard-breakfast-3 {
+    top: 299px;
+    left: 167px;
+    background-color: #1ac82026;
+    position: absolute;
+    width: 206px;
+    height: 87px;
+    border-radius: 24px;
+}
+
+.HOME .mealcard-breakfast-4 {
+    top: 393px;
+    left: 164px;
+    background-color: #ffbae28f;
+    position: absolute;
+    width: 206px;
+    height: 87px;
+    border-radius: 24px;
+}
+
+/* Tiêu đề từng bữa */
+.HOME .mealcard-breakfast h3,
+.HOME .mealcard-breakfast-2 h3,
+.HOME .mealcard-breakfast-3 h3,
+.HOME .mealcard-breakfast-4 h3 {
+    position: absolute;
+    top: 15px;
+    left: 13px;
+    width: 95px;
+    font-family: "Montserrat-ExtraBold", Helvetica;
+    font-weight: 800;
+    font-size: 15px;
+    line-height: 21px;
+    letter-spacing: 0;
+    position: absolute;
+    font-size: 15px;
+    line-height: 21px;
+    position: absolute;
+    width: fit-content;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: 0;
+}
+
+/* Tên món ăn */
+.HOME .mealcard-breakfast p,
+.HOME .mealcard-breakfast-2 p,
+.HOME .mealcard-breakfast-3 p,
+.HOME .mealcard-breakfast-4 p {
+    position: absolute;
+    top: 39px;
+    left: 13px;
+    width: calc(100% - 75px);
+    max-width: 105px;
+    font-family: var(--baby-care-small-body-font-family);
+    font-weight: var(--baby-care-small-body-font-weight);
+    font-size: var(--baby-care-small-body-font-size);
+    line-height: var(--baby-care-small-body-line-height);
+    letter-spacing: var(--baby-care-small-body-letter-spacing);
+    font-style: var(--baby-care-small-body-font-style);
+    overflow-wrap: anywhere;
+}
+
+/* Ảnh món ăn */
+.HOME .meal-list>article img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: auto;
+    width: 87px;
+    height: 87px;
+    object-fit: contain;
+}
+
+/* FIX THANH ĐIỀU HƯỚNG NGÀY */
+#app .HOME .date-navigation {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    z-index: 50;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 7px;
+}
+
+#app .HOME .date-navigation .meal-nav-btn {
+    position: relative;
+    z-index: 51;
+    flex-shrink: 0;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+#app .HOME .date-navigation .meal-nav-btn svg {
+    position: static;
+    width: 18px;
+    height: 18px;
+    pointer-events: none;
+}
+
+#app .HOME .date-navigation .th {
+    position: relative;
+    z-index: 51;
+    pointer-events: none;
+}
+
+/* Cụm hình ảnh bên trái */
+.HOME .meal-mascot {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-width: 0;
+    gap: 8px;
+    padding-top: 10px;
+}
+
+/* Icon phía trên */
+.HOME .meal-icon {
+    display: block;
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+    transform: translate(20px, 75px);
+}
+
+/* Công thức phía dưới */
+.HOME .meal-recipe-image {
+    display: block;
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+    transform: translate(25px, 25px);
+}
+
+/* Giảm cỡ chữ tên món ăn của cả 4 bữa */
+#app .HOME .meal-list .ch-o-y-n-m-ch-chu-i,
+#app .HOME .meal-list .ch-o-y-n-m-ch-chu-i-2,
+#app .HOME .meal-list .ch-o-y-n-m-ch-chu-i-3,
+#app .HOME .meal-list .ch-o-y-n-m-ch-chu-i-4 {
+    font-size: 14px !important;
+    line-height: 12px !important;
+}
+
+.HOME .vng-cun-dc {
+    padding-bottom: 140px !important;
+    margin-bottom: 0 !important;
+    box-sizing: border-box;
+}
+
+/* Chuyển động thực đơn mượt, không nhấp nháy */
+.HOME .mealcard-breakfast.meal-from-left,
+.HOME .mealcard-breakfast-3.meal-from-left {
+    animation: mealFromLeft 1.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.HOME .mealcard-breakfast-2.meal-from-right,
+.HOME .mealcard-breakfast-4.meal-from-right {
+    animation: mealFromRight 1.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes mealFromLeft {
+    from {
+        transform: translateX(-12px);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes mealFromRight {
+    from {
+        transform: translateX(12px);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .HOME .meal-list article {
+        animation: none !important;
+    }
+}

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trang tăng trưởng của bé</title>
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="PAGE-TNG-TRNG">
+        <main class="ni-dung-dc">
+            <div class="div">
+                <header class="h-s-b">
+                    <div class="nh-i-din-b">
+                        <img class="img" src="/src/assets/images/avatar.png" alt="Ảnh đại diện của bé" />
+                    </div>
+
+                    <div class="thng-tin-b">
+                        <div class="n-i-dung" id="child-full-name" data-field="full_name"></div>
+                        <p class="text-wrapper">Đang tải dữ liệu sức khỏe...</p>
+                    </div>
+                </header>
+
+                <section class="div-2" aria-label="Chỉ số hiện tại">
+
+                    <!-- CÂN NẶNG -->
+                    <article class="th-ch-s">
+                        <div class="div-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+                                fill="#730364" aria-hidden="true">
+                                <path
+                                    d="M6,19H18L16.58,9H7.43L6,19ZM12,7q0.43 0 0.71-0.29Q13,6.43 13,6T12.71,5.29T12,5T11.29,5.29T11,6t0.29,0.71T12,7Zm2.83,0h1.75q0.75 0 1.3 0.5t0.68 1.22l1.43,10q0.13,0.9-0.46,1.59T18,21H6q-0.92 0-1.51-0.69T4.03,18.73l1.42-10Q5.58,8 6.13,7.5T7.43,7H9.18Q9.1,6.75 9.05,6.51T9,6Q9,4.75 9.88,3.88T12,3t2.13,0.88T15,6q0,0.27-0.05,0.51T14.83,7ZM6,19H18H6Z" />
+                            </svg>
+
+                            <div class="nh-n">Cân nặng</div>
+                        </div>
+
+                        <div class="gi-tr" aria-live="polite">-- kg</div>
+
+                        <p class="p">So với lần đo trước</p>
+
+                        <div class="group" aria-label="Chênh lệch cân nặng">
+                            <div class="frame">
+                                <img class="img" src="img/vector-11.svg" alt="" aria-hidden="true">
+                            </div>
+
+                            <div class="text-wrapper-2" aria-live="polite">-- kg</div>
+                        </div>
+                    </article>
+
+                    <!-- CHIỀU CAO -->
+                    <article class="th-ch-s">
+                        <div class="div-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+                                fill="#730364" aria-hidden="true">
+                                <path
+                                    d="M4,18q-0.82,0-1.41-0.59T2,16V8Q2,7.18 2.59,6.59T4,6H20q0.83 0 1.41,0.59Q22,7.18 22,8v8q0,0.82-0.59,1.41T20,18H4Zm0-2H20V8H17v4H15V8H13v4H11V8H9v4H7V8H4v8Zm3-4H9H7Zm4,0h2H11Zm4,0h2H15Zm-3,0Z" />
+                            </svg>
+
+                            <div class="nh-n">Chiều cao</div>
+                        </div>
+
+                        <div class="gi-tr" aria-live="polite">-- cm</div>
+
+                        <p class="p">So với lần đo trước</p>
+
+                        <div class="group-2" aria-label="Chênh lệch chiều cao">
+                            <div class="frame">
+                                <img class="img" src="img/vector-6.svg" alt="" aria-hidden="true">
+                            </div>
+
+                            <div class="text-wrapper-2" aria-live="polite">-- cm</div>
+                        </div>
+                    </article>
+
+                </section>
+
+                <section class="nt-hnh-ng-chnh" aria-label="Cập nhật chỉ số">
+                    <div class="rectangle" aria-hidden="true"></div>
+                    <button class="n-t-b-m" type="button">Cập nhật chỉ số mới</button>
+                </section>
+
+                <aside class="nhn-xt-gn-y" aria-labelledby="nhan-xet-gan-day">
+                    <div class="tiu-nhn-xt">
+                        <div class="sprout">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                                fill="#730364">
+                                <path
+                                    d="M11,21V13.02q-1.6,0-3.07-0.61t-2.6-1.74T3.6,8.07T3,5V3H5Q6.58,3 8.05,3.61t2.6,1.74q0.78 0.78 1.29 1.7q0.51 0.92 0.79 1.97Q12.85 8.85 13 8.69q0.15-0.16 0.33-0.34q1.13-1.13 2.6-1.74T19 6h2V8q0,1.6-0.61,3.07t-1.74,2.6T16.06 15.4T13 16v5H11Zm0-10q0-1.2-0.46-2.29Q10.08 7.63 9.23 6.77Q8.38 5.93 7.29 5.46T5 5Q5 6.2 5.45 7.3t1.3 1.95t1.95 1.3T11 11Zm2 3q1.2 0 2.29-0.45t1.94-1.3t1.31-1.95T19 8q-1.2 0-2.3 0.46T14.75 9.77q-0.85 0.85-1.3 1.94T13 14Zm0 0Zm-2-3Z" />
+                            </svg>
+                        </div>
+                        <h2 class="n-i-dung-5" id="nhan-xet-gan-day">Nhận xét gần đây</h2>
+                    </div>
+
+                    <p class="text-wrapper">
+                        Các chỉ số đang tăng qua những lần đo gần đây. Hãy tiếp tục ghi nhận định kỳ để theo dõi xu
+                        hướng phát triển của bé.
+                    </p>
+                </aside>
+
+                <section class="th-biu-tng-trng" aria-labelledby="bieu-do-tang-truong">
+                    <h2 class="n-i-dung-4" id="bieu-do-tang-truong">
+                        Biểu đồ tăng trưởng của bé
+                    </h2>
+
+                    <div class="loi-ch-s" role="group" aria-label="Chọn chỉ số">
+                        <button class="th-la-chn" type="button" data-chart-type="weight" aria-pressed="true">
+                            <span class="nh-n-l-a-ch-n">Cân nặng</span>
+                        </button>
+
+                        <button class="nh-n-l-a-ch-n-wrapper" type="button" data-chart-type="height"
+                            aria-pressed="false">
+                            <span class="nh-n-l-a-ch-n-2">Chiều cao</span>
+                        </button>
+                    </div>
+
+                    <div class="khong-thi-gian" role="group" aria-label="Chọn khoảng thời gian">
+                        <button class="div-wrapper" type="button" data-chart-period="1" aria-pressed="false">
+                            <span class="nh-n-l-a-ch-n-2">1 tháng</span>
+                        </button>
+
+                        <button class="div-wrapper" type="button" data-chart-period="3" aria-pressed="false">
+                            <span class="nh-n-l-a-ch-n-2">3 tháng</span>
+                        </button>
+
+                        <button class="div-wrapper" type="button" data-chart-period="6" aria-pressed="false">
+                            <span class="nh-n-l-a-ch-n-2">6 tháng</span>
+                        </button>
+
+                        <button class="th-la-chn-2" type="button" data-chart-period="all" aria-pressed="true">
+                            <span class="nh-n-l-a-ch-n">Tất cả</span>
+                        </button>
+                    </div>
+
+                    <div class="th-c-im-c-chn" id="growth-chart" role="img" aria-label="Biểu đồ tăng trưởng của bé">
+
+                        <div class="mc-li">
+                            <div class="gi-tr-tr-c" data-chart-axis="bottom">--</div>
+                        </div>
+
+                        <div class="n-v-tr-c" id="growth-chart-unit">kg</div>
+
+                        <div class="ng-y-tr-n-tr-c" data-chart-date="latest">--/--/----</div>
+                        <div class="ng-y-tr-n-tr-c-2" data-chart-date="previous">--/--/----</div>
+
+                        <div class="im-s-o" data-chart-point="latest"></div>
+                        <div class="im-s-o-2" data-chart-point="previous"></div>
+
+                        <div class="mc-li-2">
+                            <div class="gi-tr-tr-c-2" data-chart-axis="top">--</div>
+                            <div class="ng-li"></div>
+                        </div>
+
+                        <div class="gi-tr-tr-c-3" data-chart-value="latest">--</div>
+                        <div class="gi-tr-tr-c-4" data-chart-value="previous">--</div>
+
+                        <div class="mc-li-3">
+                            <div class="ng-li-2"></div>
+                            <div class="gi-tr-tr-c-5" data-chart-axis="middle">--</div>
+                            <div class="ng-li-3"></div>
+                        </div>
+                    </div>
+
+                    <div class="ch-gii-v-ngun">
+                        <div class="ch-gii-s-o">
+                            <div class="du-ch-gii" aria-hidden="true"></div>
+                            <div class="t-n-chu-i-d-li-u" id="growth-chart-legend">
+                                Cân nặng của bé
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- LỊCH SỬ ĐO -->
+                <section class="lch-s-o-gn-y" aria-labelledby="lich-su-do">
+                    <div class="div-4">
+                        <h2 class="ti-u" id="lich-su-do">Lịch sử đo</h2>
+                        <button class="text-wrapper-3" type="button">Xem tất cả</button>
+                    </div>
+
+                    <article class="dng-lch-s-o">
+                        <div class="ngy-v-s-o">
+                            <div class="n-i-dung-2">--/--/----</div>
+                            <p class="n-i-dung-3">-- kg · -- cm</p>
+                        </div>
+
+                        <button class="chevron-right" type="button" aria-label="Xem chi tiết lần đo">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                                fill="#730364">
+                                <path d="M12.6,12L8,7.4L9.4,6l6,6l-6,6L8,16.6L12.6,12Z" />
+                            </svg>
+                        </button>
+                    </article>
+                </section>
+
+                <!-- THỰC ĐƠN TUẦN NÀY -->
+                <section id="weekly-meal-section" aria-labelledby="thuc-don-tuan">
+                    <div class="div-4">
+                        <h2 class="ti-u" id="thuc-don-tuan">Thực đơn tuần này</h2>
+                        <div class="text-wrapper-3" id="weekly-meal-date">
+                            Đang tải thực đơn...
+                        </div>
+                    </div>
+
+                    <!-- CHỌN NGÀY -->
+                    <nav class="group-3" aria-label="Chọn ngày trong tuần">
+                        <button class="frame-2" type="button" data-day-index="0" aria-pressed="false">
+                            <span class="text-wrapper-4">T2</span>
+                        </button>
+
+                        <button class="frame-3" type="button" data-day-index="1" aria-pressed="false">
+                            <span class="text-wrapper-5">T3</span>
+                        </button>
+
+                        <button class="frame-4" type="button" data-day-index="2" aria-pressed="false">
+                            <span class="text-wrapper-5">T4</span>
+                        </button>
+
+                        <button class="frame-5" type="button" data-day-index="3" aria-pressed="false">
+                            <span class="text-wrapper-5">T5</span>
+                        </button>
+
+                        <button class="frame-6" type="button" data-day-index="4" aria-pressed="false">
+                            <span class="text-wrapper-5">T6</span>
+                        </button>
+
+                        <button class="frame-7" type="button" data-day-index="5" aria-pressed="false">
+                            <span class="text-wrapper-5">T7</span>
+                        </button>
+
+                        <button class="frame-8" type="button" data-day-index="6" aria-pressed="false">
+                            <span class="text-wrapper-5">CN</span>
+                        </button>
+                    </nav>
+
+                    <!-- CÁC BỮA ĂN TRONG NGÀY -->
+                    <div class="thc-n-trong-ngy">
+
+                        <!-- BỮA SÁNG -->
+                        <article class="th-ba-n" data-meal-type="Bữa sáng" data-meal-card role="link" tabindex="0"
+                            aria-label="Xem chi tiết bữa sáng">
+
+                            <div class="div-3">
+                                <div class="img-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="#ff9000" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M12 2v8" />
+                                        <path d="m4.93 10.93 1.41 1.41" />
+                                        <path d="M2 18h2" />
+                                        <path d="M20 18h2" />
+                                        <path d="m19.07 10.93-1.41 1.41" />
+                                        <path d="M22 22H2" />
+                                        <path d="m8 6 4-4 4 4" />
+                                        <path d="M16 18a4 4 0 0 0-8 0" />
+                                    </svg>
+                                </div>
+                                <h3 class="t-n-b-a">BỮA SÁNG</h3>
+                            </div>
+
+                            <div class="mn-gi">
+                                <div class="m-n-n" data-meal-name>Đang tải món ăn...</div>
+                                <div class="m-n-n-2" data-meal-serving>Đang tải khẩu phần...</div>
+                            </div>
+
+                            <img class="image-removebg" data-meal-image src="" alt="Món ăn bữa sáng">
+                            <button class="meal-detail-btn" type="button" data-dish>
+                                Chi tiết món ăn
+                            </button>
+
+                        </article>
+
+                        <!-- BỮA TRƯA -->
+                        <article class="th-ba-n-2" data-meal-type="Bữa trưa" data-meal-card role="link" tabindex="0"
+                            aria-label="Xem chi tiết bữa trưa">
+
+                            <div class="div-3">
+                                <div class="img-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"
+                                        fill="#E84E20">
+                                        <path
+                                            d="M11,4V1h2V4H11Zm0,19V20h2v3H11Zm9-10V11h3v2H20ZM1,13V11H4v2H1ZM18.7,6.7L17.3,5.3l1.75-1.8L20.5,4.95L18.7,6.7ZM4.95,20.5L3.5,19.05L5.3,17.3l1.4,1.4L4.95,20.5Zm14.1,0L17.3,18.7l1.4-1.4l1.8,1.75L19.05,20.5ZM5.3,6.7L3.5,4.95L4.95,3.5L6.7,5.3L5.3,6.7Zm2.45,9.55Q6,14.5 6,12T7.75,7.75T12,6t4.25,1.75T18,12t-1.75,4.25T12,18T7.75,16.25Zm7.09-1.41Q16,13.68 16,12T14.84,9.16T12,8T9.16,9.16T8,12t1.16,2.84T12,16t2.84-1.16ZM12,12Z" />
+                                    </svg>
+                                </div>
+                                <h3 class="t-n-b-a-2">BỮA TRƯA</h3>
+                            </div>
+
+                            <div class="mn-gi">
+                                <div class="m-n-n-3" data-meal-name>Đang tải món ăn...</div>
+                                <div class="m-n-n-4" data-meal-serving>Đang tải khẩu phần...</div>
+                            </div>
+
+                            <img class="image-removebg-2" data-meal-image src="" alt="Món ăn bữa trưa">
+                            <button class="meal-detail-btn" type="button" data-dish>
+                                Chi tiết món ăn
+                            </button>
+
+                        </article>
+
+                        <!-- BỮA CHIỀU -->
+                        <article class="th-ba-n-3" data-meal-type="Bữa chiều" data-meal-card role="link" tabindex="0"
+                            aria-label="Xem chi tiết bữa chiều">
+
+                            <div class="div-3">
+                                <div class="img-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="#1c6d1e" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M12 10V2" />
+                                        <path d="m4.93 10.93 1.41 1.41" />
+                                        <path d="M2 18h2" />
+                                        <path d="M20 18h2" />
+                                        <path d="m19.07 10.93-1.41 1.41" />
+                                        <path d="M22 22H2" />
+                                        <path d="m16 6-4 4-4-4" />
+                                        <path d="M16 18a4 4 0 0 0-8 0" />
+                                    </svg>
+                                </div>
+                                <h3 class="t-n-b-a-3">BỮA CHIỀU</h3>
+                            </div>
+
+                            <div class="mn-gi">
+                                <div class="m-n-n-5" data-meal-name>Đang tải món ăn...</div>
+                                <div class="m-n-n-6" data-meal-serving>Đang tải khẩu phần...</div>
+                            </div>
+
+                            <img class="image-removebg-3" data-meal-image src="" alt="Món ăn bữa chiều">
+                            <button class="meal-detail-btn" type="button" data-dish>
+                                Chi tiết món ăn
+                            </button>
+
+                        </article>
+
+                        <!-- BỮA TỐI -->
+                        <article class="th-ba-n-4" data-meal-type="Bữa tối" data-meal-card role="link" tabindex="0"
+                            aria-label="Xem chi tiết bữa tối">
+
+                            <div class="div-3">
+                                <div class="img-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"
+                                        fill="#730364">
+                                        <path
+                                            d="M12.1,22Q10,22 8.16,21.2q-1.84-0.8-3.2-2.16T2.8,15.84T2,11.9Q2,8.25 4.33,5.46T10.25,2Q9.8,4.47 10.53,6.84t2.5,4.14t4.14,2.5T22,13.75q-0.65,3.6-3.45,5.93T12.1,22Zm0-2q2.2,0 4.07-1.1t2.95-3.02q-2.15-0.2-4.07-1.09T11.6,12.38T9.18,8.92T8.1,4.85Q6.18,5.93 5.09,7.81T4,11.9q0,3.38 2.36,5.74T12.1,20Z" />
+                                    </svg>
+                                </div>
+                                <h3 class="t-n-b-a-4">BỮA TỐI</h3>
+                            </div>
+
+                            <div class="mn-gi">
+                                <div class="m-n-n-7" data-meal-name>Đang tải món ăn...</div>
+                                <div class="m-n-n-8" data-meal-serving>Đang tải khẩu phần...</div>
+                            </div>
+
+                            <img class="image-removebg-4" data-meal-image src="" alt="Món ăn bữa tối">
+                            <button class="meal-detail-btn" type="button" data-dish>
+                                Chi tiết món ăn
+                            </button>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

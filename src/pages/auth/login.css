@@ -1,0 +1,383 @@
+.PAGE-TRANG-NG {
+    background-color: #ffffff;
+    overflow: hidden;
+    width: 100%;
+    min-width: 434px;
+    min-height: 932px;
+    position: relative;
+}
+
+.PAGE-TRANG-NG .hnh-nn {
+    position: absolute;
+    bottom: 250px;
+    left: 0;
+    width: 434px;
+    height: 720px;
+    aspect-ratio: 0.46;
+}
+
+.PAGE-TRANG-NG .rectangle {
+    top: 0;
+    width: 434px;
+    height: 932px;
+    background: linear-gradient(180deg,
+            rgba(255, 114, 196, 0) 7%,
+            rgba(115, 3, 100, 1) 100%);
+    position: absolute;
+    left: 0;
+}
+
+.PAGE-TRANG-NG .group {
+    position: absolute;
+    top: 446px;
+    left: 0;
+    width: 438px;
+    height: 562px;
+}
+
+.PAGE-TRANG-NG .div {
+    top: 0;
+    width: 434px;
+    height: 562px;
+    background-color: #ffffff;
+    border-radius: 70px;
+    position: absolute;
+    left: 0;
+}
+
+.PAGE-TRANG-NG .ng-nhp {
+    position: absolute;
+    top: 127px;
+    left: 27px;
+    width: 393px;
+    height: 194px;
+}
+
+.PAGE-TRANG-NG .rectangle-2 {
+    width: 96.54%;
+    height: 31.96%;
+    top: 12.89%;
+    background-color: #ffffff70;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #73036457;
+    position: absolute;
+    left: 0;
+}
+
+.PAGE-TRANG-NG .text-wrapper {
+    position: absolute;
+    width: 76.53%;
+    height: 10.31%;
+    top: 0;
+    left: 0;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-NG .text-wrapper-2 {
+    position: absolute;
+    width: 57.47%;
+    height: 9.79%;
+    top: 24.23%;
+    left: 6.55%;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #73036457;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-NG .rectangle-3 {
+    position: absolute;
+    width: 96.54%;
+    height: 31.96%;
+    top: 68.04%;
+    left: 0;
+    background-color: #ffffff70;
+    border-radius: 50px;
+    border: 1px solid;
+    border-color: #73036457;
+}
+
+.PAGE-TRANG-NG .text-wrapper-3 {
+    position: absolute;
+    width: 76.53%;
+    height: 10.31%;
+    top: 55.15%;
+    left: 0;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-NG .text-wrapper-4 {
+    position: absolute;
+    width: 57.47%;
+    height: 9.79%;
+    top: 79.38%;
+    left: 6.55%;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #73036457;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-NG .xem-mt-khu {
+    position: absolute;
+    width: 17.93%;
+    height: 12.37%;
+    top: 77.84%;
+    left: 82.07%;
+}
+
+.PAGE-TRANG-NG .group-2 {
+    position: relative;
+    width: 35.29%;
+    height: 66.67%;
+    top: 16.67%;
+}
+
+.PAGE-TRANG-NG .vector {
+    position: absolute;
+    width: 65.13%;
+    height: 72.92%;
+    top: 27.08%;
+    left: 34.87%;
+}
+
+.PAGE-TRANG-NG .img {
+    position: absolute;
+    width: 104.02%;
+    height: 106.25%;
+    top: -6.25%;
+    left: -4.02%;
+}
+
+.PAGE-TRANG-NG .text-wrapper-5 {
+    position: absolute;
+    top: 333px;
+    left: 27px;
+    width: 144px;
+    font-family: "Montserrat-Light", Helvetica;
+    font-weight: 300;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
+.PAGE-TRANG-NG .group-3 {
+    position: absolute;
+    top: 366px;
+    left: 27px;
+    width: 381px;
+    height: 53px;
+}
+
+.PAGE-TRANG-NG .rectangle-4 {
+    top: 0;
+    width: 379px;
+    height: 53px;
+    position: absolute;
+    left: 0;
+}
+
+.PAGE-TRANG-NG .text-wrapper-6 {
+    position: absolute;
+    top: 16px;
+    left: 98px;
+    width: 183px;
+    color: #ffffff;
+    font-size: 15px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.PAGE-TRANG-NG .b-m-ch-a-c-t-i-kho-n {
+    position: absolute;
+    top: 433px;
+    left: 76px;
+    width: 283px;
+    font-family: "Montserrat-Light", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 15px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.PAGE-TRANG-NG .span {
+    font-weight: 300;
+}
+
+.PAGE-TRANG-NG .text-wrapper-7 {
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+}
+
+.PAGE-TRANG-NG .text-wrapper-8 {
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.PAGE-TRANG-NG .group-4 {
+    position: absolute;
+    top: 20px;
+    left: 132px;
+    width: 173px;
+    height: 87px;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.PAGE-TRANG-NG .gemini-generated {
+    margin-left: 52px;
+    width: 63px;
+    height: 63px;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.PAGE-TRANG-NG .text-wrapper-9 {
+    width: 171px;
+    height: 23px;
+    color: #730364;
+    font-size: 25px;
+    white-space: nowrap;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.rectangle-4 {
+    width: 100%;
+    height: 55px;
+    background: #730364;
+    border-radius: 50px;
+}
+
+.password-toggle {
+    position: absolute;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    color: #730364;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 20;
+}
+
+.password-toggle {
+    position: absolute;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    color: #730364;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 20;
+}
+
+.password-toggle svg {
+    width: 22px;
+    height: 22px;
+}
+
+/* Input số điện thoại và mật khẩu */
+.PAGE-TRANG-NG .phone-input,
+.PAGE-TRANG-NG .password-input {
+    position: absolute;
+    left: 6.55%;
+    width: 57.47%;
+    height: 9.79%;
+
+    padding: 0;
+    margin: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    box-sizing: border-box;
+
+    font-family: "Montserrat-Regular", Helvetica;
+    font-size: 15px;
+    font-weight: 400;
+    color: #730364;
+}
+
+/* Giữ nguyên vị trí chữ cũ */
+.PAGE-TRANG-NG .phone-input {
+    top: 24.23%;
+}
+
+.PAGE-TRANG-NG .password-input {
+    top: 79.38%;
+}
+
+/* Màu placeholder */
+.PAGE-TRANG-NG .phone-input::placeholder,
+.PAGE-TRANG-NG .password-input::placeholder {
+    color: #73036457;
+    opacity: 1;
+}
+
+/* Viền tím khi nhập */
+.PAGE-TRANG-NG .rectangle-2,
+.PAGE-TRANG-NG .rectangle-3 {
+    transition: border-color 0.2s ease;
+}
+
+.PAGE-TRANG-NG .ng-nhp:has(.phone-input:focus) .rectangle-2,
+.PAGE-TRANG-NG .ng-nhp:has(.password-input:focus) .rectangle-3 {
+    border-color: #730364;
+    border-width: 1.5px;
+}
+
+/* ================================= */
+/* VIỀN VÀ CHỮ INPUT LOGIN */
+/* ================================= */
+
+/* SỐ ĐIỆN THOẠI */
+.PAGE-TRANG-NG .ng-nhp:has(.phone-input:focus) .rectangle-2,
+.PAGE-TRANG-NG .ng-nhp:has(.phone-input:not(:placeholder-shown)) .rectangle-2 {
+    border: 1.5px solid #730364 !important;
+}
+
+.PAGE-TRANG-NG .phone-input {
+    color: #730364 !important;
+}
+
+/* MẬT KHẨU */
+.PAGE-TRANG-NG .ng-nhp:has(.password-input:focus) .rectangle-3,
+.PAGE-TRANG-NG .ng-nhp:has(.password-input:not(:placeholder-shown)) .rectangle-3 {
+    border: 1.5px solid #730364 !important;
+}
+
+.PAGE-TRANG-NG .password-input {
+    color: #730364 !important;
+}

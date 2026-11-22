@@ -1,0 +1,2211 @@
+﻿nutrition_id,menu_id,nutrient_name,nutrient_benefit
+1,MN0001,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2,MN0001,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+3,MN0001,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+4,MN0001,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+5,MN0002,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+6,MN0002,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+7,MN0002,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+8,MN0002,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+9,MN0003,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+10,MN0003,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+11,MN0003,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+12,MN0003,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+13,MN0004,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+14,MN0004,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+15,MN0004,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+16,MN0004,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+17,MN0005,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+18,MN0005,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+19,MN0005,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+20,MN0005,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+21,MN0006,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+22,MN0006,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+23,MN0006,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+24,MN0006,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+25,MN0007,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+26,MN0007,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+27,MN0007,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+28,MN0007,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+29,MN0008,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+30,MN0008,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+31,MN0008,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+32,MN0008,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+33,MN0009,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+34,MN0009,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+35,MN0009,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+36,MN0009,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+37,MN0010,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+38,MN0010,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+39,MN0010,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+40,MN0010,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+41,MN0011,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+42,MN0011,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+43,MN0011,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+44,MN0011,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+45,MN0012,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+46,MN0012,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+47,MN0012,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+48,MN0012,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+49,MN0013,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+50,MN0013,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+51,MN0013,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+52,MN0013,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+53,MN0014,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+54,MN0014,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+55,MN0014,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+56,MN0014,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+57,MN0015,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+58,MN0015,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+59,MN0015,Vitamin B6,Tham gia chuyển hóa protein và hỗ trợ hoạt động của hệ thần kinh.
+60,MN0015,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+61,MN0016,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+62,MN0016,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+63,MN0016,Folate (Vitamin B9),Tham gia quá trình tạo tế bào mới và hình thành hồng cầu.
+64,MN0016,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+65,MN0017,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+66,MN0017,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+67,MN0017,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+68,MN0018,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+69,MN0018,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+70,MN0018,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+71,MN0019,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+72,MN0019,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+73,MN0019,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+74,MN0019,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+75,MN0020,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+76,MN0020,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+77,MN0020,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+78,MN0020,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+79,MN0021,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+80,MN0021,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+81,MN0021,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+82,MN0021,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+83,MN0022,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+84,MN0022,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+85,MN0022,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+86,MN0022,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+87,MN0023,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+88,MN0023,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+89,MN0023,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+90,MN0023,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+91,MN0024,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+92,MN0024,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+93,MN0024,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+94,MN0024,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+95,MN0025,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+96,MN0025,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+97,MN0025,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+98,MN0025,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+99,MN0026,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+100,MN0026,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+101,MN0026,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+102,MN0026,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+103,MN0027,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+104,MN0027,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+105,MN0027,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+106,MN0027,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+107,MN0028,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+108,MN0028,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+109,MN0028,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+110,MN0028,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+111,MN0029,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+112,MN0029,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+113,MN0029,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+114,MN0029,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+115,MN0030,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+116,MN0030,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+117,MN0030,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+118,MN0030,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+119,MN0031,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+120,MN0031,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+121,MN0031,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+122,MN0031,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+123,MN0032,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+124,MN0032,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+125,MN0032,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+126,MN0032,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+127,MN0033,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+128,MN0033,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+129,MN0033,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+130,MN0033,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+131,MN0034,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+132,MN0034,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+133,MN0034,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+134,MN0034,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+135,MN0035,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+136,MN0035,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+137,MN0035,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+138,MN0035,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+139,MN0036,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+140,MN0036,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+141,MN0036,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+142,MN0036,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+143,MN0037,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+144,MN0037,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+145,MN0037,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+146,MN0037,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+147,MN0038,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+148,MN0038,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+149,MN0038,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+150,MN0038,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+151,MN0039,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+152,MN0039,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+153,MN0039,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+154,MN0039,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+155,MN0040,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+156,MN0040,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+157,MN0040,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+158,MN0040,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+159,MN0041,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+160,MN0041,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+161,MN0041,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+162,MN0041,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+163,MN0042,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+164,MN0042,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+165,MN0042,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+166,MN0042,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+167,MN0043,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+168,MN0043,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+169,MN0043,Vitamin B6,Tham gia chuyển hóa protein và hỗ trợ hoạt động của hệ thần kinh.
+170,MN0043,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+171,MN0044,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+172,MN0044,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+173,MN0044,Folate (Vitamin B9),Tham gia quá trình tạo tế bào mới và hình thành hồng cầu.
+174,MN0044,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+175,MN0045,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+176,MN0045,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+177,MN0045,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+178,MN0046,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+179,MN0046,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+180,MN0046,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+181,MN0047,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+182,MN0047,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+183,MN0047,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+184,MN0047,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+185,MN0048,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+186,MN0048,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+187,MN0048,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+188,MN0048,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+189,MN0049,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+190,MN0049,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+191,MN0049,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+192,MN0049,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+193,MN0050,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+194,MN0050,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+195,MN0050,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+196,MN0050,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+197,MN0051,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+198,MN0051,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+199,MN0051,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+200,MN0051,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+201,MN0052,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+202,MN0052,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+203,MN0052,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+204,MN0052,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+205,MN0053,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+206,MN0053,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+207,MN0053,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+208,MN0053,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+209,MN0054,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+210,MN0054,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+211,MN0054,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+212,MN0054,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+213,MN0055,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+214,MN0055,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+215,MN0055,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+216,MN0055,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+217,MN0056,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+218,MN0056,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+219,MN0056,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+220,MN0056,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+221,MN0057,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+222,MN0057,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+223,MN0057,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+224,MN0057,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+225,MN0058,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+226,MN0058,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+227,MN0058,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+228,MN0058,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+229,MN0059,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+230,MN0059,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+231,MN0059,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+232,MN0059,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+233,MN0060,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+234,MN0060,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+235,MN0060,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+236,MN0060,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+237,MN0061,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+238,MN0061,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+239,MN0061,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+240,MN0061,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+241,MN0062,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+242,MN0062,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+243,MN0062,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+244,MN0062,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+245,MN0063,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+246,MN0063,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+247,MN0063,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+248,MN0063,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+249,MN0064,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+250,MN0064,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+251,MN0064,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+252,MN0064,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+253,MN0065,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+254,MN0065,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+255,MN0065,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+256,MN0065,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+257,MN0066,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+258,MN0066,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+259,MN0066,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+260,MN0066,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+261,MN0067,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+262,MN0067,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+263,MN0067,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+264,MN0067,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+265,MN0068,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+266,MN0068,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+267,MN0068,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+268,MN0068,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+269,MN0069,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+270,MN0069,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+271,MN0069,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+272,MN0069,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+273,MN0070,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+274,MN0070,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+275,MN0070,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+276,MN0070,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+277,MN0071,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+278,MN0071,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+279,MN0071,Vitamin B6,Tham gia chuyển hóa protein và hỗ trợ hoạt động của hệ thần kinh.
+280,MN0071,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+281,MN0072,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+282,MN0072,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+283,MN0072,Folate (Vitamin B9),Tham gia quá trình tạo tế bào mới và hình thành hồng cầu.
+284,MN0072,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+285,MN0073,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+286,MN0073,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+287,MN0073,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+288,MN0074,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+289,MN0074,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+290,MN0074,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+291,MN0075,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+292,MN0075,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+293,MN0075,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+294,MN0075,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+295,MN0076,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+296,MN0076,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+297,MN0076,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+298,MN0076,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+299,MN0077,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+300,MN0077,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+301,MN0077,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+302,MN0077,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+303,MN0078,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+304,MN0078,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+305,MN0078,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+306,MN0078,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+307,MN0079,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+308,MN0079,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+309,MN0079,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+310,MN0079,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+311,MN0080,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+312,MN0080,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+313,MN0080,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+314,MN0080,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+315,MN0081,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+316,MN0081,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+317,MN0081,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+318,MN0081,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+319,MN0082,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+320,MN0082,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+321,MN0082,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+322,MN0082,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+323,MN0083,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+324,MN0083,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+325,MN0083,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+326,MN0083,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+327,MN0084,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+328,MN0084,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+329,MN0084,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+330,MN0084,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+331,MN0085,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+332,MN0085,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+333,MN0085,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+334,MN0085,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+335,MN0086,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+336,MN0086,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+337,MN0086,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+338,MN0086,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+339,MN0087,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+340,MN0087,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+341,MN0087,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+342,MN0087,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+343,MN0088,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+344,MN0088,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+345,MN0088,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+346,MN0088,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+347,MN0089,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+348,MN0089,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+349,MN0089,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+350,MN0089,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+351,MN0090,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+352,MN0090,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+353,MN0090,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+354,MN0090,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+355,MN0091,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+356,MN0091,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+357,MN0091,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+358,MN0091,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+359,MN0092,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+360,MN0092,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+361,MN0092,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+362,MN0092,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+363,MN0093,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+364,MN0093,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+365,MN0093,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+366,MN0093,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+367,MN0094,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+368,MN0094,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+369,MN0094,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+370,MN0094,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+371,MN0095,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+372,MN0095,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+373,MN0095,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+374,MN0095,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+375,MN0096,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+376,MN0096,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+377,MN0096,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+378,MN0096,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+379,MN0097,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+380,MN0097,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+381,MN0097,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+382,MN0097,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+383,MN0098,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+384,MN0098,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+385,MN0098,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+386,MN0098,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+387,MN0099,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+388,MN0099,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+389,MN0099,Vitamin B6,Tham gia chuyển hóa protein và hỗ trợ hoạt động của hệ thần kinh.
+390,MN0099,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+391,MN0100,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+392,MN0100,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+393,MN0100,Folate (Vitamin B9),Tham gia quá trình tạo tế bào mới và hình thành hồng cầu.
+394,MN0100,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+395,MN0101,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+396,MN0101,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+397,MN0101,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+398,MN0102,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+399,MN0102,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+400,MN0102,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+401,MN0103,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+402,MN0103,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+403,MN0103,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+404,MN0103,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+405,MN0104,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+406,MN0104,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+407,MN0104,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+408,MN0104,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+409,MN0105,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+410,MN0105,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+411,MN0105,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+412,MN0105,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+413,MN0106,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+414,MN0106,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+415,MN0106,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+416,MN0106,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+417,MN0107,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+418,MN0107,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+419,MN0107,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+420,MN0107,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+421,MN0108,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+422,MN0108,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+423,MN0108,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+424,MN0108,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+425,MN0109,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+426,MN0109,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+427,MN0109,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+428,MN0109,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+429,MN0110,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+430,MN0110,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+431,MN0110,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+432,MN0110,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+433,MN0111,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+434,MN0111,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+435,MN0111,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+436,MN0111,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+437,MN0112,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+438,MN0112,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+439,MN0112,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+440,MN0112,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+441,MN0113,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+442,MN0113,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+443,MN0113,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+444,MN0113,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+445,MN0114,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+446,MN0114,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+447,MN0114,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+448,MN0114,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+449,MN0115,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+450,MN0115,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+451,MN0115,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+452,MN0115,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+453,MN0116,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+454,MN0116,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+455,MN0116,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+456,MN0116,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+457,MN0117,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+458,MN0117,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+459,MN0117,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+460,MN0117,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+461,MN0118,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+462,MN0118,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+463,MN0118,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+464,MN0118,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+465,MN0119,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+466,MN0119,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+467,MN0119,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+468,MN0119,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+469,MN0120,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+470,MN0120,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+471,MN0120,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+472,MN0120,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+473,MN0121,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+474,MN0121,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+475,MN0121,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+476,MN0121,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+477,MN0122,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+478,MN0122,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+479,MN0122,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+480,MN0122,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+481,MN0123,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+482,MN0123,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+483,MN0123,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+484,MN0123,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+485,MN0124,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+486,MN0124,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+487,MN0124,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+488,MN0124,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+489,MN0125,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+490,MN0125,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+491,MN0125,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+492,MN0125,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+493,MN0126,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+494,MN0126,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+495,MN0126,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+496,MN0126,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+497,MN0127,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+498,MN0127,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+499,MN0127,Vitamin B6,Tham gia chuyển hóa protein và hỗ trợ hoạt động của hệ thần kinh.
+500,MN0127,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+501,MN0128,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+502,MN0128,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+503,MN0128,Folate (Vitamin B9),Tham gia quá trình tạo tế bào mới và hình thành hồng cầu.
+504,MN0128,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+505,MN0129,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+506,MN0129,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+507,MN0129,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+508,MN0130,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+509,MN0130,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+510,MN0130,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+511,MN0131,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+512,MN0131,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+513,MN0131,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+514,MN0131,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+515,MN0132,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+516,MN0132,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+517,MN0132,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+518,MN0132,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+519,MN0133,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+520,MN0133,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+521,MN0133,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+522,MN0133,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+523,MN0134,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+524,MN0134,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+525,MN0134,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+526,MN0134,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+527,MN0135,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+528,MN0135,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+529,MN0135,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+530,MN0135,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+531,MN0136,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+532,MN0136,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+533,MN0136,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+534,MN0136,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+535,MN0137,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+536,MN0137,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+537,MN0137,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+538,MN0137,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+539,MN0138,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+540,MN0138,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+541,MN0138,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+542,MN0138,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+543,MN0139,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+544,MN0139,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+545,MN0139,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+546,MN0139,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+547,MN0140,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+548,MN0140,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+549,MN0140,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+550,MN0140,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+551,MN0141,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+552,MN0141,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+553,MN0141,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+554,MN0141,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+555,MN0142,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+556,MN0142,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+557,MN0142,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+558,MN0142,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+559,MN0143,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+560,MN0143,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+561,MN0143,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+562,MN0143,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+563,MN0144,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+564,MN0144,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+565,MN0144,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+566,MN0144,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+567,MN0145,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+568,MN0145,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+569,MN0145,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+570,MN0145,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+571,MN0146,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+572,MN0146,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+573,MN0146,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+574,MN0146,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+575,MN0147,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+576,MN0147,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+577,MN0147,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+578,MN0147,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+579,MN0148,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+580,MN0148,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+581,MN0148,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+582,MN0148,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+583,MN0149,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+584,MN0149,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+585,MN0149,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+586,MN0149,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+587,MN0150,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+588,MN0150,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+589,MN0150,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+590,MN0150,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+591,MN0151,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+592,MN0151,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+593,MN0151,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+594,MN0151,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+595,MN0152,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+596,MN0152,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+597,MN0152,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+598,MN0152,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+599,MN0153,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+600,MN0153,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+601,MN0153,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+602,MN0153,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+603,MN0154,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+604,MN0154,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+605,MN0154,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+606,MN0154,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+607,MN0155,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+608,MN0155,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+609,MN0155,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+610,MN0155,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+611,MN0156,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+612,MN0156,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+613,MN0156,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+614,MN0156,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+615,MN0157,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+616,MN0157,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+617,MN0157,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+618,MN0158,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+619,MN0158,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+620,MN0158,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+621,MN0159,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+622,MN0159,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+623,MN0159,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+624,MN0159,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+625,MN0160,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+626,MN0160,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+627,MN0160,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+628,MN0160,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+629,MN0161,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+630,MN0161,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+631,MN0161,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+632,MN0161,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+633,MN0162,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+634,MN0162,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+635,MN0162,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+636,MN0162,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+637,MN0163,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+638,MN0163,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+639,MN0163,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+640,MN0163,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+641,MN0164,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+642,MN0164,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+643,MN0164,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+644,MN0164,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+645,MN0165,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+646,MN0165,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+647,MN0165,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+648,MN0165,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+649,MN0166,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+650,MN0166,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+651,MN0166,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+652,MN0166,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+653,MN0167,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+654,MN0167,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+655,MN0167,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+656,MN0167,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+657,MN0168,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+658,MN0168,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+659,MN0168,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+660,MN0168,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+661,MN0169,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+662,MN0169,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+663,MN0169,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+664,MN0169,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+665,MN0170,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+666,MN0170,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+667,MN0170,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+668,MN0170,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+669,MN0171,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+670,MN0171,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+671,MN0171,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+672,MN0171,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+673,MN0172,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+674,MN0172,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+675,MN0172,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+676,MN0172,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+677,MN0173,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+678,MN0173,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+679,MN0173,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+680,MN0173,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+681,MN0174,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+682,MN0174,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+683,MN0174,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+684,MN0174,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+685,MN0175,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+686,MN0175,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+687,MN0175,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+688,MN0175,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+689,MN0176,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+690,MN0176,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+691,MN0176,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+692,MN0176,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+693,MN0177,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+694,MN0177,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+695,MN0177,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+696,MN0177,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+697,MN0178,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+698,MN0178,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+699,MN0178,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+700,MN0178,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+701,MN0179,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+702,MN0179,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+703,MN0179,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+704,MN0179,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+705,MN0180,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+706,MN0180,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+707,MN0180,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+708,MN0180,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+709,MN0181,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+710,MN0181,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+711,MN0181,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+712,MN0181,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+713,MN0182,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+714,MN0182,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+715,MN0182,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+716,MN0182,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+717,MN0183,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+718,MN0183,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+719,MN0183,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+720,MN0183,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+721,MN0184,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+722,MN0184,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+723,MN0184,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+724,MN0184,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+725,MN0185,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+726,MN0185,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+727,MN0185,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+728,MN0186,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+729,MN0186,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+730,MN0186,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+731,MN0187,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+732,MN0187,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+733,MN0187,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+734,MN0187,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+735,MN0188,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+736,MN0188,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+737,MN0188,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+738,MN0188,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+739,MN0189,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+740,MN0189,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+741,MN0189,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+742,MN0189,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+743,MN0190,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+744,MN0190,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+745,MN0190,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+746,MN0190,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+747,MN0191,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+748,MN0191,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+749,MN0191,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+750,MN0191,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+751,MN0192,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+752,MN0192,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+753,MN0192,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+754,MN0192,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+755,MN0193,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+756,MN0193,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+757,MN0193,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+758,MN0193,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+759,MN0194,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+760,MN0194,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+761,MN0194,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+762,MN0194,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+763,MN0195,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+764,MN0195,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+765,MN0195,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+766,MN0195,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+767,MN0196,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+768,MN0196,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+769,MN0196,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+770,MN0196,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+771,MN0197,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+772,MN0197,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+773,MN0197,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+774,MN0197,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+775,MN0198,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+776,MN0198,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+777,MN0198,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+778,MN0198,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+779,MN0199,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+780,MN0199,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+781,MN0199,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+782,MN0199,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+783,MN0200,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+784,MN0200,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+785,MN0200,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+786,MN0200,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+787,MN0201,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+788,MN0201,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+789,MN0201,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+790,MN0201,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+791,MN0202,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+792,MN0202,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+793,MN0202,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+794,MN0202,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+795,MN0203,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+796,MN0203,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+797,MN0203,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+798,MN0203,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+799,MN0204,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+800,MN0204,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+801,MN0204,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+802,MN0204,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+803,MN0205,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+804,MN0205,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+805,MN0205,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+806,MN0205,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+807,MN0206,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+808,MN0206,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+809,MN0206,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+810,MN0206,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+811,MN0207,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+812,MN0207,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+813,MN0207,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+814,MN0207,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+815,MN0208,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+816,MN0208,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+817,MN0208,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+818,MN0208,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+819,MN0209,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+820,MN0209,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+821,MN0209,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+822,MN0209,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+823,MN0210,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+824,MN0210,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+825,MN0210,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+826,MN0210,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+827,MN0211,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+828,MN0211,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+829,MN0211,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+830,MN0211,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+831,MN0212,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+832,MN0212,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+833,MN0212,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+834,MN0212,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+835,MN0213,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+836,MN0213,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+837,MN0213,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+838,MN0214,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+839,MN0214,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+840,MN0214,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+841,MN0215,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+842,MN0215,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+843,MN0215,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+844,MN0215,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+845,MN0216,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+846,MN0216,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+847,MN0216,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+848,MN0216,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+849,MN0217,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+850,MN0217,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+851,MN0217,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+852,MN0217,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+853,MN0218,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+854,MN0218,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+855,MN0218,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+856,MN0218,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+857,MN0219,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+858,MN0219,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+859,MN0219,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+860,MN0219,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+861,MN0220,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+862,MN0220,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+863,MN0220,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+864,MN0220,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+865,MN0221,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+866,MN0221,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+867,MN0221,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+868,MN0221,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+869,MN0222,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+870,MN0222,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+871,MN0222,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+872,MN0222,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+873,MN0223,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+874,MN0223,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+875,MN0223,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+876,MN0223,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+877,MN0224,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+878,MN0224,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+879,MN0224,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+880,MN0224,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+881,MN0225,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+882,MN0225,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+883,MN0225,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+884,MN0225,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+885,MN0226,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+886,MN0226,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+887,MN0226,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+888,MN0226,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+889,MN0227,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+890,MN0227,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+891,MN0227,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+892,MN0227,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+893,MN0228,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+894,MN0228,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+895,MN0228,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+896,MN0228,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+897,MN0229,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+898,MN0229,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+899,MN0229,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+900,MN0229,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+901,MN0230,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+902,MN0230,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+903,MN0230,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+904,MN0230,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+905,MN0231,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+906,MN0231,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+907,MN0231,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+908,MN0231,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+909,MN0232,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+910,MN0232,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+911,MN0232,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+912,MN0232,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+913,MN0233,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+914,MN0233,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+915,MN0233,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+916,MN0233,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+917,MN0234,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+918,MN0234,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+919,MN0234,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+920,MN0234,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+921,MN0235,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+922,MN0235,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+923,MN0235,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+924,MN0235,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+925,MN0236,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+926,MN0236,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+927,MN0236,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+928,MN0236,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+929,MN0237,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+930,MN0237,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+931,MN0237,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+932,MN0237,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+933,MN0238,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+934,MN0238,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+935,MN0238,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+936,MN0238,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+937,MN0239,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+938,MN0239,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+939,MN0239,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+940,MN0239,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+941,MN0240,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+942,MN0240,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+943,MN0240,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+944,MN0240,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+945,MN0241,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+946,MN0241,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+947,MN0241,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+948,MN0242,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+949,MN0242,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+950,MN0242,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+951,MN0243,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+952,MN0243,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+953,MN0243,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+954,MN0243,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+955,MN0244,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+956,MN0244,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+957,MN0244,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+958,MN0244,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+959,MN0245,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+960,MN0245,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+961,MN0245,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+962,MN0245,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+963,MN0246,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+964,MN0246,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+965,MN0246,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+966,MN0246,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+967,MN0247,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+968,MN0247,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+969,MN0247,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+970,MN0247,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+971,MN0248,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+972,MN0248,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+973,MN0248,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+974,MN0248,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+975,MN0249,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+976,MN0249,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+977,MN0249,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+978,MN0249,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+979,MN0250,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+980,MN0250,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+981,MN0250,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+982,MN0250,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+983,MN0251,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+984,MN0251,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+985,MN0251,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+986,MN0251,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+987,MN0252,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+988,MN0252,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+989,MN0252,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+990,MN0252,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+991,MN0253,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+992,MN0253,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+993,MN0253,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+994,MN0253,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+995,MN0254,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+996,MN0254,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+997,MN0254,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+998,MN0254,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+999,MN0255,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1000,MN0255,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1001,MN0255,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1002,MN0255,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1003,MN0256,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1004,MN0256,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1005,MN0256,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1006,MN0256,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1007,MN0257,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1008,MN0257,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1009,MN0257,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1010,MN0257,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1011,MN0258,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1012,MN0258,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1013,MN0258,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1014,MN0258,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1015,MN0259,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1016,MN0259,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1017,MN0259,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1018,MN0259,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1019,MN0260,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1020,MN0260,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1021,MN0260,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1022,MN0260,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1023,MN0261,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1024,MN0261,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1025,MN0261,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1026,MN0261,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1027,MN0262,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1028,MN0262,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1029,MN0262,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1030,MN0262,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1031,MN0263,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1032,MN0263,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1033,MN0263,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1034,MN0263,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1035,MN0264,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1036,MN0264,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1037,MN0264,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1038,MN0264,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1039,MN0265,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1040,MN0265,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1041,MN0265,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1042,MN0265,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1043,MN0266,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1044,MN0266,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1045,MN0266,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1046,MN0266,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1047,MN0267,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1048,MN0267,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1049,MN0267,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1050,MN0267,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1051,MN0268,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1052,MN0268,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1053,MN0268,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1054,MN0268,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1055,MN0269,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1056,MN0269,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1057,MN0269,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1058,MN0270,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1059,MN0270,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1060,MN0270,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1061,MN0271,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1062,MN0271,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1063,MN0271,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1064,MN0271,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1065,MN0272,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1066,MN0272,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1067,MN0272,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1068,MN0272,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1069,MN0273,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1070,MN0273,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1071,MN0273,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1072,MN0273,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1073,MN0274,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1074,MN0274,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1075,MN0274,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1076,MN0274,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1077,MN0275,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1078,MN0275,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1079,MN0275,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1080,MN0275,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1081,MN0276,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1082,MN0276,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1083,MN0276,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1084,MN0276,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1085,MN0277,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1086,MN0277,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1087,MN0277,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1088,MN0277,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1089,MN0278,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1090,MN0278,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1091,MN0278,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1092,MN0278,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1093,MN0279,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1094,MN0279,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1095,MN0279,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1096,MN0279,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1097,MN0280,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1098,MN0280,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1099,MN0280,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1100,MN0280,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1101,MN0281,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1102,MN0281,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1103,MN0281,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1104,MN0281,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1105,MN0282,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1106,MN0282,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1107,MN0282,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1108,MN0282,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1109,MN0283,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1110,MN0283,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1111,MN0283,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1112,MN0283,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1113,MN0284,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1114,MN0284,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1115,MN0284,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1116,MN0284,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1117,MN0285,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1118,MN0285,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1119,MN0285,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1120,MN0285,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1121,MN0286,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1122,MN0286,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1123,MN0286,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1124,MN0286,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1125,MN0287,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1126,MN0287,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1127,MN0287,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1128,MN0287,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1129,MN0288,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1130,MN0288,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1131,MN0288,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1132,MN0288,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1133,MN0289,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1134,MN0289,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1135,MN0289,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1136,MN0289,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1137,MN0290,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1138,MN0290,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1139,MN0290,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1140,MN0290,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1141,MN0291,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1142,MN0291,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1143,MN0291,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1144,MN0291,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1145,MN0292,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1146,MN0292,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1147,MN0292,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1148,MN0292,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1149,MN0293,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1150,MN0293,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1151,MN0293,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1152,MN0293,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1153,MN0294,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1154,MN0294,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1155,MN0294,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1156,MN0294,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1157,MN0295,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1158,MN0295,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1159,MN0295,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1160,MN0295,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1161,MN0296,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1162,MN0296,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1163,MN0296,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1164,MN0296,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1165,MN0297,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1166,MN0297,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1167,MN0297,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1168,MN0297,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1169,MN0298,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1170,MN0298,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1171,MN0298,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1172,MN0298,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1173,MN0299,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1174,MN0299,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1175,MN0299,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1176,MN0299,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1177,MN0300,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1178,MN0300,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1179,MN0300,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1180,MN0301,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1181,MN0301,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1182,MN0301,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1183,MN0301,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1184,MN0302,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1185,MN0302,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1186,MN0302,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1187,MN0302,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1188,MN0303,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1189,MN0303,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1190,MN0303,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1191,MN0303,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1192,MN0304,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1193,MN0304,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1194,MN0304,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1195,MN0304,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1196,MN0305,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1197,MN0305,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1198,MN0305,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1199,MN0305,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1200,MN0306,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1201,MN0306,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1202,MN0306,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1203,MN0306,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1204,MN0307,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1205,MN0307,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1206,MN0307,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1207,MN0307,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1208,MN0308,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1209,MN0308,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1210,MN0308,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1211,MN0308,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1212,MN0309,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1213,MN0309,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1214,MN0309,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1215,MN0309,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1216,MN0310,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1217,MN0310,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1218,MN0310,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1219,MN0310,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1220,MN0311,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1221,MN0311,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1222,MN0311,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1223,MN0311,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1224,MN0312,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1225,MN0312,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1226,MN0312,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1227,MN0312,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1228,MN0313,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1229,MN0313,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1230,MN0313,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1231,MN0313,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1232,MN0314,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1233,MN0314,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1234,MN0314,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1235,MN0314,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1236,MN0315,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1237,MN0315,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1238,MN0315,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1239,MN0315,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1240,MN0316,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1241,MN0316,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1242,MN0316,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1243,MN0316,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1244,MN0317,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1245,MN0317,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1246,MN0317,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1247,MN0317,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1248,MN0318,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1249,MN0318,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1250,MN0318,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1251,MN0318,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1252,MN0319,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1253,MN0319,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1254,MN0319,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1255,MN0319,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1256,MN0320,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1257,MN0320,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1258,MN0320,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1259,MN0320,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1260,MN0321,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1261,MN0321,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1262,MN0321,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1263,MN0321,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1264,MN0322,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1265,MN0322,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1266,MN0322,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1267,MN0322,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1268,MN0323,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1269,MN0323,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1270,MN0323,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1271,MN0323,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1272,MN0324,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1273,MN0324,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1274,MN0324,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1275,MN0324,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1276,MN0325,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1277,MN0325,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1278,MN0325,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1279,MN0325,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1280,MN0326,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1281,MN0326,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1282,MN0326,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1283,MN0326,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1284,MN0327,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1285,MN0327,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1286,MN0327,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1287,MN0327,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1288,MN0328,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1289,MN0328,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1290,MN0328,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1291,MN0329,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1292,MN0329,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1293,MN0329,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1294,MN0329,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1295,MN0330,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1296,MN0330,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1297,MN0330,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1298,MN0330,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1299,MN0331,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1300,MN0331,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1301,MN0331,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1302,MN0331,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1303,MN0332,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1304,MN0332,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1305,MN0332,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1306,MN0332,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1307,MN0333,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1308,MN0333,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1309,MN0333,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1310,MN0333,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1311,MN0334,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1312,MN0334,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1313,MN0334,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1314,MN0334,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1315,MN0335,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1316,MN0335,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1317,MN0335,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1318,MN0335,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1319,MN0336,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1320,MN0336,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1321,MN0336,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1322,MN0336,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1323,MN0337,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1324,MN0337,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1325,MN0337,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1326,MN0337,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1327,MN0338,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1328,MN0338,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1329,MN0338,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1330,MN0338,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1331,MN0339,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1332,MN0339,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1333,MN0339,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1334,MN0339,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1335,MN0340,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1336,MN0340,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1337,MN0340,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1338,MN0340,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1339,MN0341,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1340,MN0341,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1341,MN0341,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1342,MN0341,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1343,MN0342,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1344,MN0342,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1345,MN0342,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1346,MN0342,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1347,MN0343,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1348,MN0343,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1349,MN0343,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1350,MN0343,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1351,MN0344,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1352,MN0344,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1353,MN0344,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1354,MN0344,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1355,MN0345,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1356,MN0345,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1357,MN0345,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1358,MN0345,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1359,MN0346,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1360,MN0346,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1361,MN0346,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1362,MN0346,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1363,MN0347,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1364,MN0347,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1365,MN0347,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1366,MN0347,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1367,MN0348,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1368,MN0348,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1369,MN0348,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1370,MN0348,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1371,MN0349,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1372,MN0349,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1373,MN0349,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1374,MN0349,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1375,MN0350,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1376,MN0350,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1377,MN0350,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1378,MN0350,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1379,MN0351,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1380,MN0351,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1381,MN0351,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1382,MN0351,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1383,MN0352,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1384,MN0352,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1385,MN0352,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1386,MN0352,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1387,MN0353,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1388,MN0353,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1389,MN0353,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1390,MN0353,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1391,MN0354,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1392,MN0354,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1393,MN0354,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1394,MN0354,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1395,MN0355,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1396,MN0355,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1397,MN0355,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1398,MN0355,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1399,MN0356,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1400,MN0356,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1401,MN0356,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1402,MN0357,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1403,MN0357,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1404,MN0357,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1405,MN0357,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1406,MN0358,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1407,MN0358,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1408,MN0358,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1409,MN0358,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1410,MN0359,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1411,MN0359,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1412,MN0359,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1413,MN0359,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1414,MN0360,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1415,MN0360,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1416,MN0360,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1417,MN0360,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1418,MN0361,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1419,MN0361,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1420,MN0361,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1421,MN0361,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1422,MN0362,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1423,MN0362,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1424,MN0362,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1425,MN0362,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1426,MN0363,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1427,MN0363,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1428,MN0363,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1429,MN0363,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1430,MN0364,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1431,MN0364,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1432,MN0364,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1433,MN0364,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1434,MN0365,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1435,MN0365,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1436,MN0365,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1437,MN0365,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1438,MN0366,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1439,MN0366,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1440,MN0366,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1441,MN0366,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1442,MN0367,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1443,MN0367,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1444,MN0367,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1445,MN0367,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1446,MN0368,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1447,MN0368,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1448,MN0368,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1449,MN0368,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1450,MN0369,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1451,MN0369,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1452,MN0369,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1453,MN0369,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1454,MN0370,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1455,MN0370,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1456,MN0370,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1457,MN0370,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1458,MN0371,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1459,MN0371,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1460,MN0371,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1461,MN0371,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1462,MN0372,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1463,MN0372,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1464,MN0372,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1465,MN0372,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1466,MN0373,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1467,MN0373,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1468,MN0373,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1469,MN0373,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1470,MN0374,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1471,MN0374,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1472,MN0374,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1473,MN0374,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1474,MN0375,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1475,MN0375,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1476,MN0375,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1477,MN0375,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1478,MN0376,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1479,MN0376,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1480,MN0376,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1481,MN0376,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1482,MN0377,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1483,MN0377,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1484,MN0377,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1485,MN0377,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1486,MN0378,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1487,MN0378,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1488,MN0378,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1489,MN0378,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1490,MN0379,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1491,MN0379,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1492,MN0379,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1493,MN0379,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1494,MN0380,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1495,MN0380,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1496,MN0380,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1497,MN0380,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1498,MN0381,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1499,MN0381,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1500,MN0381,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1501,MN0381,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1502,MN0382,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1503,MN0382,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1504,MN0382,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1505,MN0382,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1506,MN0383,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1507,MN0383,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1508,MN0383,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1509,MN0383,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1510,MN0384,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1511,MN0384,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1512,MN0384,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1513,MN0385,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1514,MN0385,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1515,MN0385,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1516,MN0385,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1517,MN0386,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1518,MN0386,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1519,MN0386,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1520,MN0386,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1521,MN0387,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1522,MN0387,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1523,MN0387,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1524,MN0387,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1525,MN0388,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1526,MN0388,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1527,MN0388,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1528,MN0388,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1529,MN0389,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1530,MN0389,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1531,MN0389,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1532,MN0389,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1533,MN0390,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1534,MN0390,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1535,MN0390,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1536,MN0390,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1537,MN0391,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1538,MN0391,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1539,MN0391,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1540,MN0391,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1541,MN0392,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1542,MN0392,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1543,MN0392,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1544,MN0392,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1545,MN0393,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1546,MN0393,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1547,MN0393,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1548,MN0393,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1549,MN0394,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1550,MN0394,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1551,MN0394,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1552,MN0394,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1553,MN0395,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1554,MN0395,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1555,MN0395,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1556,MN0395,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1557,MN0396,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1558,MN0396,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1559,MN0396,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1560,MN0396,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1561,MN0397,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1562,MN0397,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1563,MN0397,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1564,MN0397,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1565,MN0398,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1566,MN0398,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1567,MN0398,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1568,MN0398,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1569,MN0399,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1570,MN0399,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1571,MN0399,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1572,MN0399,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1573,MN0400,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1574,MN0400,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1575,MN0400,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1576,MN0400,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1577,MN0401,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1578,MN0401,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1579,MN0401,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1580,MN0401,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1581,MN0402,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1582,MN0402,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1583,MN0402,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1584,MN0402,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1585,MN0403,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1586,MN0403,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1587,MN0403,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1588,MN0403,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1589,MN0404,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1590,MN0404,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1591,MN0404,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1592,MN0404,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1593,MN0405,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1594,MN0405,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1595,MN0405,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1596,MN0405,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1597,MN0406,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1598,MN0406,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1599,MN0406,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1600,MN0406,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1601,MN0407,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1602,MN0407,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1603,MN0407,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1604,MN0407,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1605,MN0408,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1606,MN0408,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1607,MN0408,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1608,MN0408,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1609,MN0409,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1610,MN0409,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1611,MN0409,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1612,MN0409,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1613,MN0410,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1614,MN0410,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1615,MN0410,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1616,MN0410,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1617,MN0411,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1618,MN0411,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1619,MN0411,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1620,MN0411,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1621,MN0412,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1622,MN0412,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1623,MN0412,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1624,MN0413,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1625,MN0413,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1626,MN0413,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1627,MN0413,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1628,MN0414,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1629,MN0414,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1630,MN0414,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1631,MN0414,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1632,MN0415,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1633,MN0415,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1634,MN0415,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1635,MN0415,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1636,MN0416,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1637,MN0416,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1638,MN0416,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1639,MN0416,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1640,MN0417,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1641,MN0417,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1642,MN0417,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1643,MN0417,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1644,MN0418,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1645,MN0418,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1646,MN0418,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1647,MN0418,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1648,MN0419,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1649,MN0419,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1650,MN0419,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1651,MN0419,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1652,MN0420,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1653,MN0420,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1654,MN0420,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1655,MN0420,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1656,MN0421,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1657,MN0421,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1658,MN0421,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1659,MN0421,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1660,MN0422,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1661,MN0422,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1662,MN0422,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1663,MN0422,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1664,MN0423,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1665,MN0423,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1666,MN0423,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1667,MN0423,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1668,MN0424,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1669,MN0424,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1670,MN0424,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1671,MN0424,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1672,MN0425,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1673,MN0425,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1674,MN0425,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1675,MN0425,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1676,MN0426,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1677,MN0426,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1678,MN0426,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1679,MN0426,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1680,MN0427,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1681,MN0427,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1682,MN0427,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1683,MN0427,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1684,MN0428,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1685,MN0428,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1686,MN0428,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1687,MN0428,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1688,MN0429,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1689,MN0429,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1690,MN0429,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1691,MN0429,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1692,MN0430,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1693,MN0430,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1694,MN0430,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1695,MN0430,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1696,MN0431,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1697,MN0431,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1698,MN0431,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1699,MN0431,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1700,MN0432,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1701,MN0432,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1702,MN0432,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1703,MN0432,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1704,MN0433,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1705,MN0433,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1706,MN0433,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1707,MN0433,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1708,MN0434,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1709,MN0434,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1710,MN0434,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1711,MN0434,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1712,MN0435,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1713,MN0435,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1714,MN0435,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1715,MN0435,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1716,MN0436,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1717,MN0436,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1718,MN0436,Vitamin B6,Tham gia chuyển hóa protein và hỗ trợ hoạt động của hệ thần kinh.
+1719,MN0436,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+1720,MN0437,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1721,MN0437,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1722,MN0437,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1723,MN0437,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1724,MN0438,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1725,MN0438,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1726,MN0438,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1727,MN0438,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1728,MN0439,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1729,MN0439,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1730,MN0439,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1731,MN0439,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1732,MN0440,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1733,MN0440,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1734,MN0440,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1735,MN0440,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1736,MN0441,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1737,MN0441,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1738,MN0441,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1739,MN0442,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1740,MN0442,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1741,MN0442,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1742,MN0442,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1743,MN0443,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1744,MN0443,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1745,MN0443,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1746,MN0443,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1747,MN0444,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1748,MN0444,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1749,MN0444,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1750,MN0444,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1751,MN0445,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1752,MN0445,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1753,MN0445,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1754,MN0445,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1755,MN0446,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1756,MN0446,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1757,MN0446,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1758,MN0446,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1759,MN0447,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1760,MN0447,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1761,MN0447,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1762,MN0447,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1763,MN0448,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1764,MN0448,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1765,MN0448,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1766,MN0448,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1767,MN0449,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1768,MN0449,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1769,MN0449,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1770,MN0449,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1771,MN0450,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1772,MN0450,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1773,MN0450,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1774,MN0450,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1775,MN0451,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1776,MN0451,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1777,MN0451,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1778,MN0451,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1779,MN0452,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1780,MN0452,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1781,MN0452,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1782,MN0452,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1783,MN0453,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1784,MN0453,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1785,MN0453,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1786,MN0453,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1787,MN0454,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1788,MN0454,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1789,MN0454,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1790,MN0454,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1791,MN0455,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1792,MN0455,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1793,MN0455,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1794,MN0455,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1795,MN0456,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1796,MN0456,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1797,MN0456,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1798,MN0456,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1799,MN0457,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1800,MN0457,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1801,MN0457,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1802,MN0457,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1803,MN0458,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1804,MN0458,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1805,MN0458,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1806,MN0458,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1807,MN0459,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1808,MN0459,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1809,MN0459,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1810,MN0459,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1811,MN0460,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1812,MN0460,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1813,MN0460,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1814,MN0460,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1815,MN0461,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1816,MN0461,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1817,MN0461,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1818,MN0461,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1819,MN0462,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1820,MN0462,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1821,MN0462,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1822,MN0462,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1823,MN0463,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1824,MN0463,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1825,MN0463,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1826,MN0463,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1827,MN0464,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1828,MN0464,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1829,MN0464,Vitamin B6,Tham gia chuyển hóa protein và hỗ trợ hoạt động của hệ thần kinh.
+1830,MN0464,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+1831,MN0465,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1832,MN0465,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1833,MN0465,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1834,MN0465,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1835,MN0466,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1836,MN0466,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1837,MN0466,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1838,MN0466,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1839,MN0467,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1840,MN0467,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1841,MN0467,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1842,MN0467,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1843,MN0468,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1844,MN0468,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1845,MN0468,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1846,MN0468,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1847,MN0469,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1848,MN0469,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1849,MN0469,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1850,MN0470,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1851,MN0470,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1852,MN0470,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1853,MN0470,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1854,MN0471,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1855,MN0471,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1856,MN0471,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1857,MN0471,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1858,MN0472,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1859,MN0472,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1860,MN0472,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1861,MN0472,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1862,MN0473,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1863,MN0473,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1864,MN0473,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1865,MN0473,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1866,MN0474,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1867,MN0474,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1868,MN0474,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1869,MN0474,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1870,MN0475,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1871,MN0475,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1872,MN0475,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1873,MN0475,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1874,MN0476,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1875,MN0476,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1876,MN0476,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1877,MN0476,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1878,MN0477,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1879,MN0477,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1880,MN0477,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1881,MN0477,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1882,MN0478,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1883,MN0478,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1884,MN0478,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1885,MN0478,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1886,MN0479,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1887,MN0479,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1888,MN0479,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1889,MN0479,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1890,MN0480,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1891,MN0480,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1892,MN0480,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1893,MN0480,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1894,MN0481,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1895,MN0481,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1896,MN0481,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1897,MN0481,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1898,MN0482,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1899,MN0482,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1900,MN0482,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1901,MN0482,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1902,MN0483,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1903,MN0483,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1904,MN0483,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1905,MN0483,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1906,MN0484,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1907,MN0484,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1908,MN0484,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1909,MN0484,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1910,MN0485,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1911,MN0485,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1912,MN0485,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1913,MN0485,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1914,MN0486,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1915,MN0486,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1916,MN0486,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1917,MN0486,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1918,MN0487,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1919,MN0487,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1920,MN0487,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1921,MN0487,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1922,MN0488,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1923,MN0488,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1924,MN0488,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1925,MN0488,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1926,MN0489,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1927,MN0489,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1928,MN0489,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1929,MN0489,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1930,MN0490,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1931,MN0490,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1932,MN0490,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1933,MN0490,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1934,MN0491,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1935,MN0491,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1936,MN0491,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1937,MN0491,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1938,MN0492,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1939,MN0492,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1940,MN0492,Vitamin B6,Tham gia chuyển hóa protein và hỗ trợ hoạt động của hệ thần kinh.
+1941,MN0492,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+1942,MN0493,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1943,MN0493,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1944,MN0493,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1945,MN0493,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1946,MN0494,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1947,MN0494,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1948,MN0494,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1949,MN0494,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1950,MN0495,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1951,MN0495,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1952,MN0495,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1953,MN0495,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1954,MN0496,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1955,MN0496,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1956,MN0496,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1957,MN0496,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1958,MN0497,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1959,MN0497,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+1960,MN0497,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+1961,MN0498,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1962,MN0498,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1963,MN0498,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1964,MN0498,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1965,MN0499,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1966,MN0499,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1967,MN0499,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1968,MN0499,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1969,MN0500,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1970,MN0500,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1971,MN0500,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1972,MN0500,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1973,MN0501,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1974,MN0501,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1975,MN0501,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1976,MN0501,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+1977,MN0502,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1978,MN0502,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1979,MN0502,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1980,MN0502,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1981,MN0503,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1982,MN0503,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1983,MN0503,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1984,MN0503,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+1985,MN0504,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1986,MN0504,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1987,MN0504,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1988,MN0504,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+1989,MN0505,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1990,MN0505,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1991,MN0505,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+1992,MN0505,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+1993,MN0506,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1994,MN0506,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1995,MN0506,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+1996,MN0506,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+1997,MN0507,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+1998,MN0507,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+1999,MN0507,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2000,MN0507,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2001,MN0508,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2002,MN0508,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2003,MN0508,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2004,MN0508,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2005,MN0509,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2006,MN0509,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2007,MN0509,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2008,MN0509,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2009,MN0510,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2010,MN0510,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2011,MN0510,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2012,MN0510,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+2013,MN0511,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2014,MN0511,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2015,MN0511,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2016,MN0511,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2017,MN0512,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2018,MN0512,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2019,MN0512,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2020,MN0512,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2021,MN0513,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2022,MN0513,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2023,MN0513,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2024,MN0513,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+2025,MN0514,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2026,MN0514,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2027,MN0514,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2028,MN0514,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2029,MN0515,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2030,MN0515,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2031,MN0515,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2032,MN0515,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2033,MN0516,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2034,MN0516,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2035,MN0516,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2036,MN0516,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2037,MN0517,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2038,MN0517,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2039,MN0517,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2040,MN0517,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+2041,MN0518,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2042,MN0518,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2043,MN0518,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2044,MN0518,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2045,MN0519,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2046,MN0519,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2047,MN0519,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+2048,MN0519,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2049,MN0520,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2050,MN0520,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+2051,MN0520,Vitamin B6,Tham gia chuyển hóa protein và hỗ trợ hoạt động của hệ thần kinh.
+2052,MN0520,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+2053,MN0521,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2054,MN0521,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2055,MN0521,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2056,MN0521,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2057,MN0522,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2058,MN0522,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2059,MN0522,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+2060,MN0522,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+2061,MN0523,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2062,MN0523,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2063,MN0523,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2064,MN0523,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2065,MN0524,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2066,MN0524,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2067,MN0524,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2068,MN0524,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+2069,MN0525,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2070,MN0525,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+2071,MN0525,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+2072,MN0526,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2073,MN0526,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2074,MN0526,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2075,MN0526,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2076,MN0527,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2077,MN0527,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2078,MN0527,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2079,MN0527,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2080,MN0528,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2081,MN0528,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2082,MN0528,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2083,MN0528,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2084,MN0529,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2085,MN0529,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2086,MN0529,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2087,MN0529,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2088,MN0530,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2089,MN0530,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2090,MN0530,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2091,MN0530,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+2092,MN0531,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2093,MN0531,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2094,MN0531,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2095,MN0531,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+2096,MN0532,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2097,MN0532,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2098,MN0532,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2099,MN0532,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2100,MN0533,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2101,MN0533,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2102,MN0533,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+2103,MN0533,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+2104,MN0534,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2105,MN0534,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2106,MN0534,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2107,MN0534,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2108,MN0535,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2109,MN0535,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2110,MN0535,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2111,MN0535,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2112,MN0536,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2113,MN0536,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2114,MN0536,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2115,MN0536,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2116,MN0537,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2117,MN0537,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2118,MN0537,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2119,MN0537,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2120,MN0538,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2121,MN0538,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2122,MN0538,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2123,MN0538,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+2124,MN0539,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2125,MN0539,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2126,MN0539,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2127,MN0539,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2128,MN0540,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2129,MN0540,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2130,MN0540,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2131,MN0540,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2132,MN0541,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2133,MN0541,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2134,MN0541,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2135,MN0541,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+2136,MN0542,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2137,MN0542,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2138,MN0542,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2139,MN0542,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2140,MN0543,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2141,MN0543,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2142,MN0543,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2143,MN0543,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2144,MN0544,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2145,MN0544,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2146,MN0544,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2147,MN0544,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2148,MN0545,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2149,MN0545,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2150,MN0545,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2151,MN0545,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+2152,MN0546,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2153,MN0546,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2154,MN0546,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2155,MN0546,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2156,MN0547,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2157,MN0547,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2158,MN0547,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+2159,MN0547,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2160,MN0548,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2161,MN0548,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+2162,MN0548,Vitamin B6,Tham gia chuyển hóa protein và hỗ trợ hoạt động của hệ thần kinh.
+2163,MN0548,Kali,Hỗ trợ duy trì cân bằng dịch và hoạt động bình thường của cơ bắp.
+2164,MN0549,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2165,MN0549,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2166,MN0549,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2167,MN0549,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2168,MN0550,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2169,MN0550,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2170,MN0550,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+2171,MN0550,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+2172,MN0551,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2173,MN0551,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2174,MN0551,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2175,MN0551,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2176,MN0552,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2177,MN0552,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2178,MN0552,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2179,MN0552,Canxi,"Tham gia hình thành và duy trì hệ xương, răng chắc khỏe."
+2180,MN0553,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2181,MN0553,Vitamin C,Hỗ trợ chức năng miễn dịch và tăng khả năng hấp thu sắt từ thực vật.
+2182,MN0553,Chất xơ,Hỗ trợ hoạt động tiêu hóa và duy trì chức năng đường ruột.
+2183,MN0554,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2184,MN0554,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2185,MN0554,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2186,MN0554,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2187,MN0555,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2188,MN0555,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2189,MN0555,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2190,MN0555,Vitamin A,"Hỗ trợ thị lực, sức khỏe làn da và chức năng miễn dịch."
+2191,MN0556,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2192,MN0556,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2193,MN0556,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2194,MN0556,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."
+2195,MN0557,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2196,MN0557,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2197,MN0557,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2198,MN0557,Vitamin B12,Hỗ trợ tạo hồng cầu và duy trì hoạt động bình thường của hệ thần kinh.
+2199,MN0558,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2200,MN0558,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2201,MN0558,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2202,MN0558,Vitamin D,Hỗ trợ hấp thu canxi và duy trì sức khỏe hệ xương.
+2203,MN0559,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2204,MN0559,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2205,MN0559,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2206,MN0559,Omega-3,Hỗ trợ phát triển não bộ và thị giác của bé.
+2207,MN0560,Protein,"Hỗ trợ xây dựng và phát triển cơ bắp, mô và các tế bào trong cơ thể."
+2208,MN0560,Chất béo,Cung cấp năng lượng và hỗ trợ hấp thu các vitamin tan trong chất béo.
+2209,MN0560,Carbohydrate,Cung cấp năng lượng cho các hoạt động và quá trình phát triển của bé.
+2210,MN0560,Sắt,"Tham gia tạo hemoglobin, hỗ trợ vận chuyển oxy trong cơ thể."

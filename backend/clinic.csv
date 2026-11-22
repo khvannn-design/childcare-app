@@ -1,0 +1,424 @@
+﻿id,name,street_address,ward,province,opening_hours,hotline
+1,Trung tâm tiêm chủng Long Châu,02 Lý thường Kiệt,Phường Quy Nhơn,Tỉnh Gia Lai,7h30 - 18h30,1800 6928
+2,Trung tâm tiêm chủng Long Châu,02 Trần Hưng Đạo,Phường Phú Lợi,Thành phố Cần Thơ,7h30 - 18h30,1800 6928
+3,Trung tâm tiêm chủng Long Châu,061/B-062/B Đường DT747,Phường Tân Uyên,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+4,Trung tâm tiêm chủng Long Châu,1 Hùng Nguyên,Xã Thường Tín,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+5,Trung tâm tiêm chủng Long Châu,1 Sài Đồng,Phường Phúc Lợi,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+6,Trung tâm tiêm chủng Long Châu,1 Tôn Đức Thắng,Phường Phổ Yên,Tỉnh Thái Nguyên,7h30 - 18h30,1800 6928
+7,Trung tâm tiêm chủng Long Châu,1008 - 1010 Âu Cơ,Phường Tân Bình,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+8,Trung tâm tiêm chủng Long Châu,104 Nguyễn Tất Thành,Xã Đức Lập,Tỉnh Lâm Đồng,7h30 - 18h30,1800 6928
+9,Trung tâm tiêm chủng Long Châu,104-106-108 Ngô Xuân Quảng,Xã Gia Lâm,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+10,Trung tâm tiêm chủng Long Châu,1060 Võ Nguyên Giáp,Phường Điện Biên Phủ,Tỉnh Điện Biên,7h30 - 18h30,1800 6928
+11,Trung tâm tiêm chủng Long Châu,1086 Lê Văn Lương,Xã Nhà Bè,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+12,Trung tâm tiêm chủng Long Châu,109 Mai Thị Hồng Hạnh,Phường Rạch Giá,Tỉnh An Giang,7h30 - 18h30,1800 6928
+13,Trung tâm tiêm chủng Long Châu,11 Nguyễn Bình,Phường Mỹ Hào,Tỉnh Hưng Yên,7h30 - 18h30,1800 6928
+14,Trung tâm tiêm chủng Long Châu,110-110A-110B Phan Huy Ích,Phường Tân Sơn,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+15,Trung tâm tiêm chủng Long Châu,112-114 Trường Chinh,Phường Bảy Hiền,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+16,Trung tâm tiêm chủng Long Châu,113 Cầu Đất,Xã Thanh Sơn,Tỉnh Phú Thọ,7h30 - 18h30,1800 6928
+17,Trung tâm tiêm chủng Long Châu,113 Phạm Văn Kỷ,Phường Hà Tiên,Tỉnh An Giang,7h30 - 18h30,1800 6928
+18,Trung tâm tiêm chủng Long Châu,116-118 Nguyễn Huệ,Phường Quang Trung,Tỉnh Thanh Hóa,7h30 - 18h30,1800 6928
+19,Trung tâm tiêm chủng Long Châu,116/4-116A/4 Quốc Lộ 1A,Phường Long Bình,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+20,Trung tâm tiêm chủng Long Châu,123 Nguyễn Ảnh Thủ,Phường Tân Thới Hiệp,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+21,Trung tâm tiêm chủng Long Châu,1239 Quang Trung,Phường An Khê,Tỉnh Gia Lai,7h30 - 18h30,1800 6928
+22,Trung tâm tiêm chủng Long Châu,125 Lý Thái Tổ,Phường Thanh Khê,Thành phố Đà Nẵng,7h30 - 18h30,1800 6928
+23,Trung tâm tiêm chủng Long Châu,125/1-125/1A-125/2 Nguyễn Ảnh Thủ,Xã Bà Điểm,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+24,Trung tâm tiêm chủng Long Châu,126 Quốc Lộ 1A,Phường Trảng Bom,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+25,Trung tâm tiêm chủng Long Châu,128 Tỉnh Lộ 419,Xã Thạch Thất,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+26,Trung tâm tiêm chủng Long Châu,131 Võ Công Tồn,Xã Bến Lức,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+27,Trung tâm tiêm chủng Long Châu,137 Hùng Vương,Xã Đại Lộc,Thành phố Đà Nẵng,7h30 - 18h30,1800 6928
+28,Trung tâm tiêm chủng Long Châu,137 Lạc Long Quân,Phường Tây Hồ,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+29,Trung tâm tiêm chủng Long Châu,137A1 Hiệp Bình,Phường Hiệp Bình,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+30,Trung tâm tiêm chủng Long Châu,1382 Trần Hưng Đạo,Phường Long Xuyên,Tỉnh An Giang,7h30 - 18h30,1800 6928
+31,Trung tâm tiêm chủng Long Châu,14 Hùng Vương,Phường Kiến Tường,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+32,Trung tâm tiêm chủng Long Châu,140 Trần Nhân Tông,Phường Điện Bàn,Thành phố Đà Nẵng,7h30 - 18h30,1800 6928
+33,Trung tâm tiêm chủng Long Châu,142 Nguyễn Tất Thành,Phường Lý Văn Lâm,Tỉnh Cà Mau,7h30 - 18h30,1800 6928
+34,Trung tâm tiêm chủng Long Châu,142 Đội Cấn,Xã Vĩnh Tường,Tỉnh Phú Thọ,7h30 - 18h30,1800 6928
+35,Trung tâm tiêm chủng Long Châu,143 Trần Hưng Đạo,Phường Quế Võ,Tỉnh Bắc Ninh,7h30 - 18h30,1800 6928
+36,Trung tâm tiêm chủng Long Châu,1436B Phạm Thế Hiển,Phường Bình Đông,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+37,Trung tâm tiêm chủng Long Châu,144B Nguyễn Văn Thảnh,Phường Cái Vồn,Tỉnh Vĩnh Long,7h30 - 18h30,1800 6928
+38,Trung tâm tiêm chủng Long Châu,145-147 Bình Phú,Phường Bình Phú,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+39,Trung tâm tiêm chủng Long Châu,145-147-149 Lê Lợi,Xã Vân Đình,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+40,Trung tâm tiêm chủng Long Châu,148 Bình Thuận,Phường Minh Xuân,Tỉnh Tuyên Quang,7h30 - 18h30,1800 6928
+41,Trung tâm tiêm chủng Long Châu,148 Quốc Lộ N2,Xã Hậu Nghĩa,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+42,Trung tâm tiêm chủng Long Châu,15/18A Phạm Văn Thuận,Phường Tam Hiệp,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+43,Trung tâm tiêm chủng Long Châu,154 - 156 Dương Bá Trạc,Phường Chánh Hưng,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+44,Trung tâm tiêm chủng Long Châu,159 Nguyễn Phong Sắc,Phường Trường Vinh,Tỉnh Nghệ An,7h30 - 18h30,1800 6928
+45,Trung tâm tiêm chủng Long Châu,16 Hùng Vương,Phường Đông Hà,Tỉnh Quảng Trị,7h30 - 18h30,1800 6928
+46,Trung tâm tiêm chủng Long Châu,16 Trà Quý Bình,Phường Long An,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+47,Trung tâm tiêm chủng Long Châu,16-18 Nguyễn Gia Trí,Phường Thạnh Mỹ Tây,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+48,Trung tâm tiêm chủng Long Châu,1613 Chi Lăng,Phường Bà Rịa,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+49,Trung tâm tiêm chủng Long Châu,167 Hùng Vương,Phường Pleiku,Tỉnh Gia Lai,7h30 - 18h30,1800 6928
+50,Trung tâm tiêm chủng Long Châu,168-170-172-174 Tân Hương,Phường Phú Thọ Hòa,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+51,Trung tâm tiêm chủng Long Châu,170 Bắc Sơn,Phường An Khê,Thành phố Đà Nẵng,7h30 - 18h30,1800 6928
+52,Trung tâm tiêm chủng Long Châu,170-171 Tiểu Khu Phú Mỹ,Xã Phú Xuyên,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+53,Trung tâm tiêm chủng Long Châu,175 Quốc Lộ 50,Xã Cần Giuộc,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+54,Trung tâm tiêm chủng Long Châu,17A Đường 29/3,Xã Ba Tri,Tỉnh Vĩnh Long,7h30 - 18h30,1800 6928
+55,Trung tâm tiêm chủng Long Châu,182 Cầu Giấy,Phường Nghĩa Đô,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+56,Trung tâm tiêm chủng Long Châu,186 Giải Phóng,Xã Krông Pắk,Tỉnh Đắk Lắk,7h30 - 18h30,1800 6928
+57,Trung tâm tiêm chủng Long Châu,189 Quốc Lộ 1A,Phường Giá Rai,Tỉnh Cà Mau,7h30 - 18h30,1800 6928
+58,Trung tâm tiêm chủng Long Châu,189 Trần Phú,Phường Bắc Hồng Lĩnh,Tỉnh Hà Tĩnh,7h30 - 18h30,1800 6928
+59,Trung tâm tiêm chủng Long Châu,189-191 Quốc Lộ 60,Xã Mỏ Cày,Tỉnh Vĩnh Long,7h30 - 18h30,1800 6928
+60,Trung tâm tiêm chủng Long Châu,18A Phát Diệm Đông,Xã Phát Diệm,Tỉnh Ninh Bình,7h30 - 18h30,1800 6928
+61,Trung tâm tiêm chủng Long Châu,2 Nguyễn Khuyến,Phường Sông Công,Tỉnh Thái Nguyên,7h30 - 18h30,1800 6928
+62,Trung tâm tiêm chủng Long Châu,20 Trần Phú,Phường Bạc Liêu,Tỉnh Cà Mau,7h30 - 18h30,1800 6928
+63,Trung tâm tiêm chủng Long Châu,202 Quang Trung,Phường Bắc Gianh,Tỉnh Quảng Trị,7h30 - 18h30,1800 6928
+64,Trung tâm tiêm chủng Long Châu,203-205-205A Đường 3/2,Phường Vườn Lài,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+65,Trung tâm tiêm chủng Long Châu,2051 Hùng Vương,Phường Cam Linh,Tỉnh Khánh Hòa,7h30 - 18h30,1800 6928
+66,Trung tâm tiêm chủng Long Châu,206A Trần Hưng Đạo,Phường Tuy Hoà,Tỉnh Đắk Lắk,7h30 - 18h30,1800 6928
+67,Trung tâm tiêm chủng Long Châu,2079 Hùng Vương,Phường Việt Trì,Tỉnh Phú Thọ,7h30 - 18h30,1800 6928
+68,Trung tâm tiêm chủng Long Châu,216 Quốc Lộ 22B,Phường Trảng Bàng,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+69,Trung tâm tiêm chủng Long Châu,216 Thái Hà,Phường Đống Đa,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+70,Trung tâm tiêm chủng Long Châu,218 Quốc Lộ 22B,Phường Gò Dầu,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+71,Trung tâm tiêm chủng Long Châu,219 Ngô Quyền,Phường Tân An,Tỉnh Đắk Lắk,7h30 - 18h30,1800 6928
+72,Trung tâm tiêm chủng Long Châu,22 Quốc Lộ 13,Phường Chơn Thành,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+73,Trung tâm tiêm chủng Long Châu,221-223 Cao Lỗ,Xã Đông Anh,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+74,Trung tâm tiêm chủng Long Châu,224A Lê Văn Lương,Phường Phường Tân Hưng,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+75,Trung tâm tiêm chủng Long Châu,225 Phạm Văn Đồng,Xã Bình Sơn,Tỉnh Quảng Ngãi,7h30 - 18h30,1800 6928
+76,Trung tâm tiêm chủng Long Châu,226 Thống Nhất,Phường Phan Rang,Tỉnh Khánh Hòa,7h30 - 18h30,1800 6928
+77,Trung tâm tiêm chủng Long Châu,226-228 Yersin,Phường Thủ Dầu Một,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+78,Trung tâm tiêm chủng Long Châu,229 - 231 Minh Khai,Phường Từ Sơn,Tỉnh Bắc Ninh,7h30 - 18h30,1800 6928
+79,Trung tâm tiêm chủng Long Châu,232 Trần Phú,Phường Hạc Thành,Tỉnh Thanh Hóa,7h30 - 18h30,1800 6928
+80,Trung tâm tiêm chủng Long Châu,234 Trần Hưng Đạo,Phường Phú Mỹ,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+81,Trung tâm tiêm chủng Long Châu,"24 Trần Hưng Đạo, TDP Sơn Hòa",Xã Giao Thủy,Tỉnh Ninh Bình,7h30 - 18h30,1800 6928
+82,Trung tâm tiêm chủng Long Châu,24-25 Nguyễn Hữu Cảnh,Xã Chợ Mới,Tỉnh An Giang,7h30 - 18h30,1800 6928
+83,Trung tâm tiêm chủng Long Châu,24-26 Lạc Long Quân,Xã Diên Khánh,Tỉnh Khánh Hòa,7h30 - 18h30,1800 6928
+84,Trung tâm tiêm chủng Long Châu,244 phố Minh Khai,Phường Phường Tương Mai,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+85,Trung tâm tiêm chủng Long Châu,245 Nguyễn Công Trứ,Phường Hoa Lư,Tỉnh Ninh Bình,7h30 - 18h30,1800 6928
+86,Trung tâm tiêm chủng Long Châu,245A Nguyễn Thị Tú,Phường Bình Tân,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+87,Trung tâm tiêm chủng Long Châu,246-248 Trần Hưng Đạo,Phường Kinh Bắc,Tỉnh Bắc Ninh,7h30 - 18h30,1800 6928
+88,Trung tâm tiêm chủng Long Châu,248A Trần Hưng Đạo,Phường Đạo Thạnh,Tỉnh Đồng Tháp,7h30 - 18h30,1800 6928
+89,Trung tâm tiêm chủng Long Châu,254 Tây Sơn,Xã Đan Phượng,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+90,Trung tâm tiêm chủng Long Châu,255 Nguyễn Hữu Trí,Xã Tân Nhựt,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+91,Trung tâm tiêm chủng Long Châu,2552-2554 Hùng Vương,Phường. Xuân Lộc,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+92,Trung tâm tiêm chủng Long Châu,261-263 Khánh Hội,Phường Khánh Hội,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+93,Trung tâm tiêm chủng Long Châu,264 Nguyễn Huệ,Phường An Lộc,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+94,Trung tâm tiêm chủng Long Châu,268 Lê Hồng Phong,Xã Ngãi Giao,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+95,Trung tâm tiêm chủng Long Châu,27 Vạn Phúc,Phường Hà Đông,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+96,Trung tâm tiêm chủng Long Châu,279 Phan Châu Trinh,Phường Tam Kỳ,Thành phố Đà Nẵng,7h30 - 18h30,1800 6928
+97,Trung tâm tiêm chủng Long Châu,28 Trần Đăng Ninh,Phường Kỳ Lừa,Tỉnh Lạng Sơn,7h30 - 18h30,1800 6928
+98,Trung tâm tiêm chủng Long Châu,284 Nguyễn Văn Tăng,Phường Long Bình,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+99,Trung tâm tiêm chủng Long Châu,285 Mê Linh,Phường Vĩnh Phúc,Tỉnh Phú Thọ,7h30 - 18h30,1800 6928
+100,Trung tâm tiêm chủng Long Châu,288B Võ Thị Sáu,Phường Trấn Biên,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+101,Trung tâm tiêm chủng Long Châu,291 Nguyễn Thái Học,Phường Hà Giang 2,Tỉnh Tuyên Quang,7h30 - 18h30,1800 6928
+102,Trung tâm tiêm chủng Long Châu,292 Lý Thường Kiệt,Phường Hội An Tây,Thành phố Đà Nẵng,7h30 - 18h30,1800 6928
+103,Trung tâm tiêm chủng Long Châu,294 Thống Nhất,Phường An Hội Đông,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+104,Trung tâm tiêm chủng Long Châu,2E Ngõ 34 Xuân La,Phường Xuân Đỉnh,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+105,Trung tâm tiêm chủng Long Châu,300 Lê Lợi,Phường Bắc Giang,Tỉnh Bắc Ninh,7h30 - 18h30,1800 6928
+106,Trung tâm tiêm chủng Long Châu,301 Quang Trung,Phường Tam Quan,Tỉnh Gia Lai,7h30 - 18h30,1800 6928
+107,Trung tâm tiêm chủng Long Châu,305-307 Bình Đà,Xã Bình Minh,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+108,Trung tâm tiêm chủng Long Châu,31 Núi Thành,Phường Hòa Cường,Thành phố Đà Nẵng,7h30 - 18h30,1800 6928
+109,Trung tâm tiêm chủng Long Châu,312A-313 Nguyễn Văn Linh,Phường Tân An,Thành phố Cần Thơ,7h30 - 18h30,1800 6928
+110,Trung tâm tiêm chủng Long Châu,313 Hai Bà Trưng,Phường An Biên,Thành phố Hải Phòng,7h30 - 18h30,1800 6928
+111,Trung tâm tiêm chủng Long Châu,32 Nhạc Sơn,Phường Lào Cai,Tỉnh Lào Cai,7h30 - 18h30,1800 6928
+112,Trung tâm tiêm chủng Long Châu,32-34 Trần Quý Cáp,Phường Ninh Hòa,Tỉnh Khánh Hòa,7h30 - 18h30,1800 6928
+113,Trung tâm tiêm chủng Long Châu,322 Trần Phú,Phường 1 Bảo Lộc,Tỉnh Lâm Đồng,7h30 - 18h30,1800 6928
+114,Trung tâm tiêm chủng Long Châu,325 Nguyễn Huệ,Phường Gò Công,Tỉnh Đồng Tháp,7h30 - 18h30,1800 6928
+115,Trung tâm tiêm chủng Long Châu,325 Phạm Ngọc Thạch,Phường Phú Lợi,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+116,Trung tâm tiêm chủng Long Châu,"327 Nguyễn Trung Trực, Đặc khu Phú Quốc",,Tỉnh An Giang,7h30 - 18h30,1800 6928
+117,Trung tâm tiêm chủng Long Châu,33 Tây Mỗ,Phường Tây Mỗ,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+118,Trung tâm tiêm chủng Long Châu,337 Lê Văn Quới,Phường Bình Tân,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+119,Trung tâm tiêm chủng Long Châu,340-344 Quốc Lộ 55,Xã Hồ Tràm,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+120,Trung tâm tiêm chủng Long Châu,344-346 Ngô Gia Tự,Phường Bình Định,Tỉnh Gia Lai,7h30 - 18h30,1800 6928
+121,Trung tâm tiêm chủng Long Châu,35 Lý Thường Kiệt,Phường Tây Hiếu,Tỉnh Nghệ An,7h30 - 18h30,1800 6928
+122,Trung tâm tiêm chủng Long Châu,35 Lý Thường Kiệt,Phường Buôn Ma Thuột,Tỉnh Đắk Lắk,7h30 - 18h30,1800 6928
+123,Trung tâm tiêm chủng Long Châu,355 Lý Bôn,Phường Trần Hưng Đạo,Tỉnh Hưng Yên,7h30 - 18h30,1800 6928
+124,Trung tâm tiêm chủng Long Châu,355-355A Nguyễn Xí,Phường Bình Lợi Trung,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+125,Trung tâm tiêm chủng Long Châu,357 Nguyễn Văn Cừ,Phường Thành Vinh,Tỉnh Nghệ An,7h30 - 18h30,1800 6928
+126,Trung tâm tiêm chủng Long Châu,358 Hùng Vương,Xã Đinh Văn Lâm Hà,Tỉnh Lâm Đồng,7h30 - 18h30,1800 6928
+127,Trung tâm tiêm chủng Long Châu,360 Tạ Quang Bửu,Phường Chánh Hưng,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+128,Trung tâm tiêm chủng Long Châu,366 Tỉnh Lộ 10,Phường Bình Trị Đông,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+129,Trung tâm tiêm chủng Long Châu,371 Nguyễn Tất Thành,Phường Phước Bình,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+130,Trung tâm tiêm chủng Long Châu,372A Hà Huy Giáp,Phường An Phú Đông,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+131,Trung tâm tiêm chủng Long Châu,373 Lương Ngọc Quyến,Phường Phan Đình Phùng,Tỉnh Thái Nguyên,7h30 - 18h30,1800 6928
+132,Trung tâm tiêm chủng Long Châu,376-378 Lê Duẩn,Xã Tân Châu,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+133,Trung tâm tiêm chủng Long Châu,379-381 Hai Bà Trưng,Phường Xuân Hòa,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+134,Trung tâm tiêm chủng Long Châu,38 Liêu Bình Hương,Xã Củ Chi,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+135,Trung tâm tiêm chủng Long Châu,382-384 Trường Chinh,Phường Lê Thanh Nghị,Thành phố Hải Phòng,7h30 - 18h30,1800 6928
+136,Trung tâm tiêm chủng Long Châu,384 Thống Nhất,Phường La Gi,Tỉnh Lâm Đồng,7h30 - 18h30,1800 6928
+137,Trung tâm tiêm chủng Long Châu,386 Nguyễn Nghiêm,Phường Cẩm Thành,Tỉnh Quảng Ngãi,7h30 - 18h30,1800 6928
+138,Trung tâm tiêm chủng Long Châu,389 Hùng Vương,Phường Buôn Hồ,Tỉnh Đắk Lắk,7h30 - 18h30,1800 6928
+139,Trung tâm tiêm chủng Long Châu,39 Tây Cao Tốc,Xã Thiên Lộc,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+140,Trung tâm tiêm chủng Long Châu,394 Quang Trung,Phường Uông Bí,Tỉnh Quảng Ninh,7h30 - 18h30,1800 6928
+141,Trung tâm tiêm chủng Long Châu,4-6-8 Phạm Hùng,Phường Long Hoa,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+142,Trung tâm tiêm chủng Long Châu,40 Đường DT 746,Phường Tân Khánh,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+143,Trung tâm tiêm chủng Long Châu,406B Trương Công Định,Phường Tam Thắng,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+144,Trung tâm tiêm chủng Long Châu,408 Lê Trọng Tấn,Phường Tây Thạnh,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+145,Trung tâm tiêm chủng Long Châu,422-424 Cách Mạng Tháng Tám,Phường Nhiêu Lộc,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+146,Trung tâm tiêm chủng Long Châu,439A Phú Lợi,Phường Phú Lợi,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+147,Trung tâm tiêm chủng Long Châu,44 Đường Số 7,Xã Long Hải,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+148,Trung tâm tiêm chủng Long Châu,441 Ngô Quyền,Phường An Hải,Thành phố Đà Nẵng,7h30 - 18h30,1800 6928
+149,Trung tâm tiêm chủng Long Châu,444 Trần Hưng Đạo,Phường Chu Văn An,Thành phố Hải Phòng,7h30 - 18h30,1800 6928
+150,Trung tâm tiêm chủng Long Châu,44B Phan Đình Phùng,Phường Xuân Hương-Đà Lạt,Tỉnh Lâm Đồng,7h30 - 18h30,1800 6928
+151,Trung tâm tiêm chủng Long Châu,45 Đường 30/04,Phường Tân Phong,Tỉnh Lai Châu,7h30 - 18h30,1800 6928
+152,Trung tâm tiêm chủng Long Châu,454 Quốc Lộ 13,Phường Bến Cát,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+153,Trung tâm tiêm chủng Long Châu,48 Trần Thành Ngọ,Phường Kiến An,Thành phố Hải Phòng,7h30 - 18h30,1800 6928
+154,Trung tâm tiêm chủng Long Châu,48-50 Quang Trung,Phường Nha Trang,Tỉnh Khánh Hòa,7h30 - 18h30,1800 6928
+155,Trung tâm tiêm chủng Long Châu,485 Đỗ Xuân Hợp,Phường Phước Long,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+156,Trung tâm tiêm chủng Long Châu,497 Máng Nước,Phường An Hải,Thành phố Hải Phòng,7h30 - 18h30,1800 6928
+157,Trung tâm tiêm chủng Long Châu,501B-503 Huỳnh Tấn Phát,Phường Tân Thuận,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+158,Trung tâm tiêm chủng Long Châu,51 Cách Mạng Tháng Tám,Phường Lái Thiêu,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+159,Trung tâm tiêm chủng Long Châu,51C/1 Đường 22/12,Phường An Phú,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+160,Trung tâm tiêm chủng Long Châu,527 Cách Mạng Tháng Tám,Phường Tân Ninh,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+161,Trung tâm tiêm chủng Long Châu,52B Âu Cơ,Phường Liên Chiểu,Thành phố Đà Nẵng,7h30 - 18h30,1800 6928
+162,Trung tâm tiêm chủng Long Châu,533 Lạc Long Quân,Phường Bảy Hiền,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+163,Trung tâm tiêm chủng Long Châu,541 đường QL20,Xã Đức Trọng,Tỉnh Lâm Đồng,7h30 - 18h30,1800 6928
+164,Trung tâm tiêm chủng Long Châu,542-544 Nguyễn Văn Linh,Phường Phố Hiến,Tỉnh Hưng Yên,7h30 - 18h30,1800 6928
+165,Trung tâm tiêm chủng Long Châu,56 Nguyễn Trãi,Phường Thanh Xuân,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+166,Trung tâm tiêm chủng Long Châu,564 Lê Thái Tổ,Xã Triệu Sơn,Tỉnh Thanh Hóa,7h30 - 18h30,1800 6928
+167,Trung tâm tiêm chủng Long Châu,58 Đường 385,Xã Như Quỳnh,Tỉnh Hưng Yên,7h30 - 18h30,1800 6928
+168,Trung tâm tiêm chủng Long Châu,58-60 Nguyễn Tri Phương,Phường Tân Châu,Tỉnh An Giang,7h30 - 18h30,1800 6928
+169,Trung tâm tiêm chủng Long Châu,580-582 Nguyễn Duy Trinh,Phường Bình Trưng,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+170,Trung tâm tiêm chủng Long Châu,6-8 Nguyễn Lương Bằng,Phường Tô Hiệu,Tỉnh Sơn La,7h30 - 18h30,1800 6928
+171,Trung tâm tiêm chủng Long Châu,6/60 Trưng Nữ Vương,Xã Hóc Môn,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+172,Trung tâm tiêm chủng Long Châu,61B-61C,Phường Tích Lương,Tỉnh Thái Nguyên,7h30 - 18h30,1800 6928
+173,Trung tâm tiêm chủng Long Châu,626 Lê Duẩn,Phường Long Thành,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+174,Trung tâm tiêm chủng Long Châu,63 Đông A,Phường Đông A,Tỉnh Ninh Bình,7h30 - 18h30,1800 6928
+175,Trung tâm tiêm chủng Long Châu,639-641 Đường 30/4,Phường Rạch Dừa,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+176,Trung tâm tiêm chủng Long Châu,64 Trương Định,Phường Bắc Gia Nghĩa,Tỉnh Lâm Đồng,7h30 - 18h30,1800 6928
+177,Trung tâm tiêm chủng Long Châu,64A Điện Biên Phủ,Phường Trà Vinh,Tỉnh Vĩnh Long,7h30 - 18h30,1800 6928
+178,Trung tâm tiêm chủng Long Châu,67 Lê Thanh Nghị,Xã Gia Lộc,Thành phố Hải Phòng,7h30 - 18h30,1800 6928
+179,Trung tâm tiêm chủng Long Châu,68 Bạch Đằng,Phường Âu Cơ,Tỉnh Phú Thọ,7h30 - 18h30,1800 6928
+180,Trung tâm tiêm chủng Long Châu,68 Quốc Lộ 22B,Xã Tân Biên,Tỉnh Tây Ninh,7h30 - 18h30,1800 6928
+181,Trung tâm tiêm chủng Long Châu,689 Điện Biên,Phường Yên Bái,Tỉnh Lào Cai,7h30 - 18h30,1800 6928
+182,Trung tâm tiêm chủng Long Châu,699-701 Trần Phú,Phường Quang Hanh,Tỉnh Quảng Ninh,7h30 - 18h30,1800 6928
+183,Trung tâm tiêm chủng Long Châu,7 Hai Bà Trưng,Phường Thuận Hóa,Thành phố Huế,7h30 - 18h30,1800 6928
+184,Trung tâm tiêm chủng Long Châu,7 Trần Thị Nghỉ,Phường Hạnh Thông,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+185,Trung tâm tiêm chủng Long Châu,7-9-11 Bắc Sơn,Phường Chương Mỹ,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+186,Trung tâm tiêm chủng Long Châu,71 Hùng Vương,Phường Long Khánh,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+187,Trung tâm tiêm chủng Long Châu,71-73 Trần Hưng Đạo,Phường Tân Thành,Tỉnh Cà Mau,7h30 - 18h30,1800 6928
+188,Trung tâm tiêm chủng Long Châu,719-719B Lê Hồng Phong,Phường Nam Nha Trang,Tỉnh Khánh Hòa,7h30 - 18h30,1800 6928
+189,Trung tâm tiêm chủng Long Châu,74 -76 Tô Ngọc Vân,Phường Thủ Đức,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+190,Trung tâm tiêm chủng Long Châu,74 Biên Hòa,Phường Phủ Lý,Tỉnh Ninh Bình,7h30 - 18h30,1800 6928
+191,Trung tâm tiêm chủng Long Châu,75 Trần Hưng Đạo,Phường Hồng Ngự,Tỉnh Đồng Tháp,7h30 - 18h30,1800 6928
+192,Trung tâm tiêm chủng Long Châu,76 Tuệ Tĩnh,Phường Hoa Lư,Tỉnh Ninh Bình,7h30 - 18h30,1800 6928
+193,Trung tâm tiêm chủng Long Châu,768 Phan Đình Phùng,Phường Kon Tum,Tỉnh Quảng Ngãi,7h30 - 18h30,1800 6928
+194,Trung tâm tiêm chủng Long Châu,78 Trịnh Đình Cửu,Phường Phương Liệt,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+195,Trung tâm tiêm chủng Long Châu,8-10 Trần Phú,Phường Rạch Giá,Tỉnh An Giang,7h30 - 18h30,1800 6928
+196,Trung tâm tiêm chủng Long Châu,81 Hải Thượng Lãn Ông,Phường Thành Sen,Tỉnh Hà Tĩnh,7h30 - 18h30,1800 6928
+197,Trung tâm tiêm chủng Long Châu,81 Nguyễn An Ninh,Phường Dĩ An,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+198,Trung tâm tiêm chủng Long Châu,82-84 Nguyễn Huệ,Phường Cao Lãnh,Tỉnh Đồng Tháp,7h30 - 18h30,1800 6928
+199,Trung tâm tiêm chủng Long Châu,836-838 Phú Riềng Đỏ,Phường Bình Phước,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+200,Trung tâm tiêm chủng Long Châu,84 Trường Chinh,Phường Đức Xuân,Tỉnh Thái Nguyên,7h30 - 18h30,1800 6928
+201,Trung tâm tiêm chủng Long Châu,880 Cù Chính Lan,Phường Hòa Bình,Tỉnh Phú Thọ,7h30 - 18h30,1800 6928
+202,Trung tâm tiêm chủng Long Châu,887 - 889 Võ Văn Vân,Xã Tân Vĩnh Lộc,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+203,Trung tâm tiêm chủng Long Châu,94 Thủ Khoa Huân,Phường Châu Đốc,Tỉnh An Giang,7h30 - 18h30,1800 6928
+204,Trung tâm tiêm chủng Long Châu,94 Trần Hưng Đạo,Phường Phúc Yên,Tỉnh Phú Thọ,7h30 - 18h30,1800 6928
+205,Trung tâm tiêm chủng Long Châu,95 Vĩnh Thông,Phường Mạo Khê,Tỉnh Quảng Ninh,7h30 - 18h30,1800 6928
+206,Trung tâm tiêm chủng Long Châu,95-95/1A Trưng Nữ Vương,Phường Long Châu,Tỉnh Vĩnh Long,7h30 - 18h30,1800 6928
+207,Trung tâm tiêm chủng Long Châu,982-983 Quốc Lộ 51,Phường Long Hưng,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+208,Trung tâm tiêm chủng Long Châu,99 Trần Văn Xã,Phường Trảng Dài,Tỉnh Đồng Nai,7h30 - 18h30,1800 6928
+209,Trung tâm tiêm chủng Long Châu,99 Tổ 9,Phường Nùng Trí Cao,Tỉnh Cao Bằng,7h30 - 18h30,1800 6928
+210,Trung tâm tiêm chủng Long Châu,99-101 Quảng Oai,Xã Quảng Oai,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+211,Trung tâm tiêm chủng Long Châu,A11 Trần Hưng Đạo,Phường Sa Đéc,Tỉnh Đồng Tháp,7h30 - 18h30,1800 6928
+212,Trung tâm tiêm chủng Long Châu,A35 Hùng Vương,Phường Phú Thuỷ,Tỉnh Lâm Đồng,7h30 - 18h30,1800 6928
+213,Trung tâm tiêm chủng Long Châu,"BT11-VT10, Khu Nhà Ở Xa La",Phường Hà Đông,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+214,Trung tâm tiêm chủng Long Châu,"GF-01A, Tầng trệt Co.opmart Thốt Nốt, 212 Quốc Lộ 91",Phường Thuận Hưng,Thành phố Cần Thơ,7h30 - 18h30,1800 6928
+215,Trung tâm tiêm chủng Long Châu,Khu D,Xã Sóc Sơn,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+216,Trung tâm tiêm chủng Long Châu,Khối 2,Xã Đô Lương,Tỉnh Nghệ An,7h30 - 18h30,1800 6928
+217,Trung tâm tiêm chủng Long Châu,Khối 4,Xã Diễn Châu,Tỉnh Nghệ An,7h30 - 18h30,1800 6928
+218,Trung tâm tiêm chủng Long Châu,Khối 4,Xã Nghi Lộc,Tỉnh Nghệ An,7h30 - 18h30,1800 6928
+219,Trung tâm tiêm chủng Long Châu,Khối Tân Phong,Phường Hoàng Mai,Tỉnh Nghệ An,7h30 - 18h30,1800 6928
+220,Trung tâm tiêm chủng Long Châu,"L1-06 Lầu 1, CO.OPMART Cai Lậy, 79 Đường 30/4",Phường Mỹ Phước Tây,Tỉnh Đồng Tháp,7h30 - 18h30,1800 6928
+221,Trung tâm tiêm chủng Long Châu,"Lô 7, 8 Trần Hưng Đạo",Phường Hồng Gai,Tỉnh Quảng Ninh,7h30 - 18h30,1800 6928
+222,Trung tâm tiêm chủng Long Châu,Lô A7 KQH 35 Quang Trung,Phường Lâm Viên-Đà Lạt,Tỉnh Lâm Đồng,7h30 - 18h30,1800 6928
+223,Trung tâm tiêm chủng Long Châu,Lô LK3-08 KDA Nhà Ở Phía Bắc,Phường Thuận Thành,Tỉnh Bắc Ninh,7h30 - 18h30,1800 6928
+224,Trung tâm tiêm chủng Long Châu,NI 189 Cống Quỳnh,Phường Cầu Ông Lãnh,Thành phố Hồ Chí Minh,7h30 - 18h30,1800 6928
+225,Trung tâm tiêm chủng Long Châu,Phố Chợ 1,Xã Đại Phúc,Tỉnh Thái Nguyên,7h30 - 18h30,1800 6928
+226,Trung tâm tiêm chủng Long Châu,Quốc Lộ 32,Xã Hoài Đức,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+227,Trung tâm tiêm chủng Long Châu,"SH0104-SH0204, Tòa Park 7, Vinhomes Time City Park Hill, 25 Ngõ 13 Lĩnh Nam",Phường Vĩnh Tuy,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+228,Trung tâm tiêm chủng Long Châu,TDP 02,Xã Ý Yên,Tỉnh Ninh Bình,7h30 - 18h30,1800 6928
+229,Trung tâm tiêm chủng Long Châu,TDP Mánh,Phường Thuỷ Nguyên,Thành phố Hải Phòng,7h30 - 18h30,1800 6928
+230,Trung tâm tiêm chủng Long Châu,TDPhường 11,Phường Đồng Hới,Tỉnh Quảng Trị,7h30 - 18h30,1800 6928
+237,Trung tâm tiêm chủng Long Châu,"Thửa 119, Trần Hưng Đạo",Phường Vị Thanh,Thành phố Cần Thơ,7h30 - 18h30,1800 6928
+238,Trung tâm tiêm chủng Long Châu,"Thửa 154, Nguyễn Chí Công",Xã Cái Bè,Tỉnh Đồng Tháp,7h30 - 18h30,1800 6928
+239,Trung tâm tiêm chủng Long Châu,Thửa 625-626,Phường Sầm Sơn,Tỉnh Thanh Hóa,7h30 - 18h30,1800 6928
+240,Trung tâm tiêm chủng Long Châu,"Tầng 1, Tòa CT7G, KĐT mới Dương Nội",Phường Dương Nội,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+241,Trung tâm tiêm chủng Long Châu,"Tầng 1, Tòa Nhà CT4A, KĐT Bắc Linh Đàm",Phường Định Công,Thành phố Hà Nội,7h30 - 18h30,1800 6928
+242,Trung tâm tiêm chủng Long Châu,"Tầng 2, Số 1 Nguyễn Văn Cừ",Xã Hiệp Hòa,Tỉnh Bắc Ninh,7h30 - 18h30,1800 6928
+246,Trung tâm tiêm chủng Long Châu,Đại Lộ Đồng Khởi,Phường Phú Khương,Tỉnh Vĩnh Long,7h30 - 18h30,1800 6928
+247,VNVC An Khê,1316 Quang Trung,Phường An Khê,Tỉnh Gia Lai,7h30 - 17h00,028 7102 6595
+248,VNVC An Lạc,539A-539B Kinh Dương Vương,Phường An Lạc,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+249,VNVC An Nhơn,330 Trường Chinh,Phường An Nhơn Đông,Tỉnh Gia Lai,7h30 - 17h00,028 7102 6595
+250,VNVC Ba Tháng Hai,232 3 tháng 2,Phường Hòa Hưng,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+251,VNVC Ba Tri,"Thửa đất số 583, 584, 585, 586, 587 cùng tờ bản đồ số 02 tại khu phố 2",Xã Ba Tri,Tỉnh Vĩnh Long,7h00 - 17h00,028 7102 6595
+252,VNVC Ba Vì,532 Phố Nả,Xã Quảng Oai,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+253,VNVC Buôn Hồ,201 Trần Hưng Đạo,Phường Buôn Hồ,Tỉnh Đắk Lắk,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+254,VNVC Bàu Bàng,"3-4 lô A8, đường NC",Xã Bàu Bàng,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+255,VNVC Bình Hòa,084A Quốc lộ 13,Phường Bình Hòa,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+257,VNVC Bình Minh,"Số 79A, Nguyễn Văn Thảnh, khóm 2",Phường Cái Vồn,Tỉnh Vĩnh Long,7h30 - 17h00,028 7102 6595
+258,VNVC Bình Phước,1109 Phú Riềng Đỏ,Phường Bình Phước,Tỉnh Đồng Nai,7h30 - 17h00,028 7102 6595
+259,VNVC Bình Thủy,"L8-12, L8-13, L8-14, L8-15, L8-16 Lạc Long Quân, KV 5",Phường Bình Thủy,Thành phố Cần Thơ,7h30 - 17h00,028 7102 6595
+260,VNVC Bình Tân,175-177-179 Vành Đai Trong,Phường An Lạc,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+261,VNVC Bình Tân 2,"Lầu 1 Siêu thị Sài Gòn Co.op Bình Tân 2, 819 Hương Lộ 2",Phường Bình Trị Đông,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+262,VNVC Bình Đại,"Thửa đất số 176, 177, cùng tờ bản đồ số 20, Đồng Khởi, KPhường3",Xã Bình Đại,Tỉnh Vĩnh Long,7h00 - 17h00,028 7102 6595
+263,VNVC Bạc Liêu,2 Hoàng Văn Thụ,Phường Bạc Liêu,Tỉnh Cà Mau,7h30 - 17h00,028 7102 6595
+264,VNVC Bảo Lộc,"Siêu thị Sài gòn Co.op Bảo lộc, Tháp Nước, Trần Phú",Phường 2 Bảo Lộc,Tỉnh Lâm Đồng,7h30 - 17h00,028 7102 6595
+265,VNVC Bến Cát,580 QL.13,Phường Bến Cát,Tỉnh Bình Dương,7h30 - 17h00,028 7102 6595
+266,VNVC Bến Lức,"Tầng trệt Siêu thị Co.opmart Bến Lức, 61 QL.1A",Xã Bến Lức,Tỉnh Tây Ninh,7h00 - 17h00,028 7102 6595
+267,VNVC Bến Thủy,174 Nguyễn Du,Phường Trường Vinh,Tỉnh Nghệ An,7h30 - 17h00,028 7102 6595
+268,VNVC Bến Tre,"Tầng 2 TTTM Go! Bến Tre, KPhường1, Võ Nguyên Giáp",Phường Sơn Đông,Tỉnh Vĩnh Long,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+269,VNVC Bửu Long,315 Huỳnh Văn Nghệ,Phường Trấn Biên,Tỉnh Đồng Nai,7h30 - 17h00,028 7102 6595
+270,VNVC Cai Lậy,"414 QL.1, KPhường1",Phường Cai Lậy,Tỉnh Đồng Tháp,7h30 - 17h00,028 7102 6595
+271,VNVC Cao Lãnh - Đồng Tháp,"Siêu thị Sài Gòn Co.op Cao Lãnh, số 01 Ngô Thời Nhậm",Phường Cao Lãnh,Tỉnh Đồng Tháp,7h30 - 17h00,028 7102 6595
+272,VNVC Celadon,46 Đường CN1,Phường Tây Thạnh,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+273,VNVC Châu Thành Kiên Giang,52 Quốc Lộ 61,Xã Bình An,Tỉnh An Giang,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+274,VNVC Châu Đốc,60 Phan Đình Phùng,Phường Châu Đốc,Tỉnh An Giang,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+275,VNVC Châu Đức,106A - 106B đường 30/4,Xã Ngãi Giao,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+276,VNVC Châu Ổ,496 Phạm Văn Đồng,Xã Bình Sơn,Tỉnh Quảng Ngãi,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+277,VNVC Chơn,Đường Phạm Hồng Thái,Phường Chơn Thành,Tỉnh Đồng Nai,7h00 - 17h00,028 7102 6595
+278,VNVC Chợ Gạo,"530 ô 1, khu 2",Xã Chợ Gạo,Tỉnh Đồng Tháp,7h00 - 17h00,028 7102 6595
+279,VNVC Cà Mau,Số 138-140 Ngô Quyền,Phường An Xuyên,Tỉnh Cà Mau,7h30 - 17h00,028 7102 6595
+280,VNVC Cái Bè,242 Trương Công Định,Xã Cái Bè,Tỉnh Đồng Tháp,7h30 - 17h00,028 7102 6595
+281,VNVC Cát Linh,"Tầng 2 tòa nhà dịch vụ thương mại NHS, 214 phố Hào Nam",Phường Ô Chợ Dừa,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+282,VNVC Cần Đước,48 Quốc lộ 50,Xã Cần Đước,Tỉnh Tây Ninh,7h30 - 17h00,028 7102 6595
+283,VNVC Cẩm Lệ,432-434-436 Cách Mạng Tháng 8,Phường Cẩm Lệ,Thành phố Đà Nẵng,7h30 - 17h00,028 7102 6595
+284,VNVC Cẩm Phả,khu Sơn Thạch,Phường Quang Hanh,Tỉnh Quảng Ninh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+285,VNVC Cổ Nhuế,232-234 Phạm Văn Đồng,Phường Phú Diễn,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+286,VNVC Củ Chi 2,830 Phan Văn Khải,Xã Tân An Hội,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+287,VNVC Củ Chi 3,37 Tỉnh Lộ 2,Xã Củ Chi,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+288,VNVC Diễn Châu,"Số 9, khối 3",Xã Diễn Châu,Tỉnh Nghệ An,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+289,VNVC Dĩ An,"Charm Plaza, 30 DT743C",Phường Dĩ An,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+290,VNVC Dương Minh Châu,đường DT781,Xã Dương Minh Châu,Tỉnh Tây Ninh,7h30 - 17h00,028 7102 6595
+291,VNVC Dương Nội,"Tầng 1-Tòa nhà CT4, The Pride, khu đô thị mới An Hưng",Phường Hà Đông,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+292,VNVC Ea Kar,26 Nguyễn Tất Thành,Xã Ea Kar,Tỉnh Đắk Lắk,7h30 - 17h00,028 7102 6595
+293,VNVC Ea Tam,298 Lê Duẩn,Phường Buôn Ma Thuột,Tỉnh Đắk Lắk,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+294,VNVC Gia Kiệm,"13/4, QL.20",Xã Thống Nhất,Tỉnh Đồng Nai,7h30 - 17h00,028 7102 6595
+295,VNVC Gia Lâm,187 Ngô Xuân Quảng,Xã Gia Lâm,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+296,VNVC Gia Nghĩa,39 Hùng Vương,Phường Bắc Gia Nghĩa,Tỉnh Lâm Đồng,7h30 - 17h00,028 7102 6595
+297,VNVC Giao Thủy,371 Trần Hưng Đạo,Xã Giao Thủy,Tỉnh Ninh Bình,7h30 - 17h00,028 7102 6595
+298,VNVC Gò Công 2,Số 163 đường Trần Công Tường,Phường Gò Công,Tỉnh Đồng Tháp,7h00 - 17h00,028 7102 6595
+299,VNVC Gò Đen,QL.1A,Xã Mỹ Yên,Tỉnh Tây Ninh,7h00 - 17h00,028 7102 6595
+300,VNVC Hai Bà Trưng,290 Hai Bà Trưng,Phường Tân Định,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+301,VNVC Hiệp Bình Phước,566 Quốc Lộ 13,Phường Hiệp Bình,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+302,VNVC Hoài Nhơn,95 Trần Hưng Đạo,Phường Bồng Sơn,Tỉnh Gia Lai,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+303,VNVC Hoàng Mai,Khối Bắc Mỹ,Phường Hoàng Mai,Tỉnh Nghệ An,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+304,VNVC Hoằng Hóa,"Số 216, DT510",Xã Hoằng Hóa,Tỉnh Thanh Hóa,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+305,VNVC Huế 2,111 Lý Thái Tổ,Phường Hương An,Thành phố Huế,7h30 - 17h00,028 7102 6595
+306,VNVC Huỳnh Tấn Phát,1189 Huỳnh Tấn Phát,Phường Phú Thuận,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+307,VNVC Hà Nam,"TDP Mễ Nội, đường Lê Duẩn",Phường Phủ Lý,Tỉnh Ninh Bình,7h30 - 17h00,028 7102 6595
+308,VNVC Hà Tĩnh,158 Trần Phú,Phường Thành Sen,Tỉnh Hà Tĩnh,7h30 - 17h00,028 7102 6595
+309,VNVC Hòa Bình,414 Trần Hưng Đạo,Phường Hòa Bình,Tỉnh Phú Thọ,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+310,VNVC Hòa Thành,64 Phạm Văn Đồng,Phường Thanh Điền,Tỉnh Tây Ninh,7h30 - 17h00,028 7102 6595
+311,VNVC Hóc Môn,338 Tô Ký,Xã Đông Thạnh,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+312,VNVC Hương Thủy,580 Nguyễn Tất Thành,Phường Hương Thủy,Thành phố Huế,7h30 - 17h00,028 7102 6595
+313,VNVC Hải Dương,Lô 3.1 - 07 khu đô thị mới phía Tây,Phường Lê Thanh Nghị,Thành phố Hải Phòng,7h30 - 17h00,028 7102 6595
+314,VNVC Hải Hậu,321 tổ dân phố số 3,Phường Hải Hậu,Tỉnh Ninh Bình,7h30 - 17h00,028 7102 6595
+316,VNVC Hải Phòng,"Thửa đất số 11, Lô 30A, Khu đô thị mới ngã 5 Sân Bay Cát Bi, Lê Hồng Phong",Phường Gia Viên,Thành phố Hải Phòng,7h30 - 17h00,028 7102 6595
+317,VNVC Hậu Nghĩa,"464 ô 3, khu A",Xã Hậu Nghĩa,Tỉnh Tây Ninh,7h30 - 17h00,028 7102 6595
+318,VNVC Hồng Ngự,243 - 245 Lê Hồng Phong,Phường Hồng Ngự,Tỉnh Đồng Tháp,7h30 - 17h00,028 7102 6595
+319,VNVC Hội An,537 Hai Bà Trưng,Phường Hội An,Thành phố Đà Nẵng,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+320,VNVC Kha Vạn Cân,"1206, Kha Vạn Cân",Phường Linh Xuân,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+321,VNVC Kiến Tường,"176 - 178 - 180 Hùng Vương, KPhường1",Phường Kiến Tường,Tỉnh Tây Ninh,7h30 - 17h00,028 7102 6595
+322,VNVC Kon Tum,786 Phan Đình Phùng,Phường Kon Tum,Tỉnh Quảng Ngãi,7h30 - 17h00,028 7102 6595
+323,VNVC Krông Pắc,"Km 28, Quốc lộ 26",Xã Krông Pắc,Tỉnh Đắk Lắk,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+324,VNVC La Gi,307 Thống Nhất,Phường La Gi,Tỉnh Lâm Đồng,7h30 - 17h00,028 7102 6595
+325,VNVC Linh Đàm,"Ô 08 Dãy B – Lô TT3, khu đô thị mới Tây Nam hồ Linh Đàm",Phường Hoàng Liệt,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+326,VNVC Liên Chiểu,161 Âu Cơ,Phường Liên Chiểu,Thành phố Đà Nẵng,7h30 - 17h00,028 7102 6595
+327,VNVC Long Bình Tân,"Tầng trệt TTTM Go! Đồng Nai, số 833 Xa lộ Hà Nội",Phường Long Hưng,Tỉnh Đồng Nai,7h30 - 17h00,028 7102 6595
+328,VNVC Long Thạnh Mỹ,72 Nguyễn Văn Tăng,Phường Long Bình,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+329,VNVC Long Đất,QL.55,Xã Long Điền,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+330,VNVC Lê Trọng Tấn,"C31-BTSL2 ô số 09, C31-BTSL2 ô số 10, Khu đô thị mới hai bên đường Lê Trọng Tấn",Phường Dương Nội,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+331,VNVC Lạng Sơn,485 Bà Triệu,Phường Đông Kinh,Tỉnh Lạng Sơn,7h30 - 17h00,028 7102 6595
+332,VNVC Mỏ Cày Nam,38B1 ấp 7,Xã Mỏ Cày,Tỉnh Vĩnh Long,7h00 - 17h00,028 7102 6595
+333,VNVC Mỹ Tho 2,545 Lê Văn Phẩm,Phường Đạo Thạnh,Tỉnh Đồng Tháp,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+334,VNVC Mỹ Tho 3,"304 Bis Lý Thường Kiệt, KPhường9",Phường Đạo Thạnh,Tỉnh Đồng Tháp,7h30 - 17h00,028 7102 6595
+335,VNVC Nam Ô,28-30 Mê Linh,Phường Hải Vân,Thành phố Đà Nẵng,7h30 - 17h00,028 7102 6595
+336,VNVC Nghi Tàm,175 Nghi Tàm,Phường Tây Hồ,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+337,VNVC Nghĩa Hưng,325 Phạm Văn Đồng,Xã Nghĩa Hưng,Tỉnh Ninh Bình,7h30 - 17h00,028 7102 6595
+338,VNVC Nguyễn Duy Trinh 1,"T1.01 và T2.01 Khối 4, Tòa nhà LA ASTORIA, 383 Nguyễn Duy Trinh",Phường Bình Trưng,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+339,VNVC Nguyễn Duy Trinh 2,733-733A Nguyễn Duy Trinh,Phường Long Trường,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+340,VNVC Nguyễn Thị Tú,301 Nguyễn Thị Tú,Phường Bình Tân,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+341,VNVC Nguyễn Trãi,275 Nguyễn Trãi,Phường Khương Đình,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+342,VNVC Nguyễn Văn Lượng,162 Nguyễn Văn Lượng,Phường Gò Vấp,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+343,VNVC Nguyễn Văn Quá,71- 73 Nguyễn Văn Quá,Phường Đông Hưng Thuận,Thành phố Hồ Chí Minh,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+344,VNVC Nguyễn Ảnh Thủ,785 Nguyễn Ảnh Thủ,Phường Trung Mỹ Tây,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+345,VNVC Ngã Bảy,"2035 Hùng Vương, KV.III",Phường Ngã Bảy,Thành phố Cần Thơ,7h30 - 17h00,028 7102 6595
+346,VNVC Ngũ Hành Sơn,367 Lê Văn Hiến,Phường Ngũ Hành Sơn,Thành phố Đà Nẵng,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+347,VNVC Nhơn Trạch,Lý Thái Tổ,Xã Nhơn Trạch,Tỉnh Đồng Nai,7h30 - 17h00,028 7102 6595
+348,VNVC Ninh Bình,2 Tôn Đức Thắng,Phường Hoa Lư,Tỉnh Ninh Bình,7h30 - 17h00,028 7102 6595
+349,VNVC Ninh Hòa,"Thửa đất số 137, QL.1A, TDP Phước Đa 3",Phường Ninh Hòa,Tỉnh Khánh Hòa,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+350,VNVC Núi Thành,304 Phạm Văn Đồng,Xã Núi Thành,Thành phố Đà Nẵng,7h30 - 17h00,028 7102 6595
+351,VNVC Phan Rang,35 đường 21/8,Phường Phan Rang,Tỉnh Khánh Hòa,7h30 - 17h00,028 7102 6595
+352,VNVC Phan Thiết,"M1, M2, M3, M4 Tôn Đức Thắng",Phường Hàm Thắng,Tỉnh Lâm Đồng,7h30 - 17h00,028 7102 6595
+353,VNVC Phong Phú,2134 Văn Tiến Dũng,Xã Bình Hưng,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+354,VNVC Phú Giáo,534 tổ 5,Xã Phú Giáo,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+355,VNVC Phú Mỹ,"Tầng trệt, TTTM Sài Gòn Co.op, QL.51",Phường Phú Mỹ,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+356,VNVC Phú Tài,192-194 Lạc Long Quân,Phường Quy Nhơn Bắc,Tỉnh Gia Lai,7h30 - 17h00,028 7102 6595
+357,VNVC Phú Tân,"Thửa đất số 826, Nguyễn Thị Định",Phường Phú Tân,Tỉnh Vĩnh Long,7h30 - 17h00,028 7102 6595
+358,VNVC Phúc Thọ,124 Lạc Trị,Xã Phúc Thọ,Thành phố Hà Nội,7h30 - 11h30 và 13h30 - 17h30,028 7102 6595
+359,VNVC Phạm Hùng,"Gian số L2-04, C6/27 Phạm Hùng",Xã Bình Hưng,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+360,VNVC Phố Nối,239-243 Nguyễn Văn Linh,Phường Mỹ Hào,Tỉnh Hưng Yên,7h30 - 17h00,028 7102 6595
+361,VNVC Phổ Yên,588 Phạm Văn Đồng,Phường Ba Hàng,Tỉnh Thái Nguyên,7h30 - 17h00,028 7102 6595
+362,VNVC Quảng Xương,266 Tố Hữu,Xã Lưu Vệ,Tỉnh Thanh Hóa,7h30 - 11h30,028 7102 6595
+363,VNVC Quận 10,460 Đường 3 Tháng 2,Phường Hòa Hưng,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+364,VNVC Quận 6,"Tầng 2, Tòa nhà Nhật Đỉnh Tower, 245 Nguyễn Văn Luông",Phường 11,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+365,VNVC Quận 8,"Tòa Green River, Khối C, Tầng 02, 2225 Phạm Thế Hiển",Phường Bình Đông,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+366,VNVC Quận 9,"Sài Gòn Villas Hill, 99 Đường Lê Văn Việt",Phường Tăng Nhơn Phú,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+367,VNVC Quế Võ,Phố Mao Dộc,Phường Phương Liễu,Tỉnh Bắc Ninh,7h30 - 17h00,028 7102 6595
+368,VNVC Sa Đéc,"13/1 Nguyễn Tất Thành, khóm Cái Sơn",Phường Sa Đéc,Tỉnh Đồng Tháp,7h30 - 17h00,028 7102 6595
+369,VNVC Sóc Sơn,Khu đấu giá đất,Xã Sóc Sơn,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+370,VNVC Sóc Trăng,"TTTM Sài Gòn Co.op, tầng trệt, số 6 Hùng Vương",Phường Sóc Trăng,Thành phố Cần Thơ,7h30 - 17h00,028 7102 6595
+371,VNVC Sông Cầu,109 Đoàn Thị Điểm,Phường Sông Cầu,Tỉnh Đắk Lắk,7h30 - 17h00,028 7102 6595
+372,VNVC Sơn Trà,909 Ngô Quyền,Phường An Hải,Thành phố Đà Nẵng,7h30 - 17h00,028 7102 6595
+373,VNVC Sơn Tây,1 La thành,Phường Sơn Tây,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+374,VNVC Tam Trinh,156 Tam Trinh,Phường Hoàng Mai,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+375,VNVC Thanh Trì,"Ô đất số 5 BT4 ĐTM Pháp Vân- Tứ Hiệp, 6A phố Trần Thủ Độ",Phường Yên Sở,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+376,VNVC Thiệu Hóa,Tiểu khu 02,Xã Thiệu Hoá,Tỉnh Thanh Hóa,7h30 - 11h30 và 13h30 - 17h30,028 7102 6595
+377,VNVC Thuận Giao,1A1/789 đường 22/12,Phường Thuận Giao,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+378,VNVC Thái Bình,"Tầng 1 - TTTM Go! Thái Bình, đường Trần Thái Tông",Phường Vũ Phúc,Tỉnh Hưng Yên,7h30 - 17h00,028 7102 6595
+379,VNVC Thái Hòa,"38 Lê Hồng Phong, Khối Tân Thành",Phường Thái Hòa,Tỉnh Nghệ An,7h30 - 11h30 và 13h30 - 17h30,028 7102 6595
+380,VNVC Thường Tín,112 Trần Lư,Xã Thường Tín,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+381,VNVC Thạch Thất,44 đường 420,Xã Thạch Thất,Thành phố Hà Nội,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+382,VNVC Thạnh Lộc,97 TL19,Phường An Phú Đông,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+383,VNVC Thắng Nhì,"Tầng 3 TTTM Lapen Center, số 33A đường 30/4",Phường Tam Thắng,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+384,VNVC Thị Xã Phú Thọ,243 KDC Tân Lập,Phường Phú Thọ,Tỉnh Phú Thọ,7h30 - 17h00,028 7102 6595
+385,VNVC Thọ Xuân,"Kiot 18, 19, 20 đường Lam Sơn, khu đô thị Ngôi Sao",Xã Thọ Xuân,Tỉnh Thanh Hóa,7h30 - 11h30 và 13h30 - 17h30,028 7102 6595
+386,VNVC Thốt Nốt,"545C QL91, KV.Long Thạnh 2",Phường Thốt Nốt,Thành phố Cần Thơ,7h30 - 17h00,028 7102 6595
+387,VNVC Thới An,109 Lê Thị Riêng,Phường Thới An,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+388,VNVC Thủy Nguyên,22 Phố Mới,Phường Thủy Nguyên,Thành phố Hải Phòng,7h30 - 17h00,028 7102 6595
+389,VNVC Triệu Sơn,53 Phố Giắt,Xã Triệu Sơn,Tỉnh Thanh Hóa,7h30 - 11h30 và 13h30 - 17h30,028 7102 6595
+390,VNVC Trung Kính,"Tầng 2, toà nhà Chelsea Park, 116 Trung Kính",Phường Yên Hoà,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+391,VNVC Trà Vinh,"Tầng 01 TTTM GO! Trà Vinh, Võ Nguyên Giáp",Phường Nguyệt Hóa,Tỉnh Vĩnh Long,7h30 - 17h00,028 7102 6595
+392,VNVC Trảng Bom,109 Trường Chinh,Phường Trảng Bom,Thành phố Đồng Nai,7h30 - 17h00,028 7102 6595
+393,VNVC Trảng Dài,241 Bùi Trọng Nghĩa,Phường Trảng Dài,Tỉnh Đồng Nai,7h30 - 17h00,028 7102 6595
+394,VNVC Trực Ninh,136 đường 21B,Xã Cổ Lễ,Tỉnh Ninh Bình,7h30 - 17h15 (Nghỉ CN),028 7102 6595
+395,VNVC Tuy Hòa,183 Nguyễn Huệ,Phường Tuy Hòa,Tỉnh Đắk Lắk,7h30 - 17h00,028 7102 6595
+396,VNVC Tuyên Quang,207 Bình Thuận,Phường Minh Xuân,Tỉnh Tuyên Quang,7h30 - 17h00,028 7102 6595
+397,VNVC Tân Biên,44/3 Quốc lộ 1A,Phường Long Bình,Tỉnh Đồng Nai,7h30 - 17h00,028 7102 6595
+398,VNVC Tân Hiệp,"QL1A, KPhườngTân Phú",Xã Châu Thành,Tỉnh Đồng Tháp,7h00 - 17h00,028 7102 6595
+399,VNVC Tân Kiên,D16/9-D16/9B Nguyễn Cửu Phú,Xã Tân Nhựt,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+400,VNVC Tân Thuận,385 Huỳnh Tấn Phát,Phường Tân Thuận,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+401,VNVC Tân Túc Bình Chánh,312 Bùi Thanh Khiết,Xã Tân Nhựt,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+402,VNVC Tân Uyên,"Thửa đất số 429, đường DT746",Phường Tân Uyên,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+403,VNVC Tây Mỗ,"Số nhà JA11-02, khu đô thị Thiên đường Bảo Sơn",Xã An Khánh,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+404,VNVC Tỉnh Lộ 10,598 Tỉnh Lộ 10,Phường Bình Trị Đông,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+405,VNVC Từ Sơn,266 Trần Phú,Phường Từ Sơn,Tỉnh Bắc Ninh,7h30 - 17h00,028 7102 6595
+406,VNVC Việt Hưng,"Căn hộ C4 Lô BT04, Đô thị mới Việt Hưng",Phường Việt Hưng,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+407,VNVC Văn Giang,888 Khu Đô thị mới Văn Giang,Xã Văn Giang,Tỉnh Hưng Yên,7h30 - 17h15,028 7102 6595
+408,VNVC Văn Phú,"Tầng 1, chung cư La Casta Tower, khu đô thị mới Văn Phú",Phường Kiến Hưng,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+409,VNVC Vĩnh Long 2,"25A, Đinh Tiên Hoàng, khóm 2",Phường Tân Hạnh,Tỉnh Vĩnh Long,7h30 - 17h00,028 7102 6595
+410,VNVC Vĩnh Lộc,331 Võ Văn Vân,Xã Tân Vĩnh Lộc,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+411,VNVC Vĩnh Yên,777 Nguyễn Tất Thành,Phường Vĩnh Yên,Tỉnh Phú Thọ,7h30 - 17h00,028 7102 6595
+412,VNVC Vũng Tàu,"Tầng trệt, Block B Chung cư Vũng Tàu Melody, 149 Võ Thị Sáu",Phường Vũng Tàu,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+413,VNVC Vạn Phúc,"B-TT04-09, B-TT04-11, B-TT04-11A khu nhà ở Ngân Hà Vạn Phúc",Phường Hà Đông,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+414,VNVC Xuyên Mộc,Tỉnh lộ 328,Xã Hồ Tràm,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+415,VNVC Xuân Lộc,78 Hùng Vương,Xã Xuân Lộc,Tỉnh Đồng Nai,7h30 - 17h00,028 7102 6595
+416,VNVC Xuân Mai,Khu Tân Xuân,Xã Xuân Mai,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595
+417,VNVC Xuân Thới Thượng,39N Phan Văn Hớn,Xã Bà Điểm,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+418,VNVC Yên Bái,34 Nguyễn Văn cừ,Phường Yên Bái,Tỉnh Lào Cai,7h30 - 17h00,028 7102 6595
+419,VNVC Ái Nghĩa,105 Huỳnh Ngọc Huệ,Xã Đại Lộc,Thành phố Đà Nẵng,7h30 - 11h30 và 13h00 - 17h00,028 7102 6595
+420,VNVC Ô Môn,"Số 411 Trần Hưng Đạo, KV.15",Phường Ô Môn,Thành phố Cần Thơ,7h30 - 17h00,028 7102 6595
+422,VNVC Đak Đoa,326 Nguyễn Huệ,Xã Đak Đoa,Tỉnh Gia Lai,7h30 - 17h00,028 7102 6595
+423,VNVC Điện Biên,"L2-08, Tầng L2 Trung tâm thương mại Vincom Plaza Điện Biên Phủ",Phường Điện Biên Phủ,Tỉnh Điện Biên,7h30 - 11h30 và 13h30 - 17h30,028 7102 6595
+424,VNVC Điện Biên Phủ,111 Điện Biên Phủ,Phường Gia Định,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+425,VNVC Điện Bàn,84-86 Hoàng Diệu,Phường Điện Bàn,Thành phố Đà Nẵng,7h30 - 11h30 và 13h30 - 17h30,028 7102 6595
+426,VNVC Đà Lạt,274 Phù Đổng Thiên Vương,Phường Lâm Viên-Đà Lạt,Tỉnh Lâm Đồng,7h30 - 17h00,028 7102 6595
+427,VNVC Đà Nẵng,"Lô 02, 03-A4.3 Khu công viên Bắc tượng đài",Phường Hòa Cường,Thành phố Đà Nẵng,7h30 - 17h00,028 7102 6595
+429,VNVC Đông Hà,151 Hùng Vương,Phường Nam Đông Hà,Tỉnh Quảng Trị,7h30 - 17h00,028 7102 6595
+430,VNVC Đông Hòa,"TMDV2-04, tầng 2, Chung cư Phúc Đạt Connect 2, số 159, QL.1K",Phường Đông Hòa,Thành phố Hồ Chí Minh,7h30 - 17h00,028 7102 6595
+432,VNVC Đại Phước,Lý Thái Tổ,Xã Đại Phước,Tỉnh Đồng Nai,7h30 - 17h00,028 7102 6595
+433,VNVC Định Quán,"Km 116, QL.20",Xã Phú Hòa,Tỉnh Đồng Nai,7h30 - 17h00,028 7102 6595
+434,VNVC Đồng Hới,58A Nguyễn Hữu Cảnh,Phường Đồng Hới,Tỉnh Quảng Trị,7h30 - 17h00,028 7102 6595
+435,VNVC Đức Hòa,"125B tỉnh lộ 824, KPhường2",Xã Đức Hòa,Tỉnh Tây Ninh,7h30 - 17h00,028 7102 6595
+436,VNVC Đức Phổ,294 Nguyễn Nghiêm,Phường Đức Phổ,Tỉnh Quảng Ngãi,"7h30 - 11h30 và 13h30 - 17h30 (Nghỉ chiều Thứ 3, Thứ 6)",028 7102 6595
+437,VNVC Ứng Hòa,61 Thanh Ấm,Xã Vân Đình,Thành phố Hà Nội,7h30 - 17h00,028 7102 6595

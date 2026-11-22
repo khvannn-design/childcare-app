@@ -1,0 +1,1189 @@
+.TRANG-TIM-CHNG {
+    background: linear-gradient(180deg,
+            rgba(255, 186, 226, 1) 0%,
+            rgba(255, 217, 239, 1) 3%,
+            rgba(255, 230, 245, 1) 7%,
+            rgba(255, 255, 255, 1) 11%);
+    width: 100%;
+    min-width: 430px;
+    min-height: 1039px;
+    position: relative;
+}
+
+.TRANG-TIM-CHNG .hero-card {
+    display: flex;
+    width: 398px;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    position: absolute;
+    top: 127px;
+    left: 17px;
+    background-color: #ff72c44a;
+    border-radius: 24px;
+    transform: translateY(-10px);
+}
+
+.TRANG-TIM-CHNG .hero-icon {
+    display: flex;
+    flex-direction: column;
+    width: 56px;
+    height: 56px;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    position: relative;
+    background-color: #ffffff;
+    border-radius: 16px;
+}
+
+.TRANG-TIM-CHNG .syringe {
+    position: relative;
+    width: 24px;
+    height: 24px;
+}
+
+.TRANG-TIM-CHNG .vector {
+    position: absolute;
+    width: 95.84%;
+    height: 95.84%;
+    top: 4.16%;
+    left: 4.16%;
+}
+
+.TRANG-TIM-CHNG .div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.TRANG-TIM-CHNG .text-wrapper {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    opacity: 0.8;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .p {
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-2 {
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .pill-coming {
+    background-color: #730364;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 999px;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-3 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .hero-actions {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.TRANG-TIM-CHNG .vector-wrapper {
+    position: relative;
+    width: 18px;
+    height: 18px;
+}
+
+.TRANG-TIM-CHNG .img {
+    position: absolute;
+    width: 68.06%;
+    height: 80.56%;
+    top: 19.44%;
+    left: 31.94%;
+}
+
+.TRANG-TIM-CHNG .quick-actions {
+    display: flex;
+    width: 398px;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 12px 8px;
+    position: absolute;
+    top: 266px;
+    left: 15px;
+    background-color: #ffffff;
+    border-radius: 22px;
+    transform: translateY(-20px);
+}
+
+.TRANG-TIM-CHNG .action {
+    display: flex;
+    flex-direction: column;
+    height: 106px;
+    align-items: center;
+    gap: 8px;
+    padding: 0px 2px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.TRANG-TIM-CHNG .frame {
+    display: flex;
+    flex-direction: column;
+    width: 45px;
+    height: 45px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #ffd9ef;
+    border-radius: 20px;
+}
+
+.TRANG-TIM-CHNG .img-wrapper {
+    position: relative;
+    width: 18px;
+    height: 18px;
+    transform: translate(-2px, -2px);
+}
+
+.TRANG-TIM-CHNG .vector-2 {
+    position: absolute;
+    width: 92.50%;
+    height: 96.67%;
+    top: 3.33%;
+    left: 7.50%;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-4 {
+    align-self: stretch;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    font-size: 13px;
+    text-align: center;
+    position: relative;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .vector-3 {
+    position: absolute;
+    width: 88.33%;
+    height: 96.67%;
+    top: 3.33%;
+    left: 11.67%;
+}
+
+.TRANG-TIM-CHNG .schedule-section {
+    display: flex;
+    flex-direction: column;
+    width: 398px;
+    align-items: flex-start;
+    gap: 12px;
+    position: absolute;
+    top: 384px;
+    left: 15px;
+    transform: translateY(-30px);
+}
+
+.TRANG-TIM-CHNG .schedule-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.TRANG-TIM-CHNG .vector-4 {
+    position: absolute;
+    width: 93.06%;
+    height: 97.23%;
+    top: 2.77%;
+    left: 6.94%;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-5 {
+    width: fit-content;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    font-size: 16px;
+    position: relative;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .filter-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: 1px solid;
+    border-color: #ff72c426;
+}
+
+.TRANG-TIM-CHNG .filter {
+    position: relative;
+    width: 16px;
+    height: 16px;
+    transform: translate(-5px, -5px);
+}
+
+.TRANG-TIM-CHNG .vector-5 {
+    position: absolute;
+    width: 97.92%;
+    height: 93.75%;
+    top: 6.25%;
+    left: 2.08%;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-6 {
+    position: relative;
+    width: fit-content;
+    margin-top: -0.5px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .schedule-list {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.TRANG-TIM-CHNG .div-2 {
+    display: flex;
+    width: 398px;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.TRANG-TIM-CHNG .shield-wrapper {
+    width: 36px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffd9ef;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.TRANG-TIM-CHNG .vector-6 {
+    position: absolute;
+    width: 88.89%;
+    height: 97.23%;
+    top: 2.77%;
+    left: 11.11%;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-7 {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-8 {
+    position: relative;
+    align-self: stretch;
+    opacity: 0.8;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .pill-done {
+    background-color: #11c31726;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 999px;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-9 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #1c6d1e;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-TIM-CHNG .chevron-right {
+    position: relative;
+    width: 16px;
+    height: 16px;
+    opacity: 0.4;
+}
+
+.TRANG-TIM-CHNG .vector-7 {
+    position: absolute;
+    width: 68.75%;
+    height: 81.25%;
+    top: 18.75%;
+    left: 31.25%;
+}
+
+.TRANG-TIM-CHNG .vector-8 {
+    position: absolute;
+    width: 88.89%;
+    height: 97.22%;
+    top: 2.78%;
+    left: 11.11%;
+}
+
+.TRANG-TIM-CHNG .pill-due {
+    background-color: #ff900026;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 999px;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-10 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #bd4825;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-TIM-CHNG .div-wrapper {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ff72c463;
+    border-radius: 999px;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-11 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-TIM-CHNG .pill-pending {
+    background-color: #f9e4ba;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 999px;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-12 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #592004;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-TIM-CHNG .h-s-b {
+    display: flex;
+    width: 394px;
+    height: 66px;
+    align-items: center;
+    gap: 12px;
+    position: absolute;
+    top: 40px;
+    left: 19px;
+}
+
+.TRANG-TIM-CHNG .nh-i-din-b {
+    position: relative;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    min-height: 52px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex: 0 0 52px;
+}
+
+.TRANG-TIM-CHNG .nh-i-din-b img.img {
+    position: static;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+}
+
+
+.TRANG-TIM-CHNG .thng-tin-b {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.TRANG-TIM-CHNG .n-i-dung {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 17px;
+    letter-spacing: 0;
+    line-height: 26.3px;
+}
+
+.TRANG-TIM-CHNG .n-i-dung-2 {
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 18.6px;
+}
+
+.TRANG-TIM-CHNG {
+    background: linear-gradient(180deg,
+            rgba(255, 186, 226, 1) 0%,
+            rgba(255, 217, 239, 1) 3%,
+            rgba(255, 230, 245, 1) 7%,
+            rgba(255, 255, 255, 1) 11%);
+    width: 100%;
+    min-width: 430px;
+    min-height: 1039px;
+    position: relative;
+}
+
+.TRANG-TIM-CHNG button {
+    border: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
+.TRANG-TIM-CHNG button:focus-visible {
+    outline: 2px solid #730364;
+    outline-offset: 3px;
+}
+
+.TRANG-TIM-CHNG .hero-card {
+    display: flex;
+    width: 398px;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    position: absolute;
+    top: 127px;
+    left: 17px;
+    background-color: #ff72c44a;
+    border-radius: 24px;
+}
+
+.TRANG-TIM-CHNG .hero-icon {
+    display: flex;
+    flex-direction: column;
+    width: 56px;
+    height: 56px;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    position: relative;
+    background-color: #ffffff;
+    border-radius: 16px;
+}
+
+.TRANG-TIM-CHNG .syringe {
+    position: relative;
+    width: 24px;
+    height: 24px;
+}
+
+.TRANG-TIM-CHNG .vector {
+    position: absolute;
+    width: 95.84%;
+    height: 95.84%;
+    top: 4.16%;
+    left: 4.16%;
+}
+
+.TRANG-TIM-CHNG .div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.TRANG-TIM-CHNG .text-wrapper {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    opacity: 0.8;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .p {
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-2 {
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .pill-coming {
+    background-color: #730364;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 999px;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-3 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .hero-actions {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.TRANG-TIM-CHNG .vector-wrapper-1 {
+    position: relative;
+    width: 18px;
+    height: 18px;
+    transform: translate(-3px, -5px);
+}
+
+.TRANG-TIM-CHNG .hero-actions .vector-wrapper {
+    padding: 0;
+    background: transparent;
+}
+
+.TRANG-TIM-CHNG .img {
+    position: absolute;
+    width: 68.06%;
+    height: 80.56%;
+    top: 19.44%;
+    left: 31.94%;
+}
+
+.TRANG-TIM-CHNG .quick-actions {
+    display: flex;
+    width: 398px;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 12px 8px;
+    position: absolute;
+    top: 266px;
+    left: 15px;
+    background-color: #ffffff;
+    border-radius: 22px;
+}
+
+.TRANG-TIM-CHNG .action {
+    display: flex;
+    flex-direction: column;
+    height: 106px;
+    align-items: center;
+    gap: 8px;
+    padding: 0 2px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.TRANG-TIM-CHNG .frame {
+    display: flex;
+    flex-direction: column;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #ffd9ef;
+    border-radius: 20px;
+}
+
+.TRANG-TIM-CHNG .img-wrapper {
+    position: relative;
+    width: 20px;
+    height: 20px;
+}
+
+.TRANG-TIM-CHNG .vector-2 {
+    position: absolute;
+    width: 92.5%;
+    height: 96.67%;
+    top: 3.33%;
+    left: 7.5%;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-4 {
+    align-self: stretch;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    font-size: 12px;
+    text-align: center;
+    position: relative;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .vector-3 {
+    position: absolute;
+    width: 88.33%;
+    height: 96.67%;
+    top: 3.33%;
+    left: 11.67%;
+}
+
+.TRANG-TIM-CHNG .schedule-section {
+    display: flex;
+    flex-direction: column;
+    width: 398px;
+    align-items: flex-start;
+    gap: 12px;
+    position: absolute;
+    top: 384px;
+    left: 15px;
+}
+
+.TRANG-TIM-CHNG .schedule-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.TRANG-TIM-CHNG .schedule-header>.vector-wrapper {
+    flex: 0 0 auto;
+}
+
+.TRANG-TIM-CHNG .vector-4 {
+    position: absolute;
+    width: 93.06%;
+    height: 97.23%;
+    top: 2.77%;
+    left: 6.94%;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-5 {
+    width: fit-content;
+    margin: 0;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    font-size: 16px;
+    position: relative;
+    color: #730364;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .filter-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: 1px solid;
+    border-color: #ff72c426;
+}
+
+.TRANG-TIM-CHNG .filter {
+    position: relative;
+    width: 16px;
+    height: 16px;
+}
+
+.TRANG-TIM-CHNG .vector-5 {
+    position: absolute;
+    width: 97.92%;
+    height: 93.75%;
+    top: 6.25%;
+    left: 2.08%;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-6 {
+    position: relative;
+    width: fit-content;
+    margin-top: -0.5px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .schedule-list {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.TRANG-TIM-CHNG .div-2 {
+    display: flex;
+    width: 398px;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.TRANG-TIM-CHNG .shield-wrapper {
+    width: 36px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffd9ef;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.TRANG-TIM-CHNG .vector-6 {
+    position: absolute;
+    width: 88.89%;
+    height: 97.23%;
+    top: 2.77%;
+    left: 11.11%;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-7 {
+    position: relative;
+    align-self: stretch;
+    margin: -1px 0 0;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-8 {
+    position: relative;
+    align-self: stretch;
+    margin: 0;
+    opacity: 0.8;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-TIM-CHNG .pill-done {
+    background-color: #11c31726;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 999px;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-9 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #1c6d1e;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-TIM-CHNG .chevron-right {
+    display: block;
+    padding: 0;
+    position: relative;
+    width: 16px;
+    height: 16px;
+    opacity: 0.4;
+    background: transparent;
+    flex: 0 0 auto;
+}
+
+.TRANG-TIM-CHNG .vector-7 {
+    position: absolute;
+    width: 68.75%;
+    height: 81.25%;
+    top: 18.75%;
+    left: 31.25%;
+}
+
+.TRANG-TIM-CHNG .vector-8 {
+    position: absolute;
+    width: 88.89%;
+    height: 97.22%;
+    top: 2.78%;
+    left: 11.11%;
+}
+
+.TRANG-TIM-CHNG .pill-due {
+    background-color: #ff900026;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 999px;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-10 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #bd4825;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-TIM-CHNG .div-wrapper {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ff72c463;
+    border-radius: 999px;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-11 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-TIM-CHNG .pill-pending {
+    background-color: #f9e4ba;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 999px;
+}
+
+.TRANG-TIM-CHNG .text-wrapper-12 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #592004;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.TRANG-TIM-CHNG .h-s-b {
+    display: flex;
+    width: 394px;
+    height: 66px;
+    align-items: center;
+    gap: 12px;
+    position: absolute;
+    top: 40px;
+    left: 19px;
+}
+
+.TRANG-TIM-CHNG .nh-i-din-b {
+    position: relative;
+    width: 52px;
+    height: 52px;
+    background-image: url(./img/avatar-b-trai.png);
+    background-size: cover;
+    background-position: 50% 50%;
+    flex: 0 0 auto;
+}
+
+.TRANG-TIM-CHNG .thng-tin-b {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.TRANG-TIM-CHNG .n-i-dung {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 17px;
+    letter-spacing: 0;
+    line-height: 26.3px;
+}
+
+.TRANG-TIM-CHNG .n-i-dung-2 {
+    position: relative;
+    align-self: stretch;
+    margin: 0;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 18.6px;
+}
+
+.TRANG-TIM-CHNG {
+    box-sizing: border-box;
+    height: auto !important;
+    overflow: visible;
+}
+
+/* Dropdown chọn mũi tiêm */
+.vaccine-record-select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    padding-right: 20px !important;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23730364' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E") !important;
+
+    background-repeat: no-repeat !important;
+    background-position: right 15px center !important;
+    background-size: 18px !important;
+}
+
+/* Icon lịch đúng màu tím #730364 */
+.vaccine-record-date::-webkit-calendar-picker-indicator {
+    opacity: 1;
+    filter: invert(12%) sepia(75%) saturate(4310%) hue-rotate(293deg) brightness(75%) contrast(115%);
+    cursor: pointer;
+}
+
+/* Mũi tiêm sắp tới */
+.pill-upcoming {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ff72c463;
+    border-radius: 20px;
+    padding: 5px 12px;
+}
+
+.text-upcoming {
+    color: #730364;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+}
+
+/* Chờ mũi tiêm tiên quyết */
+.pill-waiting {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0c3c3;
+    border-radius: 20px;
+    padding: 5px 12px;
+}
+
+.text-waiting {
+    color: #590101;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+}
+
+/* Chừa không gian phía dưới cho bottom navigation */
+.TRANG-TIM-CHNG {
+    min-height: 90vh;
+    height: auto !important;
+    padding-bottom: 150px !important;
+    box-sizing: border-box;
+}
+
+/* Đảm bảo danh sách tiêm không bị cắt */
+.TRANG-TIM-CHNG .schedule-section {
+    position: absolute;
+    bottom: auto;
+}
+
+/* Cho phép trang cuộn đến hết nội dung */
+html,
+body {
+    height: auto !important;
+    min-height: 100%;
+    overflow-y: auto !important;
+    overflow-x: hidden;
+}

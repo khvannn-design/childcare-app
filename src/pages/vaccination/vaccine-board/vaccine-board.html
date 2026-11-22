@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <meta name="description" content="Lịch tiêm chủng và thông tin vắc xin của Bảo An">
+
+    <title>Lịch tiêm chủng</title>
+
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="TRANG-TIM-CHNG">
+
+        <!-- THÔNG TIN BÉ -->
+        <header class="h-s-b">
+            <div class="nh-i-din-b">
+                <img class="img" src="/src/assets/images/avatar.png" alt="Ảnh đại diện của bé" />
+            </div>
+
+            <div class="thng-tin-b">
+                <div class="n-i-dung"></div>
+                <p class="n-i-dung-2"></p>
+            </div>
+        </header>
+
+        <!-- MŨI TIÊM SẮP TỚI -->
+        <section class="hero-card" aria-labelledby="upcoming-title">
+            <div class="hero-icon" aria-hidden="true">
+                <div class="syringe">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                        fill="#730364">
+                        <path
+                            d="M3.9,11.18q-0.28-0.3-0.28-0.71T3.9,9.75l2.8-2.8L5.63,5.88l-0.3,0.3q-0.3,0.3-0.71,0.3T3.9,6.18Q3.63,5.9 3.63,5.47T3.9,4.77l2-2q0.3-0.3 0.71-0.3t0.71,0.3Q7.6,3.05 7.6,3.47T7.33,4.17l-0.3,0.3L8.1,5.55l2.8-2.8q0.3-0.3 0.71-0.3t0.71,0.3t0.3,0.71t-0.3,0.71L11.65,4.82l7.38,7.38q0.57,0.57 0.57,1.41t-0.57,1.41l-0.7,0.72l4.73,4.7H20.2l-3.3-3.3l-0.7,0.73q-0.57,0.57-1.41,0.57t-1.41-0.57L6,10.5L5.33,11.18q-0.3,0.28-0.71,0.28T3.9,11.18ZM7.4,9.1l7.38,7.38l2.83-2.85L16.1,12.1l-1.4,1.4q-0.3,0.27-0.71,0.29T13.3,13.52Q13,13.23 13,12.81t0.3-0.71l1.4-1.4L13.2,9.2l-1.4,1.4q-0.3,0.28-0.71,0.28T10.38,10.6Q10.1,10.3 10.1,9.89t0.27-0.71l1.4-1.4L10.25,6.25L7.4,9.1Zm0,0l2.85-2.85L7.4,9.1Z" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="div">
+                <div class="text-wrapper" id="upcoming-title">
+                    Mũi tiêm sắp tới
+                </div>
+
+                <p class="p"></p>
+
+                <div class="text-wrapper-2">
+                    <time datetime="2026-11-25"></time>
+                </div>
+
+                <div class="pill-coming" aria-label="Còn 7 ngày">
+                    <div class="text-wrapper-3"></div>
+                </div>
+            </div>
+
+            <div class="hero-actions">
+                <button class="vector-wrapper" type="button" aria-label="Xem chi tiết mũi tiêm sắp tới">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                        fill="#730364">
+                        <path d="M10.88,10L6.94,6.06L8,5l5,5L8,15L6.94,13.94L10.88,10Z" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- TRUY CẬP NHANH -->
+        <nav class="quick-actions" aria-label="Truy cập nhanh">
+
+            <button class="action" type="button">
+                <span class="frame" aria-hidden="true">
+                    <span class="img-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path
+                                d="M5,22q-0.83,0-1.41-0.59T3,20V6Q3,5.18 3.59,4.59T5,4H6V2H8V4h8V2h2V4h1q0.83,0 1.41,0.59Q21,5.18 21,6V20q0,0.82-0.59,1.41T19,22H5Zm0-2H19V10H5V20ZM5,8H19V6H5V8ZM5,8V6V8Z" />
+                        </svg>
+                    </span>
+                </span>
+
+                <span class="text-wrapper-4">Lịch tiêm</span>
+            </button>
+
+            <button class="action" type="button">
+                <span class="frame" aria-hidden="true">
+                    <span class="img-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path
+                                d="M8,22.5L6,21V17H5q-0.83,0-1.41-0.59T3,15V7.5q-0.42,0-0.71-0.29Q2,6.93 2,6.5T2.29,5.79T3,5.5H6V4H5.5Q5.08,4 4.79,3.71T4.5,3q0-0.43 0.29-0.71T5.5,2h3Q8.93,2 9.21,2.29T9.5,3q0,0.42-0.29,0.71T8.5,4H8V5.5h3q0.43,0 0.71,0.29T12,6.5T11.71,7.21T11,7.5V15q0,0.82-0.59,1.41T9,17H8v5.5ZM5,15H9V13.5H7.25q-0.3,0-0.52-0.23T6.5,12.75t0.23-0.53T7.25,12H9V10.5H7.25q-0.3,0-0.52-0.23T6.5,9.75T6.73,9.23T7.25,9H9V7.5H5V15Zm10,7q-0.82,0-1.41-0.59T13,20V13.5q0-0.73 0.25-1.2t0.53-0.82t0.5-0.56T14.5,10.5V10q-0.42,0-0.71-0.29T13.5,9q0-0.43 0.29-0.71T14.5,8h5q0.43,0 0.71,0.29T20.5,9q0,0.42-0.29,0.71T19.5,10v0.5q0,0.2 0.25,0.45t0.55,0.6q0.28,0.35 0.49,0.83T21,13.5V20q0,0.82-0.59,1.41T19,22H15Zm0-8h4V13.5q0-0.38-0.22-0.65t-0.5-0.6t-0.53-0.73q-0.25-0.4-0.25-1.02V10h-1v0.5q0,0.6-0.24,1q-0.24,0.4-0.51,0.72q-0.27,0.32-0.51,0.61Q15,13.13 15,13.5V14Zm0,3h4V15.5H15V17Zm0,3h4V18.5H15V20Zm0-3h4H15Z" />
+                        </svg>
+                    </span>
+                </span>
+
+                <span class="text-wrapper-4">
+                    Vắc xin
+                </span>
+            </button>
+
+            <button class="action" type="button">
+                <span class="frame" aria-hidden="true">
+                    <span class="img-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path
+                                d="M11,18h2V15h3V13H13V10H11v3H8v2h3v3ZM6,22q-0.82,0-1.41-0.59T4,20V4Q4,3.17 4.59,2.59T6,2h8l6,6V20q0,0.82-0.59,1.41T18,22H6ZM13,9V4H6V20H18V9H13ZM6,4V9V4V9V20V4Z" />
+                        </svg>
+                    </span>
+                </span>
+
+                <span class="text-wrapper-4">Sổ tiêm chủng</span>
+            </button>
+
+            <button class="action" type="button">
+                <span class="frame" aria-hidden="true">
+                    <span class="img-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path
+                                d="M13.41,11.41Q14,10.83 14,10q0-0.83-0.59-1.41T12,8T10.59,8.59T10,10t0.59,1.41T12,12t1.41-0.59ZM12,19.35q3.05-2.8 4.53-5.09Q18,11.98 18,10.2q0-2.73-1.74-4.46Q14.53,4 12,4T7.74,5.74Q6,7.47 6,10.2q0,1.78 1.48,4.06T12,19.35ZM12,22q-4.02-3.43-6.01-6.36T4,10.2Q4,6.45 6.41,4.22T12,2t5.59,2.22T20,10.2q0,2.5-1.99,5.44Q16.03,18.58 12,22Zm0-12Z" />
+                        </svg>
+                    </span>
+                </span>
+
+                <span class="text-wrapper-4">Cơ sở tiêm</span>
+            </button>
+
+        </nav>
+
+        <!-- LỊCH TIÊM PHÒNG -->
+        <section class="schedule-section" aria-labelledby="schedule-title">
+
+            <header class="schedule-header">
+                <div class="vector-wrapper-1" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                        fill="#730364">
+                        <path
+                            d="M12.73,17.27Q12,16.55 12,15.5t0.73-1.78T14.5,13t1.78,0.72T17,15.5t-0.72,1.77T14.5,18t-1.77-0.73ZM5,22q-0.83,0-1.41-0.59T3,20V6Q3,5.18 3.59,4.59T5,4H6V2H8V4h8V2h2V4h1q0.83,0 1.41,0.59Q21,5.18 21,6V20q0,0.82-0.59,1.41T19,22H5Zm0-2H19V10H5V20ZM5,8H19V6H5V8ZM5,8V6V8Z" />
+                    </svg>
+                </div>
+
+                <h1 class="text-wrapper-5" id="schedule-title">
+                    Danh sách tiêm phòng
+                </h1>
+
+                <button class="filter-btn" type="button" aria-label="Lọc lịch tiêm phòng">
+                    <span class="filter" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path
+                                d="M11,20q-0.42,0-0.71-0.29Q10,19.43 10,19V13L4.2,5.6Q3.83,5.1 4.09,4.55T5,4H19q0.65,0 0.91,0.55T19.8,5.6L14,13v6q0,0.43-0.29,0.71T13,20H11Zm1-7.7L16.95,6H7.05L12,12.3Zm0,0Z" />
+                        </svg>
+                    </span>
+
+                    <span class="text-wrapper-6">Bộ lọc</span>
+                </button>
+            </header>
+
+            <div class="schedule-list">
+
+                <!-- MŨI TIÊM 1 -->
+                <article class="div-2">
+                    <div class="shield-wrapper" aria-hidden="true">
+                        <div class="vector-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                fill="#730364">
+                                <path
+                                    d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="div">
+                        <p class="text-wrapper-7"></p>
+                        <div class="text-wrapper-8"></div>
+                    </div>
+
+                    <div class="pill-done">
+                        <div class="text-wrapper-9"></div>
+                    </div>
+
+                    <button class="chevron-right" type="button" aria-label="Xem chi tiết Sơ sinh – Lao (BCG)">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path d="M12.6,12L8,7.4L9.4,6l6,6l-6,6L8,16.6L12.6,12Z" />
+                        </svg>
+                    </button>
+                </article>
+
+                <!-- MŨI TIÊM 2 -->
+                <article class="div-2">
+                    <div class="shield-wrapper" aria-hidden="true">
+                        <div class="vector-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                fill="#730364">
+                                <path
+                                    d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="div">
+                        <p class="text-wrapper-7"></p>
+                        <div class="text-wrapper-8"></div>
+                    </div>
+
+                    <div class="pill-done">
+                        <div class="text-wrapper-9"></div>
+                    </div>
+
+                    <button class="chevron-right" type="button" aria-label="Xem chi tiết 2 tháng – Viêm gan B (mũi 1)">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path d="M12.6,12L8,7.4L9.4,6l6,6l-6,6L8,16.6L12.6,12Z" />
+                        </svg>
+                    </button>
+                </article>
+
+                <!-- MŨI TIÊM 3 -->
+                <article class="div-2">
+                    <div class="shield-wrapper" aria-hidden="true">
+                        <div class="vector-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                fill="#730364">
+                                <path
+                                    d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="div">
+                        <p class="text-wrapper-7"></p>
+                        <p class="text-wrapper-8"></p>
+                    </div>
+
+                    <div class="pill-done">
+                        <div class="text-wrapper-9"></div>
+                    </div>
+
+                    <button class="chevron-right" type="button"
+                        aria-label="Xem chi tiết 3 tháng – Vắc xin 6 trong 1 (lần 1)">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path d="M12.6,12L8,7.4L9.4,6l6,6l-6,6L8,16.6L12.6,12Z" />
+                        </svg>
+                    </button>
+                </article>
+
+                <!-- MŨI TIÊM 4 -->
+                <article class="div-2">
+                    <div class="shield-wrapper" aria-hidden="true">
+                        <div class="vector-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                fill="#730364">
+                                <path
+                                    d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="div">
+                        <p class="text-wrapper-7"></p>
+                        <p class="text-wrapper-8"></p>
+                    </div>
+
+                    <div class="pill-done">
+                        <div class="text-wrapper-9"></div>
+                    </div>
+
+                    <button class="chevron-right" type="button"
+                        aria-label="Xem chi tiết 4 tháng – Vắc xin 6 trong 1 (lần 2)">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path d="M12.6,12L8,7.4L9.4,6l6,6l-6,6L8,16.6L12.6,12Z" />
+                        </svg>
+                    </button>
+                </article>
+
+                <!-- MŨI TIÊM 5 -->
+                <article class="div-2">
+                    <div class="shield-wrapper" aria-hidden="true">
+                        <div class="vector-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                fill="#730364">
+                                <path
+                                    d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="div">
+                        <p class="text-wrapper-7"></p>
+                        <p class="text-wrapper-8"></p>
+                    </div>
+
+                    <div class="pill-due">
+                        <div class="text-wrapper-10"></div>
+                    </div>
+
+                    <button class="chevron-right" type="button" aria-label="Xem chi tiết 5 tháng – Vắc xin Rota">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path d="M12.6,12L8,7.4L9.4,6l6,6l-6,6L8,16.6L12.6,12Z" />
+                        </svg>
+                    </button>
+                </article>
+
+                <!-- MŨI TIÊM 6 -->
+                <article class="div-2">
+                    <div class="shield-wrapper" aria-hidden="true">
+                        <div class="vector-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                fill="#730364">
+                                <path
+                                    d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="div">
+                        <p class="text-wrapper-7"></p>
+                        <p class="text-wrapper-8"></p>
+                    </div>
+
+                    <div class="div-wrapper">
+                        <div class="text-wrapper-11"></div>
+                    </div>
+
+                    <button class="chevron-right" type="button"
+                        aria-label="Xem chi tiết 6 tháng – Vắc xin 6 trong 1 (lần 3)">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path d="M12.6,12L8,7.4L9.4,6l6,6l-6,6L8,16.6L12.6,12Z" />
+                        </svg>
+                    </button>
+                </article>
+
+                <!-- MŨI TIÊM 7 -->
+                <article class="div-2">
+                    <div class="shield-wrapper" aria-hidden="true">
+                        <div class="vector-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px"
+                                fill="#730364">
+                                <path
+                                    d="M3.71,9.31Q3.48,9.08 3.49,8.79T3.73,8.27L5.94,6.06L5.13,5.25L4.77,5.6Q4.55,5.83 4.24,5.83T3.71,5.6T3.48,5.07T3.71,4.54L5.48,2.77Q5.7,2.54 6.01,2.54T6.54,2.77T6.77,3.3T6.54,3.83L6.19,4.19L7,5L9.21,2.77Q9.43,2.54 9.74,2.54t0.53,0.22T10.5,3.28T10.27,3.81l-0.5,0.5l5.79,5.79Q16,10.54 16,11.16t-0.44,1.07L14.9,12.9l3.65,3.62H16.4l-2.56-2.56L13.19,14.6q-0.43,0.44-1.06,0.44T11.06,14.6L5.27,8.81l-0.5,0.5Q4.55,9.54 4.24,9.54T3.71,9.31ZM6.33,7.75l5.79,5.79l2.38-2.38L13.29,9.94l-1.17,1.15q-0.23,0.23-0.52,0.23t-0.52-0.23q-0.23-0.22-0.23-0.53t0.23-0.53l1.15-1.15L11,7.65L9.85,8.79Q9.63,9.02 9.32,9.02T8.79,8.79Q8.56,8.58 8.56,8.27T8.79,7.73L9.94,6.58L8.71,5.38L6.33,7.75Zm0,0L8.71,5.38L6.33,7.75Z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="div">
+                        <p class="text-wrapper-7"></p>
+                        <div class="text-wrapper-8"></div>
+                    </div>
+
+                    <div class="pill-pending">
+                        <div class="text-wrapper-12"></div>
+                    </div>
+
+                    <button class="chevron-right" type="button" aria-label="Xem chi tiết 9 tháng – Vắc xin sởi">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#730364">
+                            <path d="M12.6,12L8,7.4L9.4,6l6,6l-6,6L8,16.6L12.6,12Z" />
+                        </svg>
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+</body>
+
+</html>

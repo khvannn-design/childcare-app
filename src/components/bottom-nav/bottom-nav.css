@@ -1,0 +1,180 @@
+/* =========================================
+   BOTTOM NAVIGATION - BABYCARE
+========================================= */
+
+body>nav.bottom-nav {
+    --active-index: 2;
+
+    position: fixed !important;
+
+    left: 50% !important;
+    right: auto !important;
+    top: auto !important;
+    bottom: 30px !important;
+
+    width: min(388px, calc(100vw - 32px)) !important;
+    height: 75px !important;
+
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: center;
+
+    padding: 0;
+    box-sizing: border-box;
+
+    transform: translateX(-50%) !important;
+
+    background: #FFBAE2;
+    border-radius: 50px;
+
+    overflow: visible;
+    isolation: isolate;
+    z-index: 1000;
+}
+
+/* =========================================
+   VÒNG TRÒN TRẮNG BÊN NGOÀI
+========================================= */
+
+.bottom-nav__indicator {
+    position: absolute;
+    top: 50%;
+    left: 0;
+
+    width: 90px;
+    height: 90px;
+
+    background: #FFFFFF;
+    border-radius: 50%;
+
+    transform: translate(calc(var(--active-index) * 77.6px - 6.2px),
+            -50%);
+
+    transition: transform 300ms ease-out;
+
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* =========================================
+   VÒNG TRÒN TÍM BÊN TRONG
+========================================= */
+
+.bottom-nav__indicator::before {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 80px;
+    height: 80px;
+
+    transform: translate(-50%, -50%);
+
+    background: #730364;
+    border-radius: 50%;
+}
+
+/* =========================================
+   TỪNG NÚT NAVIGATION
+========================================= */
+
+.bottom-nav__item {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 5px 2px;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: #730364;
+
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+
+    transition: color 300ms ease-out;
+}
+
+/* =========================================
+   ICON
+========================================= */
+
+.bottom-nav__icon {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bottom-nav__icon svg {
+    width: 30px;
+    height: 30px;
+
+    fill: currentColor;
+
+    transform: scale(1);
+
+    transition:
+        transform 300ms ease-out,
+        filter 300ms ease-out;
+}
+
+/* =========================================
+   TRẠNG THÁI ACTIVE
+========================================= */
+
+.bottom-nav__item.active {
+    color: #FFFFFF;
+}
+
+/* Icon lớn hơn và đậm hơn khi được chọn */
+
+.bottom-nav__item.active .bottom-nav__icon svg {
+    transform: scale(1.5);
+
+    filter: drop-shadow(0 0 0.5px currentColor);
+}
+
+/* =========================================
+   HOVER
+========================================= */
+
+.bottom-nav__item:not(.active):hover {
+    opacity: 0.8;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.bottom-nav__item:focus-visible {
+    outline: 2px solid #730364;
+    outline-offset: 3px;
+    border-radius: 50%;
+}
+
+/* =========================================
+   GIẢM CHUYỂN ĐỘNG
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .bottom-nav__indicator,
+    .bottom-nav__item,
+    .bottom-nav__icon svg {
+        transition: none;
+    }
+}

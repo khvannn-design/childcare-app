@@ -1,0 +1,561 @@
+﻿menu_id,month_condition,min_month,max_month,growth_status_condition,meal_type,dish_name,serving_size,dish_image
+MN0001,6–8 tháng,6,8,Bình thường,Bữa sáng,Cháo yến mạch bí đỏ,15 g yến mạch khô + 20 g bí đỏ + nước vừa đủ,/images/dishes/Cháo yến mạch bí đỏ.png
+MN0002,6–8 tháng,6,8,Bình thường,Bữa sáng,Cháo gạo cà rốt,15 g gạo tẻ khô + 20 g cà rốt + nước vừa đủ,/images/dishes/Cháo gà cà rốt.png
+MN0003,6–8 tháng,6,8,Bình thường,Bữa sáng,Cháo khoai lang,15 g gạo tẻ khô + 25 g khoai lang + nước vừa đủ,/images/dishes/Cháo cá hồi khoai lang.png
+MN0004,6–8 tháng,6,8,Bình thường,Bữa sáng,Cháo yến mạch chuối,15 g yến mạch khô + 25 g chuối chín + nước vừa đủ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0005,6–8 tháng,6,8,Bình thường,Bữa sáng,Cháo bí đỏ khoai tây,15 g gạo tẻ khô + 15 g bí đỏ + 15 g khoai tây,/images/dishes/Cháo bò bí đỏ.png
+MN0006,6–8 tháng,6,8,Bình thường,Bữa sáng,Cháo bơ yến mạch,15 g yến mạch khô + 25 g bơ chín nghiền,/images/dishes/Cháo yến mạch bơ nghiền.png
+MN0007,6–8 tháng,6,8,Bình thường,Bữa sáng,Cháo táo yến mạch,15 g yến mạch khô + 25 g táo hấp nghiền,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0008,6–8 tháng,6,8,Bình thường,Bữa trưa,Cháo gà bí đỏ,15 g gạo khô + 15 g thịt gà + 20 g bí đỏ,/images/dishes/Cháo gà bí đỏ.png
+MN0009,6–8 tháng,6,8,Bình thường,Bữa trưa,Cháo heo khoai lang,15 g gạo khô + 15 g thịt heo nạc + 20 g khoai lang,/images/dishes/Cháo thịt heo khoai lang.png
+MN0010,6–8 tháng,6,8,Bình thường,Bữa trưa,Cháo bò khoai tây,15 g gạo khô + 15 g thịt bò + 20 g khoai tây,/images/dishes/Cháo thịt bò khoai tây.png
+MN0011,6–8 tháng,6,8,Bình thường,Bữa trưa,Cháo cá lóc bí xanh,15 g gạo khô + 15 g cá lóc + 20 g bí xanh,/images/dishes/Cháo cá lóc bí xanh.png
+MN0012,6–8 tháng,6,8,Bình thường,Bữa trưa,Cháo đậu hũ cà rốt,15 g gạo khô + 20 g đậu hũ non + 15 g cà rốt,/images/dishes/Cháo đậu hũ cà rốt.png
+MN0013,6–8 tháng,6,8,Bình thường,Bữa trưa,Cháo gà súp lơ xanh,15 g gạo khô + 15 g thịt gà + 15 g súp lơ xanh,/images/dishes/Cháo trứng gà súp lơ xanh.png
+MN0014,6–8 tháng,6,8,Bình thường,Bữa trưa,Cháo heo rau ngót,15 g gạo khô + 15 g thịt heo nạc + 15 g rau ngót,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0015,6–8 tháng,6,8,Bình thường,Bữa chiều,Chuối chín nghiền,25 g chuối chín đã bóc vỏ,/images/dishes/Chuối nghiền.png
+MN0016,6–8 tháng,6,8,Bình thường,Bữa chiều,Bơ chín nghiền,25 g thịt quả bơ chín,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0017,6–8 tháng,6,8,Bình thường,Bữa chiều,Táo hấp nghiền,"30 g táo gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Táo hấp nghiền.png
+MN0018,6–8 tháng,6,8,Bình thường,Bữa chiều,Lê hấp nghiền,"30 g lê gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Lê hấp nghiền.png
+MN0019,6–8 tháng,6,8,Bình thường,Bữa chiều,Đu đủ chín nghiền,30 g đu đủ chín bỏ hạt,/images/dishes/Đu đủ nghiền.png
+MN0020,6–8 tháng,6,8,Bình thường,Bữa chiều,Khoai lang hấp nghiền,30 g khoai lang hấp chín,/images/dishes/Khoai lang nghiền.png
+MN0021,6–8 tháng,6,8,Bình thường,Bữa chiều,Bí đỏ hấp nghiền,30 g bí đỏ hấp chín,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0022,6–8 tháng,6,8,Bình thường,Bữa tối,Cháo gà cà rốt,15 g gạo khô + 15 g thịt gà + 15 g cà rốt,/images/dishes/Cháo gà cà rốt.png
+MN0023,6–8 tháng,6,8,Bình thường,Bữa tối,Cháo heo bí đỏ,15 g gạo khô + 15 g thịt heo nạc + 20 g bí đỏ,/images/dishes/Cháo gan heo bí đỏ.png
+MN0024,6–8 tháng,6,8,Bình thường,Bữa tối,Cháo bò củ cải,15 g gạo khô + 15 g thịt bò + 15 g củ cải trắng,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0025,6–8 tháng,6,8,Bình thường,Bữa tối,Cháo cá basa bí đỏ,15 g gạo khô + 15 g cá basa + 20 g bí đỏ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0026,6–8 tháng,6,8,Bình thường,Bữa tối,Cháo đậu hũ bí xanh,15 g gạo khô + 20 g đậu hũ non + 15 g bí xanh,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0027,6–8 tháng,6,8,Bình thường,Bữa tối,Cháo gà cải ngọt,15 g gạo khô + 15 g thịt gà + 15 g cải ngọt,/images/dishes/Bún gà.png
+MN0028,6–8 tháng,6,8,Bình thường,Bữa tối,Cháo heo khoai tây,15 g gạo khô + 15 g thịt heo nạc + 20 g khoai tây,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0029,6–8 tháng,6,8,Suy dinh dưỡng,Bữa sáng,Cháo yến mạch bí đỏ,15 g yến mạch khô + 20 g bí đỏ + nước vừa đủ,/images/dishes/Cháo yến mạch bí đỏ.png
+MN0030,6–8 tháng,6,8,Suy dinh dưỡng,Bữa sáng,Cháo gạo cà rốt,15 g gạo tẻ khô + 20 g cà rốt + nước vừa đủ,/images/dishes/Cháo gà cà rốt.png
+MN0031,6–8 tháng,6,8,Suy dinh dưỡng,Bữa sáng,Cháo khoai lang,15 g gạo tẻ khô + 25 g khoai lang + nước vừa đủ,/images/dishes/Cháo cá hồi khoai lang.png
+MN0032,6–8 tháng,6,8,Suy dinh dưỡng,Bữa sáng,Cháo yến mạch chuối,15 g yến mạch khô + 25 g chuối chín + nước vừa đủ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0033,6–8 tháng,6,8,Suy dinh dưỡng,Bữa sáng,Cháo bí đỏ khoai tây,15 g gạo tẻ khô + 15 g bí đỏ + 15 g khoai tây,/images/dishes/Cháo bò bí đỏ.png
+MN0034,6–8 tháng,6,8,Suy dinh dưỡng,Bữa sáng,Cháo bơ yến mạch,15 g yến mạch khô + 25 g bơ chín nghiền,/images/dishes/Cháo yến mạch bơ nghiền.png
+MN0035,6–8 tháng,6,8,Suy dinh dưỡng,Bữa sáng,Cháo táo yến mạch,15 g yến mạch khô + 25 g táo hấp nghiền,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0036,6–8 tháng,6,8,Suy dinh dưỡng,Bữa trưa,Cháo gà bí đỏ,15 g gạo khô + 15 g thịt gà + 20 g bí đỏ,/images/dishes/Cháo gà bí đỏ.png
+MN0037,6–8 tháng,6,8,Suy dinh dưỡng,Bữa trưa,Cháo heo khoai lang,15 g gạo khô + 15 g thịt heo nạc + 20 g khoai lang,/images/dishes/Cháo thịt heo khoai lang.png
+MN0038,6–8 tháng,6,8,Suy dinh dưỡng,Bữa trưa,Cháo bò khoai tây,15 g gạo khô + 15 g thịt bò + 20 g khoai tây,/images/dishes/Cháo thịt bò khoai tây.png
+MN0039,6–8 tháng,6,8,Suy dinh dưỡng,Bữa trưa,Cháo cá lóc bí xanh,15 g gạo khô + 15 g cá lóc + 20 g bí xanh,/images/dishes/Cháo cá lóc bí xanh.png
+MN0040,6–8 tháng,6,8,Suy dinh dưỡng,Bữa trưa,Cháo đậu hũ cà rốt,15 g gạo khô + 20 g đậu hũ non + 15 g cà rốt,/images/dishes/Cháo đậu hũ cà rốt.png
+MN0041,6–8 tháng,6,8,Suy dinh dưỡng,Bữa trưa,Cháo gà súp lơ xanh,15 g gạo khô + 15 g thịt gà + 15 g súp lơ xanh,/images/dishes/Cháo trứng gà súp lơ xanh.png
+MN0042,6–8 tháng,6,8,Suy dinh dưỡng,Bữa trưa,Cháo heo rau ngót,15 g gạo khô + 15 g thịt heo nạc + 15 g rau ngót,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0043,6–8 tháng,6,8,Suy dinh dưỡng,Bữa chiều,Chuối chín nghiền,25 g chuối chín đã bóc vỏ,/images/dishes/Chuối nghiền.png
+MN0044,6–8 tháng,6,8,Suy dinh dưỡng,Bữa chiều,Bơ chín nghiền,25 g thịt quả bơ chín,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0045,6–8 tháng,6,8,Suy dinh dưỡng,Bữa chiều,Táo hấp nghiền,"30 g táo gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Táo hấp nghiền.png
+MN0046,6–8 tháng,6,8,Suy dinh dưỡng,Bữa chiều,Lê hấp nghiền,"30 g lê gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Lê hấp nghiền.png
+MN0047,6–8 tháng,6,8,Suy dinh dưỡng,Bữa chiều,Đu đủ chín nghiền,30 g đu đủ chín bỏ hạt,/images/dishes/Đu đủ nghiền.png
+MN0048,6–8 tháng,6,8,Suy dinh dưỡng,Bữa chiều,Khoai lang hấp nghiền,30 g khoai lang hấp chín,/images/dishes/Khoai lang nghiền.png
+MN0049,6–8 tháng,6,8,Suy dinh dưỡng,Bữa chiều,Bí đỏ hấp nghiền,30 g bí đỏ hấp chín,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0050,6–8 tháng,6,8,Suy dinh dưỡng,Bữa tối,Cháo gà cà rốt,15 g gạo khô + 15 g thịt gà + 15 g cà rốt,/images/dishes/Cháo gà cà rốt.png
+MN0051,6–8 tháng,6,8,Suy dinh dưỡng,Bữa tối,Cháo heo bí đỏ,15 g gạo khô + 15 g thịt heo nạc + 20 g bí đỏ,/images/dishes/Cháo gan heo bí đỏ.png
+MN0052,6–8 tháng,6,8,Suy dinh dưỡng,Bữa tối,Cháo bò củ cải,15 g gạo khô + 15 g thịt bò + 15 g củ cải trắng,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0053,6–8 tháng,6,8,Suy dinh dưỡng,Bữa tối,Cháo cá basa bí đỏ,15 g gạo khô + 15 g cá basa + 20 g bí đỏ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0054,6–8 tháng,6,8,Suy dinh dưỡng,Bữa tối,Cháo đậu hũ bí xanh,15 g gạo khô + 20 g đậu hũ non + 15 g bí xanh,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0055,6–8 tháng,6,8,Suy dinh dưỡng,Bữa tối,Cháo gà cải ngọt,15 g gạo khô + 15 g thịt gà + 15 g cải ngọt,/images/dishes/Bún gà.png
+MN0056,6–8 tháng,6,8,Suy dinh dưỡng,Bữa tối,Cháo heo khoai tây,15 g gạo khô + 15 g thịt heo nạc + 20 g khoai tây,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0057,6–8 tháng,6,8,Nhẹ cân,Bữa sáng,Cháo yến mạch bí đỏ,15 g yến mạch khô + 20 g bí đỏ + nước vừa đủ,/images/dishes/Cháo yến mạch bí đỏ.png
+MN0058,6–8 tháng,6,8,Nhẹ cân,Bữa sáng,Cháo gạo cà rốt,15 g gạo tẻ khô + 20 g cà rốt + nước vừa đủ,/images/dishes/Cháo gà cà rốt.png
+MN0059,6–8 tháng,6,8,Nhẹ cân,Bữa sáng,Cháo khoai lang,15 g gạo tẻ khô + 25 g khoai lang + nước vừa đủ,/images/dishes/Cháo cá hồi khoai lang.png
+MN0060,6–8 tháng,6,8,Nhẹ cân,Bữa sáng,Cháo yến mạch chuối,15 g yến mạch khô + 25 g chuối chín + nước vừa đủ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0061,6–8 tháng,6,8,Nhẹ cân,Bữa sáng,Cháo bí đỏ khoai tây,15 g gạo tẻ khô + 15 g bí đỏ + 15 g khoai tây,/images/dishes/Cháo bò bí đỏ.png
+MN0062,6–8 tháng,6,8,Nhẹ cân,Bữa sáng,Cháo bơ yến mạch,15 g yến mạch khô + 25 g bơ chín nghiền,/images/dishes/Cháo yến mạch bơ nghiền.png
+MN0063,6–8 tháng,6,8,Nhẹ cân,Bữa sáng,Cháo táo yến mạch,15 g yến mạch khô + 25 g táo hấp nghiền,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0064,6–8 tháng,6,8,Nhẹ cân,Bữa trưa,Cháo gà bí đỏ,15 g gạo khô + 15 g thịt gà + 20 g bí đỏ,/images/dishes/Cháo gà bí đỏ.png
+MN0065,6–8 tháng,6,8,Nhẹ cân,Bữa trưa,Cháo heo khoai lang,15 g gạo khô + 15 g thịt heo nạc + 20 g khoai lang,/images/dishes/Cháo thịt heo khoai lang.png
+MN0066,6–8 tháng,6,8,Nhẹ cân,Bữa trưa,Cháo bò khoai tây,15 g gạo khô + 15 g thịt bò + 20 g khoai tây,/images/dishes/Cháo thịt bò khoai tây.png
+MN0067,6–8 tháng,6,8,Nhẹ cân,Bữa trưa,Cháo cá lóc bí xanh,15 g gạo khô + 15 g cá lóc + 20 g bí xanh,/images/dishes/Cháo cá lóc bí xanh.png
+MN0068,6–8 tháng,6,8,Nhẹ cân,Bữa trưa,Cháo đậu hũ cà rốt,15 g gạo khô + 20 g đậu hũ non + 15 g cà rốt,/images/dishes/Cháo đậu hũ cà rốt.png
+MN0069,6–8 tháng,6,8,Nhẹ cân,Bữa trưa,Cháo gà súp lơ xanh,15 g gạo khô + 15 g thịt gà + 15 g súp lơ xanh,/images/dishes/Cháo trứng gà súp lơ xanh.png
+MN0070,6–8 tháng,6,8,Nhẹ cân,Bữa trưa,Cháo heo rau ngót,15 g gạo khô + 15 g thịt heo nạc + 15 g rau ngót,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0071,6–8 tháng,6,8,Nhẹ cân,Bữa chiều,Chuối chín nghiền,25 g chuối chín đã bóc vỏ,/images/dishes/Chuối nghiền.png
+MN0072,6–8 tháng,6,8,Nhẹ cân,Bữa chiều,Bơ chín nghiền,25 g thịt quả bơ chín,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0073,6–8 tháng,6,8,Nhẹ cân,Bữa chiều,Táo hấp nghiền,"30 g táo gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Táo hấp nghiền.png
+MN0074,6–8 tháng,6,8,Nhẹ cân,Bữa chiều,Lê hấp nghiền,"30 g lê gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Lê hấp nghiền.png
+MN0075,6–8 tháng,6,8,Nhẹ cân,Bữa chiều,Đu đủ chín nghiền,30 g đu đủ chín bỏ hạt,/images/dishes/Đu đủ nghiền.png
+MN0076,6–8 tháng,6,8,Nhẹ cân,Bữa chiều,Khoai lang hấp nghiền,30 g khoai lang hấp chín,/images/dishes/Khoai lang nghiền.png
+MN0077,6–8 tháng,6,8,Nhẹ cân,Bữa chiều,Bí đỏ hấp nghiền,30 g bí đỏ hấp chín,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0078,6–8 tháng,6,8,Nhẹ cân,Bữa tối,Cháo gà cà rốt,15 g gạo khô + 15 g thịt gà + 15 g cà rốt,/images/dishes/Cháo gà cà rốt.png
+MN0079,6–8 tháng,6,8,Nhẹ cân,Bữa tối,Cháo heo bí đỏ,15 g gạo khô + 15 g thịt heo nạc + 20 g bí đỏ,/images/dishes/Cháo gan heo bí đỏ.png
+MN0080,6–8 tháng,6,8,Nhẹ cân,Bữa tối,Cháo bò củ cải,15 g gạo khô + 15 g thịt bò + 15 g củ cải trắng,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0081,6–8 tháng,6,8,Nhẹ cân,Bữa tối,Cháo cá basa bí đỏ,15 g gạo khô + 15 g cá basa + 20 g bí đỏ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0082,6–8 tháng,6,8,Nhẹ cân,Bữa tối,Cháo đậu hũ bí xanh,15 g gạo khô + 20 g đậu hũ non + 15 g bí xanh,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0083,6–8 tháng,6,8,Nhẹ cân,Bữa tối,Cháo gà cải ngọt,15 g gạo khô + 15 g thịt gà + 15 g cải ngọt,/images/dishes/Bún gà.png
+MN0084,6–8 tháng,6,8,Nhẹ cân,Bữa tối,Cháo heo khoai tây,15 g gạo khô + 15 g thịt heo nạc + 20 g khoai tây,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0085,6–8 tháng,6,8,Thừa cân,Bữa sáng,Cháo yến mạch bí đỏ,15 g yến mạch khô + 20 g bí đỏ + nước vừa đủ,/images/dishes/Cháo yến mạch bí đỏ.png
+MN0086,6–8 tháng,6,8,Thừa cân,Bữa sáng,Cháo gạo cà rốt,15 g gạo tẻ khô + 20 g cà rốt + nước vừa đủ,/images/dishes/Cháo gà cà rốt.png
+MN0087,6–8 tháng,6,8,Thừa cân,Bữa sáng,Cháo khoai lang,15 g gạo tẻ khô + 25 g khoai lang + nước vừa đủ,/images/dishes/Cháo cá hồi khoai lang.png
+MN0088,6–8 tháng,6,8,Thừa cân,Bữa sáng,Cháo yến mạch chuối,15 g yến mạch khô + 25 g chuối chín + nước vừa đủ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0089,6–8 tháng,6,8,Thừa cân,Bữa sáng,Cháo bí đỏ khoai tây,15 g gạo tẻ khô + 15 g bí đỏ + 15 g khoai tây,/images/dishes/Cháo bò bí đỏ.png
+MN0090,6–8 tháng,6,8,Thừa cân,Bữa sáng,Cháo bơ yến mạch,15 g yến mạch khô + 25 g bơ chín nghiền,/images/dishes/Cháo yến mạch bơ nghiền.png
+MN0091,6–8 tháng,6,8,Thừa cân,Bữa sáng,Cháo táo yến mạch,15 g yến mạch khô + 25 g táo hấp nghiền,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0092,6–8 tháng,6,8,Thừa cân,Bữa trưa,Cháo gà bí đỏ,15 g gạo khô + 15 g thịt gà + 20 g bí đỏ,/images/dishes/Cháo gà bí đỏ.png
+MN0093,6–8 tháng,6,8,Thừa cân,Bữa trưa,Cháo heo khoai lang,15 g gạo khô + 15 g thịt heo nạc + 20 g khoai lang,/images/dishes/Cháo thịt heo khoai lang.png
+MN0094,6–8 tháng,6,8,Thừa cân,Bữa trưa,Cháo bò khoai tây,15 g gạo khô + 15 g thịt bò + 20 g khoai tây,/images/dishes/Cháo thịt bò khoai tây.png
+MN0095,6–8 tháng,6,8,Thừa cân,Bữa trưa,Cháo cá lóc bí xanh,15 g gạo khô + 15 g cá lóc + 20 g bí xanh,/images/dishes/Cháo cá lóc bí xanh.png
+MN0096,6–8 tháng,6,8,Thừa cân,Bữa trưa,Cháo đậu hũ cà rốt,15 g gạo khô + 20 g đậu hũ non + 15 g cà rốt,/images/dishes/Cháo đậu hũ cà rốt.png
+MN0097,6–8 tháng,6,8,Thừa cân,Bữa trưa,Cháo gà súp lơ xanh,15 g gạo khô + 15 g thịt gà + 15 g súp lơ xanh,/images/dishes/Cháo trứng gà súp lơ xanh.png
+MN0098,6–8 tháng,6,8,Thừa cân,Bữa trưa,Cháo heo rau ngót,15 g gạo khô + 15 g thịt heo nạc + 15 g rau ngót,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0099,6–8 tháng,6,8,Thừa cân,Bữa chiều,Chuối chín nghiền,25 g chuối chín đã bóc vỏ,/images/dishes/Chuối nghiền.png
+MN0100,6–8 tháng,6,8,Thừa cân,Bữa chiều,Bơ chín nghiền,25 g thịt quả bơ chín,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0101,6–8 tháng,6,8,Thừa cân,Bữa chiều,Táo hấp nghiền,"30 g táo gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Táo hấp nghiền.png
+MN0102,6–8 tháng,6,8,Thừa cân,Bữa chiều,Lê hấp nghiền,"30 g lê gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Lê hấp nghiền.png
+MN0103,6–8 tháng,6,8,Thừa cân,Bữa chiều,Đu đủ chín nghiền,30 g đu đủ chín bỏ hạt,/images/dishes/Đu đủ nghiền.png
+MN0104,6–8 tháng,6,8,Thừa cân,Bữa chiều,Khoai lang hấp nghiền,30 g khoai lang hấp chín,/images/dishes/Khoai lang nghiền.png
+MN0105,6–8 tháng,6,8,Thừa cân,Bữa chiều,Bí đỏ hấp nghiền,30 g bí đỏ hấp chín,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0106,6–8 tháng,6,8,Thừa cân,Bữa tối,Cháo gà cà rốt,15 g gạo khô + 15 g thịt gà + 15 g cà rốt,/images/dishes/Cháo gà cà rốt.png
+MN0107,6–8 tháng,6,8,Thừa cân,Bữa tối,Cháo heo bí đỏ,15 g gạo khô + 15 g thịt heo nạc + 20 g bí đỏ,/images/dishes/Cháo gan heo bí đỏ.png
+MN0108,6–8 tháng,6,8,Thừa cân,Bữa tối,Cháo bò củ cải,15 g gạo khô + 15 g thịt bò + 15 g củ cải trắng,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0109,6–8 tháng,6,8,Thừa cân,Bữa tối,Cháo cá basa bí đỏ,15 g gạo khô + 15 g cá basa + 20 g bí đỏ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0110,6–8 tháng,6,8,Thừa cân,Bữa tối,Cháo đậu hũ bí xanh,15 g gạo khô + 20 g đậu hũ non + 15 g bí xanh,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0111,6–8 tháng,6,8,Thừa cân,Bữa tối,Cháo gà cải ngọt,15 g gạo khô + 15 g thịt gà + 15 g cải ngọt,/images/dishes/Bún gà.png
+MN0112,6–8 tháng,6,8,Thừa cân,Bữa tối,Cháo heo khoai tây,15 g gạo khô + 15 g thịt heo nạc + 20 g khoai tây,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0113,6–8 tháng,6,8,Béo phì,Bữa sáng,Cháo yến mạch bí đỏ,15 g yến mạch khô + 20 g bí đỏ + nước vừa đủ,/images/dishes/Cháo yến mạch bí đỏ.png
+MN0114,6–8 tháng,6,8,Béo phì,Bữa sáng,Cháo gạo cà rốt,15 g gạo tẻ khô + 20 g cà rốt + nước vừa đủ,/images/dishes/Cháo gà cà rốt.png
+MN0115,6–8 tháng,6,8,Béo phì,Bữa sáng,Cháo khoai lang,15 g gạo tẻ khô + 25 g khoai lang + nước vừa đủ,/images/dishes/Cháo cá hồi khoai lang.png
+MN0116,6–8 tháng,6,8,Béo phì,Bữa sáng,Cháo yến mạch chuối,15 g yến mạch khô + 25 g chuối chín + nước vừa đủ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0117,6–8 tháng,6,8,Béo phì,Bữa sáng,Cháo bí đỏ khoai tây,15 g gạo tẻ khô + 15 g bí đỏ + 15 g khoai tây,/images/dishes/Cháo bò bí đỏ.png
+MN0118,6–8 tháng,6,8,Béo phì,Bữa sáng,Cháo bơ yến mạch,15 g yến mạch khô + 25 g bơ chín nghiền,/images/dishes/Cháo yến mạch bơ nghiền.png
+MN0119,6–8 tháng,6,8,Béo phì,Bữa sáng,Cháo táo yến mạch,15 g yến mạch khô + 25 g táo hấp nghiền,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0120,6–8 tháng,6,8,Béo phì,Bữa trưa,Cháo gà bí đỏ,15 g gạo khô + 15 g thịt gà + 20 g bí đỏ,/images/dishes/Cháo gà bí đỏ.png
+MN0121,6–8 tháng,6,8,Béo phì,Bữa trưa,Cháo heo khoai lang,15 g gạo khô + 15 g thịt heo nạc + 20 g khoai lang,/images/dishes/Cháo thịt heo khoai lang.png
+MN0122,6–8 tháng,6,8,Béo phì,Bữa trưa,Cháo bò khoai tây,15 g gạo khô + 15 g thịt bò + 20 g khoai tây,/images/dishes/Cháo thịt bò khoai tây.png
+MN0123,6–8 tháng,6,8,Béo phì,Bữa trưa,Cháo cá lóc bí xanh,15 g gạo khô + 15 g cá lóc + 20 g bí xanh,/images/dishes/Cháo cá lóc bí xanh.png
+MN0124,6–8 tháng,6,8,Béo phì,Bữa trưa,Cháo đậu hũ cà rốt,15 g gạo khô + 20 g đậu hũ non + 15 g cà rốt,/images/dishes/Cháo đậu hũ cà rốt.png
+MN0125,6–8 tháng,6,8,Béo phì,Bữa trưa,Cháo gà súp lơ xanh,15 g gạo khô + 15 g thịt gà + 15 g súp lơ xanh,/images/dishes/Cháo trứng gà súp lơ xanh.png
+MN0126,6–8 tháng,6,8,Béo phì,Bữa trưa,Cháo heo rau ngót,15 g gạo khô + 15 g thịt heo nạc + 15 g rau ngót,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0127,6–8 tháng,6,8,Béo phì,Bữa chiều,Chuối chín nghiền,25 g chuối chín đã bóc vỏ,/images/dishes/Chuối nghiền.png
+MN0128,6–8 tháng,6,8,Béo phì,Bữa chiều,Bơ chín nghiền,25 g thịt quả bơ chín,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0129,6–8 tháng,6,8,Béo phì,Bữa chiều,Táo hấp nghiền,"30 g táo gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Táo hấp nghiền.png
+MN0130,6–8 tháng,6,8,Béo phì,Bữa chiều,Lê hấp nghiền,"30 g lê gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Lê hấp nghiền.png
+MN0131,6–8 tháng,6,8,Béo phì,Bữa chiều,Đu đủ chín nghiền,30 g đu đủ chín bỏ hạt,/images/dishes/Đu đủ nghiền.png
+MN0132,6–8 tháng,6,8,Béo phì,Bữa chiều,Khoai lang hấp nghiền,30 g khoai lang hấp chín,/images/dishes/Khoai lang nghiền.png
+MN0133,6–8 tháng,6,8,Béo phì,Bữa chiều,Bí đỏ hấp nghiền,30 g bí đỏ hấp chín,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0134,6–8 tháng,6,8,Béo phì,Bữa tối,Cháo gà cà rốt,15 g gạo khô + 15 g thịt gà + 15 g cà rốt,/images/dishes/Cháo gà cà rốt.png
+MN0135,6–8 tháng,6,8,Béo phì,Bữa tối,Cháo heo bí đỏ,15 g gạo khô + 15 g thịt heo nạc + 20 g bí đỏ,/images/dishes/Cháo gan heo bí đỏ.png
+MN0136,6–8 tháng,6,8,Béo phì,Bữa tối,Cháo bò củ cải,15 g gạo khô + 15 g thịt bò + 15 g củ cải trắng,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0137,6–8 tháng,6,8,Béo phì,Bữa tối,Cháo cá basa bí đỏ,15 g gạo khô + 15 g cá basa + 20 g bí đỏ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0138,6–8 tháng,6,8,Béo phì,Bữa tối,Cháo đậu hũ bí xanh,15 g gạo khô + 20 g đậu hũ non + 15 g bí xanh,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0139,6–8 tháng,6,8,Béo phì,Bữa tối,Cháo gà cải ngọt,15 g gạo khô + 15 g thịt gà + 15 g cải ngọt,/images/dishes/Bún gà.png
+MN0140,6–8 tháng,6,8,Béo phì,Bữa tối,Cháo heo khoai tây,15 g gạo khô + 15 g thịt heo nạc + 20 g khoai tây,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0141,9–11 tháng,9,11,Bình thường,Bữa sáng,Cháo yến mạch thịt gà bí đỏ,20 g yến mạch khô + 20 g thịt gà + 25 g bí đỏ,/images/dishes/Cháo yến mạch bí đỏ.png
+MN0142,9–11 tháng,9,11,Bình thường,Bữa sáng,Cháo thịt heo cà rốt,20 g gạo khô + 20 g thịt heo nạc + 25 g cà rốt,/images/dishes/Cháo heo cà rốt.png
+MN0143,9–11 tháng,9,11,Bình thường,Bữa sáng,Cháo trứng gà bí đỏ,20 g gạo khô + ½ quả trứng gà chín + 25 g bí đỏ,/images/dishes/Cháo gà bí đỏ.png
+MN0144,9–11 tháng,9,11,Bình thường,Bữa sáng,Cháo cá hồi khoai tây,20 g gạo khô + 20 g cá hồi + 25 g khoai tây,/images/dishes/Cháo bò bí đỏ.png
+MN0145,9–11 tháng,9,11,Bình thường,Bữa sáng,Yến mạch chuối nghiền thô,20 g yến mạch khô + 35 g chuối chín,/images/dishes/Chuối nghiền.png
+MN0146,9–11 tháng,9,11,Bình thường,Bữa sáng,Cháo bò rau cải,20 g gạo khô + 20 g thịt bò + 20 g cải ngọt,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0147,9–11 tháng,9,11,Bình thường,Bữa sáng,Cháo đậu hũ khoai lang,20 g gạo khô + 25 g đậu hũ non + 25 g khoai lang,/images/dishes/Cháo bò bí đỏ.png
+MN0148,9–11 tháng,9,11,Bình thường,Bữa trưa,Cháo gà rau ngót,20 g gạo khô + 20 g thịt gà + 25 g rau ngót,/images/dishes/Bún gà.png
+MN0149,9–11 tháng,9,11,Bình thường,Bữa trưa,Cháo bò bí đỏ,20 g gạo khô + 20 g thịt bò + 25 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0150,9–11 tháng,9,11,Bình thường,Bữa trưa,Cháo cá lóc cà rốt,20 g gạo khô + 20 g cá lóc + 25 g cà rốt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0151,9–11 tháng,9,11,Bình thường,Bữa trưa,Cháo heo cải bó xôi,20 g gạo khô + 20 g thịt heo + 20 g cải bó xôi,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0152,9–11 tháng,9,11,Bình thường,Bữa trưa,Cháo tôm bí xanh,20 g gạo khô + 20 g tôm đã bóc vỏ + 25 g bí xanh,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0153,9–11 tháng,9,11,Bình thường,Bữa trưa,Cháo cá hồi súp lơ,20 g gạo khô + 20 g cá hồi + 25 g súp lơ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0154,9–11 tháng,9,11,Bình thường,Bữa trưa,Cháo đậu hũ rau củ,20 g gạo khô + 25 g đậu hũ + 25 g cà rốt,/images/dishes/Cháo đậu hũ non rau củ.png
+MN0155,9–11 tháng,9,11,Bình thường,Bữa chiều,Chuối nghiền cùng sữa chua,35 g chuối chín + 30 g sữa chua nguyên chất tiệt trùng,/images/dishes/Sữa chua chuối nghiền.png
+MN0156,9–11 tháng,9,11,Bình thường,Bữa chiều,Bơ nghiền sữa chua,30 g bơ chín + 30 g sữa chua nguyên chất,/images/dishes/Sữa chua bơ nghiền.png
+MN0157,9–11 tháng,9,11,Bình thường,Bữa chiều,Lê hấp nghiền thô,"40 g lê gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Lê hấp nghiền.png
+MN0158,9–11 tháng,9,11,Bình thường,Bữa chiều,Táo hấp nghiền thô,"40 g táo gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Táo hấp nghiền.png
+MN0159,9–11 tháng,9,11,Bình thường,Bữa chiều,Đu đủ chín dằm,40 g đu đủ chín bỏ hạt,/images/dishes/Sữa chua không đường đu đủ.png
+MN0160,9–11 tháng,9,11,Bình thường,Bữa chiều,Khoai lang nghiền,40 g khoai lang hấp chín,/images/dishes/Khoai lang nghiền.png
+MN0161,9–11 tháng,9,11,Bình thường,Bữa chiều,Bí đỏ nghiền sữa chua,30 g bí đỏ hấp chín + 30 g sữa chua nguyên chất,/images/dishes/Sữa chua bơ nghiền.png
+MN0162,9–11 tháng,9,11,Bình thường,Bữa tối,Cháo gà khoai tây,20 g gạo khô + 20 g thịt gà + 25 g khoai tây,/images/dishes/Cháo thịt bò khoai tây.png
+MN0163,9–11 tháng,9,11,Bình thường,Bữa tối,Cháo heo bí xanh,20 g gạo khô + 20 g thịt heo + 25 g bí xanh,/images/dishes/Bún thịt heo bằm cà chua.png
+MN0164,9–11 tháng,9,11,Bình thường,Bữa tối,Cháo bò cà rốt,20 g gạo khô + 20 g thịt bò + 25 g cà rốt,/images/dishes/Cháo gà cà rốt.png
+MN0165,9–11 tháng,9,11,Bình thường,Bữa tối,Cháo cá basa rau ngót,20 g gạo khô + 20 g cá basa + 20 g rau ngót,/images/dishes/Cháo bò bí đỏ.png
+MN0166,9–11 tháng,9,11,Bình thường,Bữa tối,Cháo tôm bí đỏ,20 g gạo khô + 20 g tôm + 25 g bí đỏ,/images/dishes/Cháo tôm bí đỏ.png
+MN0167,9–11 tháng,9,11,Bình thường,Bữa tối,Cháo trứng cải ngọt,20 g gạo khô + ½ quả trứng chín + 20 g cải ngọt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0168,9–11 tháng,9,11,Bình thường,Bữa tối,Cháo đậu hũ súp lơ,20 g gạo khô + 25 g đậu hũ + 25 g súp lơ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0169,9–11 tháng,9,11,Suy dinh dưỡng,Bữa sáng,Cháo yến mạch thịt gà bí đỏ,20 g yến mạch khô + 20 g thịt gà + 25 g bí đỏ,/images/dishes/Cháo yến mạch bí đỏ.png
+MN0170,9–11 tháng,9,11,Suy dinh dưỡng,Bữa sáng,Cháo thịt heo cà rốt,20 g gạo khô + 20 g thịt heo nạc + 25 g cà rốt,/images/dishes/Cháo heo cà rốt.png
+MN0171,9–11 tháng,9,11,Suy dinh dưỡng,Bữa sáng,Cháo trứng gà bí đỏ,20 g gạo khô + ½ quả trứng gà chín + 25 g bí đỏ,/images/dishes/Cháo gà bí đỏ.png
+MN0172,9–11 tháng,9,11,Suy dinh dưỡng,Bữa sáng,Cháo cá hồi khoai tây,20 g gạo khô + 20 g cá hồi + 25 g khoai tây,/images/dishes/Cháo bò bí đỏ.png
+MN0173,9–11 tháng,9,11,Suy dinh dưỡng,Bữa sáng,Yến mạch chuối nghiền thô,20 g yến mạch khô + 35 g chuối chín,/images/dishes/Chuối nghiền.png
+MN0174,9–11 tháng,9,11,Suy dinh dưỡng,Bữa sáng,Cháo bò rau cải,20 g gạo khô + 20 g thịt bò + 20 g cải ngọt,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0175,9–11 tháng,9,11,Suy dinh dưỡng,Bữa sáng,Cháo đậu hũ khoai lang,20 g gạo khô + 25 g đậu hũ non + 25 g khoai lang,/images/dishes/Cháo bò bí đỏ.png
+MN0176,9–11 tháng,9,11,Suy dinh dưỡng,Bữa trưa,Cháo gà rau ngót,20 g gạo khô + 20 g thịt gà + 25 g rau ngót,/images/dishes/Bún gà.png
+MN0177,9–11 tháng,9,11,Suy dinh dưỡng,Bữa trưa,Cháo bò bí đỏ,20 g gạo khô + 20 g thịt bò + 25 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0178,9–11 tháng,9,11,Suy dinh dưỡng,Bữa trưa,Cháo cá lóc cà rốt,20 g gạo khô + 20 g cá lóc + 25 g cà rốt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0179,9–11 tháng,9,11,Suy dinh dưỡng,Bữa trưa,Cháo heo cải bó xôi,20 g gạo khô + 20 g thịt heo + 20 g cải bó xôi,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0180,9–11 tháng,9,11,Suy dinh dưỡng,Bữa trưa,Cháo tôm bí xanh,20 g gạo khô + 20 g tôm đã bóc vỏ + 25 g bí xanh,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0181,9–11 tháng,9,11,Suy dinh dưỡng,Bữa trưa,Cháo cá hồi súp lơ,20 g gạo khô + 20 g cá hồi + 25 g súp lơ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0182,9–11 tháng,9,11,Suy dinh dưỡng,Bữa trưa,Cháo đậu hũ rau củ,20 g gạo khô + 25 g đậu hũ + 25 g cà rốt,/images/dishes/Cháo đậu hũ non rau củ.png
+MN0183,9–11 tháng,9,11,Suy dinh dưỡng,Bữa chiều,Chuối nghiền cùng sữa chua,35 g chuối chín + 30 g sữa chua nguyên chất tiệt trùng,/images/dishes/Sữa chua chuối nghiền.png
+MN0184,9–11 tháng,9,11,Suy dinh dưỡng,Bữa chiều,Bơ nghiền sữa chua,30 g bơ chín + 30 g sữa chua nguyên chất,/images/dishes/Sữa chua bơ nghiền.png
+MN0185,9–11 tháng,9,11,Suy dinh dưỡng,Bữa chiều,Lê hấp nghiền thô,"40 g lê gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Lê hấp nghiền.png
+MN0186,9–11 tháng,9,11,Suy dinh dưỡng,Bữa chiều,Táo hấp nghiền thô,"40 g táo gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Táo hấp nghiền.png
+MN0187,9–11 tháng,9,11,Suy dinh dưỡng,Bữa chiều,Đu đủ chín dằm,40 g đu đủ chín bỏ hạt,/images/dishes/Sữa chua không đường đu đủ.png
+MN0188,9–11 tháng,9,11,Suy dinh dưỡng,Bữa chiều,Khoai lang nghiền,40 g khoai lang hấp chín,/images/dishes/Khoai lang nghiền.png
+MN0189,9–11 tháng,9,11,Suy dinh dưỡng,Bữa chiều,Bí đỏ nghiền sữa chua,30 g bí đỏ hấp chín + 30 g sữa chua nguyên chất,/images/dishes/Sữa chua bơ nghiền.png
+MN0190,9–11 tháng,9,11,Suy dinh dưỡng,Bữa tối,Cháo gà khoai tây,20 g gạo khô + 20 g thịt gà + 25 g khoai tây,/images/dishes/Cháo thịt bò khoai tây.png
+MN0191,9–11 tháng,9,11,Suy dinh dưỡng,Bữa tối,Cháo heo bí xanh,20 g gạo khô + 20 g thịt heo + 25 g bí xanh,/images/dishes/Bún thịt heo bằm cà chua.png
+MN0192,9–11 tháng,9,11,Suy dinh dưỡng,Bữa tối,Cháo bò cà rốt,20 g gạo khô + 20 g thịt bò + 25 g cà rốt,/images/dishes/Cháo gà cà rốt.png
+MN0193,9–11 tháng,9,11,Suy dinh dưỡng,Bữa tối,Cháo cá basa rau ngót,20 g gạo khô + 20 g cá basa + 20 g rau ngót,/images/dishes/Cháo bò bí đỏ.png
+MN0194,9–11 tháng,9,11,Suy dinh dưỡng,Bữa tối,Cháo tôm bí đỏ,20 g gạo khô + 20 g tôm + 25 g bí đỏ,/images/dishes/Cháo tôm bí đỏ.png
+MN0195,9–11 tháng,9,11,Suy dinh dưỡng,Bữa tối,Cháo trứng cải ngọt,20 g gạo khô + ½ quả trứng chín + 20 g cải ngọt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0196,9–11 tháng,9,11,Suy dinh dưỡng,Bữa tối,Cháo đậu hũ súp lơ,20 g gạo khô + 25 g đậu hũ + 25 g súp lơ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0197,9–11 tháng,9,11,Nhẹ cân,Bữa sáng,Cháo yến mạch thịt gà bí đỏ,20 g yến mạch khô + 20 g thịt gà + 25 g bí đỏ,/images/dishes/Cháo yến mạch bí đỏ.png
+MN0198,9–11 tháng,9,11,Nhẹ cân,Bữa sáng,Cháo thịt heo cà rốt,20 g gạo khô + 20 g thịt heo nạc + 25 g cà rốt,/images/dishes/Cháo heo cà rốt.png
+MN0199,9–11 tháng,9,11,Nhẹ cân,Bữa sáng,Cháo trứng gà bí đỏ,20 g gạo khô + ½ quả trứng gà chín + 25 g bí đỏ,/images/dishes/Cháo gà bí đỏ.png
+MN0200,9–11 tháng,9,11,Nhẹ cân,Bữa sáng,Cháo cá hồi khoai tây,20 g gạo khô + 20 g cá hồi + 25 g khoai tây,/images/dishes/Cháo bò bí đỏ.png
+MN0201,9–11 tháng,9,11,Nhẹ cân,Bữa sáng,Yến mạch chuối nghiền thô,20 g yến mạch khô + 35 g chuối chín,/images/dishes/Chuối nghiền.png
+MN0202,9–11 tháng,9,11,Nhẹ cân,Bữa sáng,Cháo bò rau cải,20 g gạo khô + 20 g thịt bò + 20 g cải ngọt,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0203,9–11 tháng,9,11,Nhẹ cân,Bữa sáng,Cháo đậu hũ khoai lang,20 g gạo khô + 25 g đậu hũ non + 25 g khoai lang,/images/dishes/Cháo bò bí đỏ.png
+MN0204,9–11 tháng,9,11,Nhẹ cân,Bữa trưa,Cháo gà rau ngót,20 g gạo khô + 20 g thịt gà + 25 g rau ngót,/images/dishes/Bún gà.png
+MN0205,9–11 tháng,9,11,Nhẹ cân,Bữa trưa,Cháo bò bí đỏ,20 g gạo khô + 20 g thịt bò + 25 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0206,9–11 tháng,9,11,Nhẹ cân,Bữa trưa,Cháo cá lóc cà rốt,20 g gạo khô + 20 g cá lóc + 25 g cà rốt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0207,9–11 tháng,9,11,Nhẹ cân,Bữa trưa,Cháo heo cải bó xôi,20 g gạo khô + 20 g thịt heo + 20 g cải bó xôi,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0208,9–11 tháng,9,11,Nhẹ cân,Bữa trưa,Cháo tôm bí xanh,20 g gạo khô + 20 g tôm đã bóc vỏ + 25 g bí xanh,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0209,9–11 tháng,9,11,Nhẹ cân,Bữa trưa,Cháo cá hồi súp lơ,20 g gạo khô + 20 g cá hồi + 25 g súp lơ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0210,9–11 tháng,9,11,Nhẹ cân,Bữa trưa,Cháo đậu hũ rau củ,20 g gạo khô + 25 g đậu hũ + 25 g cà rốt,/images/dishes/Cháo đậu hũ non rau củ.png
+MN0211,9–11 tháng,9,11,Nhẹ cân,Bữa chiều,Chuối nghiền cùng sữa chua,35 g chuối chín + 30 g sữa chua nguyên chất tiệt trùng,/images/dishes/Sữa chua chuối nghiền.png
+MN0212,9–11 tháng,9,11,Nhẹ cân,Bữa chiều,Bơ nghiền sữa chua,30 g bơ chín + 30 g sữa chua nguyên chất,/images/dishes/Sữa chua bơ nghiền.png
+MN0213,9–11 tháng,9,11,Nhẹ cân,Bữa chiều,Lê hấp nghiền thô,"40 g lê gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Lê hấp nghiền.png
+MN0214,9–11 tháng,9,11,Nhẹ cân,Bữa chiều,Táo hấp nghiền thô,"40 g táo gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Táo hấp nghiền.png
+MN0215,9–11 tháng,9,11,Nhẹ cân,Bữa chiều,Đu đủ chín dằm,40 g đu đủ chín bỏ hạt,/images/dishes/Sữa chua không đường đu đủ.png
+MN0216,9–11 tháng,9,11,Nhẹ cân,Bữa chiều,Khoai lang nghiền,40 g khoai lang hấp chín,/images/dishes/Khoai lang nghiền.png
+MN0217,9–11 tháng,9,11,Nhẹ cân,Bữa chiều,Bí đỏ nghiền sữa chua,30 g bí đỏ hấp chín + 30 g sữa chua nguyên chất,/images/dishes/Sữa chua bơ nghiền.png
+MN0218,9–11 tháng,9,11,Nhẹ cân,Bữa tối,Cháo gà khoai tây,20 g gạo khô + 20 g thịt gà + 25 g khoai tây,/images/dishes/Cháo thịt bò khoai tây.png
+MN0219,9–11 tháng,9,11,Nhẹ cân,Bữa tối,Cháo heo bí xanh,20 g gạo khô + 20 g thịt heo + 25 g bí xanh,/images/dishes/Bún thịt heo bằm cà chua.png
+MN0220,9–11 tháng,9,11,Nhẹ cân,Bữa tối,Cháo bò cà rốt,20 g gạo khô + 20 g thịt bò + 25 g cà rốt,/images/dishes/Cháo gà cà rốt.png
+MN0221,9–11 tháng,9,11,Nhẹ cân,Bữa tối,Cháo cá basa rau ngót,20 g gạo khô + 20 g cá basa + 20 g rau ngót,/images/dishes/Cháo bò bí đỏ.png
+MN0222,9–11 tháng,9,11,Nhẹ cân,Bữa tối,Cháo tôm bí đỏ,20 g gạo khô + 20 g tôm + 25 g bí đỏ,/images/dishes/Cháo tôm bí đỏ.png
+MN0223,9–11 tháng,9,11,Nhẹ cân,Bữa tối,Cháo trứng cải ngọt,20 g gạo khô + ½ quả trứng chín + 20 g cải ngọt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0224,9–11 tháng,9,11,Nhẹ cân,Bữa tối,Cháo đậu hũ súp lơ,20 g gạo khô + 25 g đậu hũ + 25 g súp lơ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0225,9–11 tháng,9,11,Thừa cân,Bữa sáng,Cháo yến mạch thịt gà bí đỏ,20 g yến mạch khô + 20 g thịt gà + 25 g bí đỏ,/images/dishes/Cháo yến mạch bí đỏ.png
+MN0226,9–11 tháng,9,11,Thừa cân,Bữa sáng,Cháo thịt heo cà rốt,20 g gạo khô + 20 g thịt heo nạc + 25 g cà rốt,/images/dishes/Cháo heo cà rốt.png
+MN0227,9–11 tháng,9,11,Thừa cân,Bữa sáng,Cháo trứng gà bí đỏ,20 g gạo khô + ½ quả trứng gà chín + 25 g bí đỏ,/images/dishes/Cháo gà bí đỏ.png
+MN0228,9–11 tháng,9,11,Thừa cân,Bữa sáng,Cháo cá hồi khoai tây,20 g gạo khô + 20 g cá hồi + 25 g khoai tây,/images/dishes/Cháo bò bí đỏ.png
+MN0229,9–11 tháng,9,11,Thừa cân,Bữa sáng,Yến mạch chuối nghiền thô,20 g yến mạch khô + 35 g chuối chín,/images/dishes/Chuối nghiền.png
+MN0230,9–11 tháng,9,11,Thừa cân,Bữa sáng,Cháo bò rau cải,20 g gạo khô + 20 g thịt bò + 20 g cải ngọt,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0231,9–11 tháng,9,11,Thừa cân,Bữa sáng,Cháo đậu hũ khoai lang,20 g gạo khô + 25 g đậu hũ non + 25 g khoai lang,/images/dishes/Cháo bò bí đỏ.png
+MN0232,9–11 tháng,9,11,Thừa cân,Bữa trưa,Cháo gà rau ngót,20 g gạo khô + 20 g thịt gà + 25 g rau ngót,/images/dishes/Bún gà.png
+MN0233,9–11 tháng,9,11,Thừa cân,Bữa trưa,Cháo bò bí đỏ,20 g gạo khô + 20 g thịt bò + 25 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0234,9–11 tháng,9,11,Thừa cân,Bữa trưa,Cháo cá lóc cà rốt,20 g gạo khô + 20 g cá lóc + 25 g cà rốt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0235,9–11 tháng,9,11,Thừa cân,Bữa trưa,Cháo heo cải bó xôi,20 g gạo khô + 20 g thịt heo + 20 g cải bó xôi,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0236,9–11 tháng,9,11,Thừa cân,Bữa trưa,Cháo tôm bí xanh,20 g gạo khô + 20 g tôm đã bóc vỏ + 25 g bí xanh,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0237,9–11 tháng,9,11,Thừa cân,Bữa trưa,Cháo cá hồi súp lơ,20 g gạo khô + 20 g cá hồi + 25 g súp lơ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0238,9–11 tháng,9,11,Thừa cân,Bữa trưa,Cháo đậu hũ rau củ,20 g gạo khô + 25 g đậu hũ + 25 g cà rốt,/images/dishes/Cháo đậu hũ non rau củ.png
+MN0239,9–11 tháng,9,11,Thừa cân,Bữa chiều,Chuối nghiền cùng sữa chua,35 g chuối chín + 30 g sữa chua nguyên chất tiệt trùng,/images/dishes/Sữa chua chuối nghiền.png
+MN0240,9–11 tháng,9,11,Thừa cân,Bữa chiều,Bơ nghiền sữa chua,30 g bơ chín + 30 g sữa chua nguyên chất,/images/dishes/Sữa chua bơ nghiền.png
+MN0241,9–11 tháng,9,11,Thừa cân,Bữa chiều,Lê hấp nghiền thô,"40 g lê gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Lê hấp nghiền.png
+MN0242,9–11 tháng,9,11,Thừa cân,Bữa chiều,Táo hấp nghiền thô,"40 g táo gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Táo hấp nghiền.png
+MN0243,9–11 tháng,9,11,Thừa cân,Bữa chiều,Đu đủ chín dằm,40 g đu đủ chín bỏ hạt,/images/dishes/Sữa chua không đường đu đủ.png
+MN0244,9–11 tháng,9,11,Thừa cân,Bữa chiều,Khoai lang nghiền,40 g khoai lang hấp chín,/images/dishes/Khoai lang nghiền.png
+MN0245,9–11 tháng,9,11,Thừa cân,Bữa chiều,Bí đỏ nghiền sữa chua,30 g bí đỏ hấp chín + 30 g sữa chua nguyên chất,/images/dishes/Sữa chua bơ nghiền.png
+MN0246,9–11 tháng,9,11,Thừa cân,Bữa tối,Cháo gà khoai tây,20 g gạo khô + 20 g thịt gà + 25 g khoai tây,/images/dishes/Cháo thịt bò khoai tây.png
+MN0247,9–11 tháng,9,11,Thừa cân,Bữa tối,Cháo heo bí xanh,20 g gạo khô + 20 g thịt heo + 25 g bí xanh,/images/dishes/Bún thịt heo bằm cà chua.png
+MN0248,9–11 tháng,9,11,Thừa cân,Bữa tối,Cháo bò cà rốt,20 g gạo khô + 20 g thịt bò + 25 g cà rốt,/images/dishes/Cháo gà cà rốt.png
+MN0249,9–11 tháng,9,11,Thừa cân,Bữa tối,Cháo cá basa rau ngót,20 g gạo khô + 20 g cá basa + 20 g rau ngót,/images/dishes/Cháo bò bí đỏ.png
+MN0250,9–11 tháng,9,11,Thừa cân,Bữa tối,Cháo tôm bí đỏ,20 g gạo khô + 20 g tôm + 25 g bí đỏ,/images/dishes/Cháo tôm bí đỏ.png
+MN0251,9–11 tháng,9,11,Thừa cân,Bữa tối,Cháo trứng cải ngọt,20 g gạo khô + ½ quả trứng chín + 20 g cải ngọt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0252,9–11 tháng,9,11,Thừa cân,Bữa tối,Cháo đậu hũ súp lơ,20 g gạo khô + 25 g đậu hũ + 25 g súp lơ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0253,9–11 tháng,9,11,Béo phì,Bữa sáng,Cháo yến mạch thịt gà bí đỏ,20 g yến mạch khô + 20 g thịt gà + 25 g bí đỏ,/images/dishes/Cháo yến mạch bí đỏ.png
+MN0254,9–11 tháng,9,11,Béo phì,Bữa sáng,Cháo thịt heo cà rốt,20 g gạo khô + 20 g thịt heo nạc + 25 g cà rốt,/images/dishes/Cháo heo cà rốt.png
+MN0255,9–11 tháng,9,11,Béo phì,Bữa sáng,Cháo trứng gà bí đỏ,20 g gạo khô + ½ quả trứng gà chín + 25 g bí đỏ,/images/dishes/Cháo gà bí đỏ.png
+MN0256,9–11 tháng,9,11,Béo phì,Bữa sáng,Cháo cá hồi khoai tây,20 g gạo khô + 20 g cá hồi + 25 g khoai tây,/images/dishes/Cháo bò bí đỏ.png
+MN0257,9–11 tháng,9,11,Béo phì,Bữa sáng,Yến mạch chuối nghiền thô,20 g yến mạch khô + 35 g chuối chín,/images/dishes/Chuối nghiền.png
+MN0258,9–11 tháng,9,11,Béo phì,Bữa sáng,Cháo bò rau cải,20 g gạo khô + 20 g thịt bò + 20 g cải ngọt,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0259,9–11 tháng,9,11,Béo phì,Bữa sáng,Cháo đậu hũ khoai lang,20 g gạo khô + 25 g đậu hũ non + 25 g khoai lang,/images/dishes/Cháo bò bí đỏ.png
+MN0260,9–11 tháng,9,11,Béo phì,Bữa trưa,Cháo gà rau ngót,20 g gạo khô + 20 g thịt gà + 25 g rau ngót,/images/dishes/Bún gà.png
+MN0261,9–11 tháng,9,11,Béo phì,Bữa trưa,Cháo bò bí đỏ,20 g gạo khô + 20 g thịt bò + 25 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0262,9–11 tháng,9,11,Béo phì,Bữa trưa,Cháo cá lóc cà rốt,20 g gạo khô + 20 g cá lóc + 25 g cà rốt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0263,9–11 tháng,9,11,Béo phì,Bữa trưa,Cháo heo cải bó xôi,20 g gạo khô + 20 g thịt heo + 20 g cải bó xôi,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0264,9–11 tháng,9,11,Béo phì,Bữa trưa,Cháo tôm bí xanh,20 g gạo khô + 20 g tôm đã bóc vỏ + 25 g bí xanh,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0265,9–11 tháng,9,11,Béo phì,Bữa trưa,Cháo cá hồi súp lơ,20 g gạo khô + 20 g cá hồi + 25 g súp lơ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0266,9–11 tháng,9,11,Béo phì,Bữa trưa,Cháo đậu hũ rau củ,20 g gạo khô + 25 g đậu hũ + 25 g cà rốt,/images/dishes/Cháo đậu hũ non rau củ.png
+MN0267,9–11 tháng,9,11,Béo phì,Bữa chiều,Chuối nghiền cùng sữa chua,35 g chuối chín + 30 g sữa chua nguyên chất tiệt trùng,/images/dishes/Sữa chua chuối nghiền.png
+MN0268,9–11 tháng,9,11,Béo phì,Bữa chiều,Bơ nghiền sữa chua,30 g bơ chín + 30 g sữa chua nguyên chất,/images/dishes/Sữa chua bơ nghiền.png
+MN0269,9–11 tháng,9,11,Béo phì,Bữa chiều,Lê hấp nghiền thô,"40 g lê gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Lê hấp nghiền.png
+MN0270,9–11 tháng,9,11,Béo phì,Bữa chiều,Táo hấp nghiền thô,"40 g táo gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Táo hấp nghiền.png
+MN0271,9–11 tháng,9,11,Béo phì,Bữa chiều,Đu đủ chín dằm,40 g đu đủ chín bỏ hạt,/images/dishes/Sữa chua không đường đu đủ.png
+MN0272,9–11 tháng,9,11,Béo phì,Bữa chiều,Khoai lang nghiền,40 g khoai lang hấp chín,/images/dishes/Khoai lang nghiền.png
+MN0273,9–11 tháng,9,11,Béo phì,Bữa chiều,Bí đỏ nghiền sữa chua,30 g bí đỏ hấp chín + 30 g sữa chua nguyên chất,/images/dishes/Sữa chua bơ nghiền.png
+MN0274,9–11 tháng,9,11,Béo phì,Bữa tối,Cháo gà khoai tây,20 g gạo khô + 20 g thịt gà + 25 g khoai tây,/images/dishes/Cháo thịt bò khoai tây.png
+MN0275,9–11 tháng,9,11,Béo phì,Bữa tối,Cháo heo bí xanh,20 g gạo khô + 20 g thịt heo + 25 g bí xanh,/images/dishes/Bún thịt heo bằm cà chua.png
+MN0276,9–11 tháng,9,11,Béo phì,Bữa tối,Cháo bò cà rốt,20 g gạo khô + 20 g thịt bò + 25 g cà rốt,/images/dishes/Cháo gà cà rốt.png
+MN0277,9–11 tháng,9,11,Béo phì,Bữa tối,Cháo cá basa rau ngót,20 g gạo khô + 20 g cá basa + 20 g rau ngót,/images/dishes/Cháo bò bí đỏ.png
+MN0278,9–11 tháng,9,11,Béo phì,Bữa tối,Cháo tôm bí đỏ,20 g gạo khô + 20 g tôm + 25 g bí đỏ,/images/dishes/Cháo tôm bí đỏ.png
+MN0279,9–11 tháng,9,11,Béo phì,Bữa tối,Cháo trứng cải ngọt,20 g gạo khô + ½ quả trứng chín + 20 g cải ngọt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0280,9–11 tháng,9,11,Béo phì,Bữa tối,Cháo đậu hũ súp lơ,20 g gạo khô + 25 g đậu hũ + 25 g súp lơ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0281,12–23 tháng,12,23,Bình thường,Bữa sáng,Cháo thịt bò bí đỏ,25 g gạo khô + 25 g thịt bò + 30 g bí đỏ,/images/dishes/Cháo thịt bò bí đỏ.png
+MN0282,12–23 tháng,12,23,Bình thường,Bữa sáng,Cháo gà nấm rơm,25 g gạo khô + 25 g thịt gà + 20 g nấm rơm,/images/dishes/Bún gà.png
+MN0283,12–23 tháng,12,23,Bình thường,Bữa sáng,Bánh yến mạch chuối mềm,25 g yến mạch + ½ quả chuối nhỏ + 1 quả trứng nhỏ,/images/dishes/Bơ chuối nghiền.png
+MN0284,12–23 tháng,12,23,Bình thường,Bữa sáng,Súp khoai tây thịt gà,60 g khoai tây + 25 g thịt gà + 20 g cà rốt,/images/dishes/Bún gà.png
+MN0285,12–23 tháng,12,23,Bình thường,Bữa sáng,Cháo cá hồi rau củ,25 g gạo khô + 25 g cá hồi + 30 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0286,12–23 tháng,12,23,Bình thường,Bữa sáng,Trứng hấp thịt băm,1 quả trứng nhỏ + 20 g thịt heo băm,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0287,12–23 tháng,12,23,Bình thường,Bữa sáng,Cháo đậu xanh thịt heo,20 g gạo + 10 g đậu xanh + 25 g thịt heo,/images/dishes/Cháo bò bí đỏ.png
+MN0288,12–23 tháng,12,23,Bình thường,Bữa trưa,Cơm mềm thịt heo sốt cà chua,½ bát cơm nhỏ + 25 g thịt heo băm + 25 g cà chua,/images/dishes/Cơm thịt gà sốt cà chua.png
+MN0289,12–23 tháng,12,23,Bình thường,Bữa trưa,Cơm mềm cá hồi bí đỏ,½ bát cơm nhỏ + 25 g cá hồi + 30 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0290,12–23 tháng,12,23,Bình thường,Bữa trưa,Cơm mềm gà xé rau củ,½ bát cơm nhỏ + 25 g thịt gà + 30 g rau củ,/images/dishes/Bún gà.png
+MN0291,12–23 tháng,12,23,Bình thường,Bữa trưa,Cơm mềm bò xào bông cải,½ bát cơm nhỏ + 25 g thịt bò + 30 g bông cải,/images/dishes/Cháo bò bí đỏ.png
+MN0292,12–23 tháng,12,23,Bình thường,Bữa trưa,Mì nui thịt heo rau củ,50 g nui đã luộc + 25 g thịt heo + 30 g cà rốt,/images/dishes/Súp gà rau củ .png
+MN0293,12–23 tháng,12,23,Bình thường,Bữa trưa,Cơm mềm đậu hũ sốt cà,½ bát cơm nhỏ + 35 g đậu hũ + 30 g cà chua,/images/dishes/Cơm mềm đậu hũ non sốt cà chua.png
+MN0294,12–23 tháng,12,23,Bình thường,Bữa trưa,Cháo tôm bí xanh,25 g gạo khô + 25 g tôm + 30 g bí xanh,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0295,12–23 tháng,12,23,Bình thường,Bữa chiều,Sữa chua chuối,50 g sữa chua nguyên chất + 40 g chuối,/images/dishes/Sữa chua chuối.png
+MN0296,12–23 tháng,12,23,Bình thường,Bữa chiều,Bơ nghiền,50 g thịt bơ chín,/images/dishes/Cháo yến mạch bơ nghiền.png
+MN0297,12–23 tháng,12,23,Bình thường,Bữa chiều,Khoai lang hấp,60 g khoai lang hấp chín,/images/dishes/Cháo cá hồi khoai lang.png
+MN0298,12–23 tháng,12,23,Bình thường,Bữa chiều,Bánh chuối yến mạch mềm,25 g yến mạch + 40 g chuối + ½ quả trứng,/images/dishes/Bơ chuối nghiền.png
+MN0299,12–23 tháng,12,23,Bình thường,Bữa chiều,Đu đủ chín,60 g đu đủ chín bỏ hạt,/images/dishes/Sữa chua không đường đu đủ.png
+MN0300,12–23 tháng,12,23,Bình thường,Bữa chiều,Lê hấp mềm,"60 g lê gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0301,12–23 tháng,12,23,Bình thường,Bữa chiều,Sữa chua xoài,50 g sữa chua nguyên chất + 40 g xoài chín,/images/dishes/Sữa chua xoài.png
+MN0302,12–23 tháng,12,23,Bình thường,Bữa tối,Cơm mềm gà bí xanh,½ bát cơm nhỏ + 25 g thịt gà + 30 g bí xanh,/images/dishes/Bún gà.png
+MN0303,12–23 tháng,12,23,Bình thường,Bữa tối,Cháo bò rau ngót,25 g gạo khô + 25 g thịt bò + 25 g rau ngót,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0304,12–23 tháng,12,23,Bình thường,Bữa tối,Cơm mềm cá basa cà rốt,½ bát cơm nhỏ + 25 g cá basa + 30 g cà rốt,/images/dishes/Cơm mềm cá basa.png
+MN0305,12–23 tháng,12,23,Bình thường,Bữa tối,Súp thịt heo khoai tây,25 g thịt heo + 60 g khoai tây + 30 g cà rốt,/images/dishes/Cháo thịt heo cà rốt khoai tây.png
+MN0306,12–23 tháng,12,23,Bình thường,Bữa tối,Cơm mềm trứng hấp,½ bát cơm nhỏ + 1 quả trứng nhỏ + 25 g rau củ,/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0307,12–23 tháng,12,23,Bình thường,Bữa tối,Nui gà bí đỏ,50 g nui đã luộc + 25 g thịt gà + 30 g bí đỏ,/images/dishes/Bún gà.png
+MN0308,12–23 tháng,12,23,Bình thường,Bữa tối,Cơm mềm đậu hũ rau cải,½ bát cơm nhỏ + 35 g đậu hũ + 30 g rau cải,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0309,12–23 tháng,12,23,Suy dinh dưỡng,Bữa sáng,Cháo thịt bò bí đỏ,25 g gạo khô + 25 g thịt bò + 30 g bí đỏ,/images/dishes/Cháo thịt bò bí đỏ.png
+MN0310,12–23 tháng,12,23,Suy dinh dưỡng,Bữa sáng,Cháo gà nấm rơm,25 g gạo khô + 25 g thịt gà + 20 g nấm rơm,/images/dishes/Bún gà.png
+MN0311,12–23 tháng,12,23,Suy dinh dưỡng,Bữa sáng,Bánh yến mạch chuối mềm,25 g yến mạch + ½ quả chuối nhỏ + 1 quả trứng nhỏ,/images/dishes/Bơ chuối nghiền.png
+MN0312,12–23 tháng,12,23,Suy dinh dưỡng,Bữa sáng,Súp khoai tây thịt gà,60 g khoai tây + 25 g thịt gà + 20 g cà rốt,/images/dishes/Bún gà.png
+MN0313,12–23 tháng,12,23,Suy dinh dưỡng,Bữa sáng,Cháo cá hồi rau củ,25 g gạo khô + 25 g cá hồi + 30 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0314,12–23 tháng,12,23,Suy dinh dưỡng,Bữa sáng,Trứng hấp thịt băm,1 quả trứng nhỏ + 20 g thịt heo băm,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0315,12–23 tháng,12,23,Suy dinh dưỡng,Bữa sáng,Cháo đậu xanh thịt heo,20 g gạo + 10 g đậu xanh + 25 g thịt heo,/images/dishes/Cháo bò bí đỏ.png
+MN0316,12–23 tháng,12,23,Suy dinh dưỡng,Bữa trưa,Cơm mềm thịt heo sốt cà chua,½ bát cơm nhỏ + 25 g thịt heo băm + 25 g cà chua,/images/dishes/Cơm thịt gà sốt cà chua.png
+MN0317,12–23 tháng,12,23,Suy dinh dưỡng,Bữa trưa,Cơm mềm cá hồi bí đỏ,½ bát cơm nhỏ + 25 g cá hồi + 30 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0318,12–23 tháng,12,23,Suy dinh dưỡng,Bữa trưa,Cơm mềm gà xé rau củ,½ bát cơm nhỏ + 25 g thịt gà + 30 g rau củ,/images/dishes/Bún gà.png
+MN0319,12–23 tháng,12,23,Suy dinh dưỡng,Bữa trưa,Cơm mềm bò xào bông cải,½ bát cơm nhỏ + 25 g thịt bò + 30 g bông cải,/images/dishes/Cháo bò bí đỏ.png
+MN0320,12–23 tháng,12,23,Suy dinh dưỡng,Bữa trưa,Mì nui thịt heo rau củ,50 g nui đã luộc + 25 g thịt heo + 30 g cà rốt,/images/dishes/Súp gà rau củ .png
+MN0321,12–23 tháng,12,23,Suy dinh dưỡng,Bữa trưa,Cơm mềm đậu hũ sốt cà,½ bát cơm nhỏ + 35 g đậu hũ + 30 g cà chua,/images/dishes/Cơm mềm đậu hũ non sốt cà chua.png
+MN0322,12–23 tháng,12,23,Suy dinh dưỡng,Bữa trưa,Cháo tôm bí xanh,25 g gạo khô + 25 g tôm + 30 g bí xanh,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0323,12–23 tháng,12,23,Suy dinh dưỡng,Bữa chiều,Sữa chua chuối,50 g sữa chua nguyên chất + 40 g chuối,/images/dishes/Sữa chua chuối.png
+MN0324,12–23 tháng,12,23,Suy dinh dưỡng,Bữa chiều,Bơ nghiền,50 g thịt bơ chín,/images/dishes/Cháo yến mạch bơ nghiền.png
+MN0325,12–23 tháng,12,23,Suy dinh dưỡng,Bữa chiều,Khoai lang hấp,60 g khoai lang hấp chín,/images/dishes/Cháo cá hồi khoai lang.png
+MN0326,12–23 tháng,12,23,Suy dinh dưỡng,Bữa chiều,Bánh chuối yến mạch mềm,25 g yến mạch + 40 g chuối + ½ quả trứng,/images/dishes/Bơ chuối nghiền.png
+MN0327,12–23 tháng,12,23,Suy dinh dưỡng,Bữa chiều,Đu đủ chín,60 g đu đủ chín bỏ hạt,/images/dishes/Sữa chua không đường đu đủ.png
+MN0328,12–23 tháng,12,23,Suy dinh dưỡng,Bữa chiều,Lê hấp mềm,"60 g lê gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0329,12–23 tháng,12,23,Suy dinh dưỡng,Bữa chiều,Sữa chua xoài,50 g sữa chua nguyên chất + 40 g xoài chín,/images/dishes/Sữa chua xoài.png
+MN0330,12–23 tháng,12,23,Suy dinh dưỡng,Bữa tối,Cơm mềm gà bí xanh,½ bát cơm nhỏ + 25 g thịt gà + 30 g bí xanh,/images/dishes/Bún gà.png
+MN0331,12–23 tháng,12,23,Suy dinh dưỡng,Bữa tối,Cháo bò rau ngót,25 g gạo khô + 25 g thịt bò + 25 g rau ngót,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0332,12–23 tháng,12,23,Suy dinh dưỡng,Bữa tối,Cơm mềm cá basa cà rốt,½ bát cơm nhỏ + 25 g cá basa + 30 g cà rốt,/images/dishes/Cơm mềm cá basa.png
+MN0333,12–23 tháng,12,23,Suy dinh dưỡng,Bữa tối,Súp thịt heo khoai tây,25 g thịt heo + 60 g khoai tây + 30 g cà rốt,/images/dishes/Cháo thịt heo cà rốt khoai tây.png
+MN0334,12–23 tháng,12,23,Suy dinh dưỡng,Bữa tối,Cơm mềm trứng hấp,½ bát cơm nhỏ + 1 quả trứng nhỏ + 25 g rau củ,/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0335,12–23 tháng,12,23,Suy dinh dưỡng,Bữa tối,Nui gà bí đỏ,50 g nui đã luộc + 25 g thịt gà + 30 g bí đỏ,/images/dishes/Bún gà.png
+MN0336,12–23 tháng,12,23,Suy dinh dưỡng,Bữa tối,Cơm mềm đậu hũ rau cải,½ bát cơm nhỏ + 35 g đậu hũ + 30 g rau cải,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0337,12–23 tháng,12,23,Nhẹ cân,Bữa sáng,Cháo thịt bò bí đỏ,25 g gạo khô + 25 g thịt bò + 30 g bí đỏ,/images/dishes/Cháo thịt bò bí đỏ.png
+MN0338,12–23 tháng,12,23,Nhẹ cân,Bữa sáng,Cháo gà nấm rơm,25 g gạo khô + 25 g thịt gà + 20 g nấm rơm,/images/dishes/Bún gà.png
+MN0339,12–23 tháng,12,23,Nhẹ cân,Bữa sáng,Bánh yến mạch chuối mềm,25 g yến mạch + ½ quả chuối nhỏ + 1 quả trứng nhỏ,/images/dishes/Bơ chuối nghiền.png
+MN0340,12–23 tháng,12,23,Nhẹ cân,Bữa sáng,Súp khoai tây thịt gà,60 g khoai tây + 25 g thịt gà + 20 g cà rốt,/images/dishes/Bún gà.png
+MN0341,12–23 tháng,12,23,Nhẹ cân,Bữa sáng,Cháo cá hồi rau củ,25 g gạo khô + 25 g cá hồi + 30 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0342,12–23 tháng,12,23,Nhẹ cân,Bữa sáng,Trứng hấp thịt băm,1 quả trứng nhỏ + 20 g thịt heo băm,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0343,12–23 tháng,12,23,Nhẹ cân,Bữa sáng,Cháo đậu xanh thịt heo,20 g gạo + 10 g đậu xanh + 25 g thịt heo,/images/dishes/Cháo bò bí đỏ.png
+MN0344,12–23 tháng,12,23,Nhẹ cân,Bữa trưa,Cơm mềm thịt heo sốt cà chua,½ bát cơm nhỏ + 25 g thịt heo băm + 25 g cà chua,/images/dishes/Cơm thịt gà sốt cà chua.png
+MN0345,12–23 tháng,12,23,Nhẹ cân,Bữa trưa,Cơm mềm cá hồi bí đỏ,½ bát cơm nhỏ + 25 g cá hồi + 30 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0346,12–23 tháng,12,23,Nhẹ cân,Bữa trưa,Cơm mềm gà xé rau củ,½ bát cơm nhỏ + 25 g thịt gà + 30 g rau củ,/images/dishes/Bún gà.png
+MN0347,12–23 tháng,12,23,Nhẹ cân,Bữa trưa,Cơm mềm bò xào bông cải,½ bát cơm nhỏ + 25 g thịt bò + 30 g bông cải,/images/dishes/Cháo bò bí đỏ.png
+MN0348,12–23 tháng,12,23,Nhẹ cân,Bữa trưa,Mì nui thịt heo rau củ,50 g nui đã luộc + 25 g thịt heo + 30 g cà rốt,/images/dishes/Súp gà rau củ .png
+MN0349,12–23 tháng,12,23,Nhẹ cân,Bữa trưa,Cơm mềm đậu hũ sốt cà,½ bát cơm nhỏ + 35 g đậu hũ + 30 g cà chua,/images/dishes/Cơm mềm đậu hũ non sốt cà chua.png
+MN0350,12–23 tháng,12,23,Nhẹ cân,Bữa trưa,Cháo tôm bí xanh,25 g gạo khô + 25 g tôm + 30 g bí xanh,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0351,12–23 tháng,12,23,Nhẹ cân,Bữa chiều,Sữa chua chuối,50 g sữa chua nguyên chất + 40 g chuối,/images/dishes/Sữa chua chuối.png
+MN0352,12–23 tháng,12,23,Nhẹ cân,Bữa chiều,Bơ nghiền,50 g thịt bơ chín,/images/dishes/Cháo yến mạch bơ nghiền.png
+MN0353,12–23 tháng,12,23,Nhẹ cân,Bữa chiều,Khoai lang hấp,60 g khoai lang hấp chín,/images/dishes/Cháo cá hồi khoai lang.png
+MN0354,12–23 tháng,12,23,Nhẹ cân,Bữa chiều,Bánh chuối yến mạch mềm,25 g yến mạch + 40 g chuối + ½ quả trứng,/images/dishes/Bơ chuối nghiền.png
+MN0355,12–23 tháng,12,23,Nhẹ cân,Bữa chiều,Đu đủ chín,60 g đu đủ chín bỏ hạt,/images/dishes/Sữa chua không đường đu đủ.png
+MN0356,12–23 tháng,12,23,Nhẹ cân,Bữa chiều,Lê hấp mềm,"60 g lê gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0357,12–23 tháng,12,23,Nhẹ cân,Bữa chiều,Sữa chua xoài,50 g sữa chua nguyên chất + 40 g xoài chín,/images/dishes/Sữa chua xoài.png
+MN0358,12–23 tháng,12,23,Nhẹ cân,Bữa tối,Cơm mềm gà bí xanh,½ bát cơm nhỏ + 25 g thịt gà + 30 g bí xanh,/images/dishes/Bún gà.png
+MN0359,12–23 tháng,12,23,Nhẹ cân,Bữa tối,Cháo bò rau ngót,25 g gạo khô + 25 g thịt bò + 25 g rau ngót,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0360,12–23 tháng,12,23,Nhẹ cân,Bữa tối,Cơm mềm cá basa cà rốt,½ bát cơm nhỏ + 25 g cá basa + 30 g cà rốt,/images/dishes/Cơm mềm cá basa.png
+MN0361,12–23 tháng,12,23,Nhẹ cân,Bữa tối,Súp thịt heo khoai tây,25 g thịt heo + 60 g khoai tây + 30 g cà rốt,/images/dishes/Cháo thịt heo cà rốt khoai tây.png
+MN0362,12–23 tháng,12,23,Nhẹ cân,Bữa tối,Cơm mềm trứng hấp,½ bát cơm nhỏ + 1 quả trứng nhỏ + 25 g rau củ,/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0363,12–23 tháng,12,23,Nhẹ cân,Bữa tối,Nui gà bí đỏ,50 g nui đã luộc + 25 g thịt gà + 30 g bí đỏ,/images/dishes/Bún gà.png
+MN0364,12–23 tháng,12,23,Nhẹ cân,Bữa tối,Cơm mềm đậu hũ rau cải,½ bát cơm nhỏ + 35 g đậu hũ + 30 g rau cải,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0365,12–23 tháng,12,23,Thừa cân,Bữa sáng,Cháo thịt bò bí đỏ,25 g gạo khô + 25 g thịt bò + 30 g bí đỏ,/images/dishes/Cháo thịt bò bí đỏ.png
+MN0366,12–23 tháng,12,23,Thừa cân,Bữa sáng,Cháo gà nấm rơm,25 g gạo khô + 25 g thịt gà + 20 g nấm rơm,/images/dishes/Bún gà.png
+MN0367,12–23 tháng,12,23,Thừa cân,Bữa sáng,Bánh yến mạch chuối mềm,25 g yến mạch + ½ quả chuối nhỏ + 1 quả trứng nhỏ,/images/dishes/Bơ chuối nghiền.png
+MN0368,12–23 tháng,12,23,Thừa cân,Bữa sáng,Súp khoai tây thịt gà,60 g khoai tây + 25 g thịt gà + 20 g cà rốt,/images/dishes/Bún gà.png
+MN0369,12–23 tháng,12,23,Thừa cân,Bữa sáng,Cháo cá hồi rau củ,25 g gạo khô + 25 g cá hồi + 30 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0370,12–23 tháng,12,23,Thừa cân,Bữa sáng,Trứng hấp thịt băm,1 quả trứng nhỏ + 20 g thịt heo băm,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0371,12–23 tháng,12,23,Thừa cân,Bữa sáng,Cháo đậu xanh thịt heo,20 g gạo + 10 g đậu xanh + 25 g thịt heo,/images/dishes/Cháo bò bí đỏ.png
+MN0372,12–23 tháng,12,23,Thừa cân,Bữa trưa,Cơm mềm thịt heo sốt cà chua,½ bát cơm nhỏ + 25 g thịt heo băm + 25 g cà chua,/images/dishes/Cơm thịt gà sốt cà chua.png
+MN0373,12–23 tháng,12,23,Thừa cân,Bữa trưa,Cơm mềm cá hồi bí đỏ,½ bát cơm nhỏ + 25 g cá hồi + 30 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0374,12–23 tháng,12,23,Thừa cân,Bữa trưa,Cơm mềm gà xé rau củ,½ bát cơm nhỏ + 25 g thịt gà + 30 g rau củ,/images/dishes/Bún gà.png
+MN0375,12–23 tháng,12,23,Thừa cân,Bữa trưa,Cơm mềm bò xào bông cải,½ bát cơm nhỏ + 25 g thịt bò + 30 g bông cải,/images/dishes/Cháo bò bí đỏ.png
+MN0376,12–23 tháng,12,23,Thừa cân,Bữa trưa,Mì nui thịt heo rau củ,50 g nui đã luộc + 25 g thịt heo + 30 g cà rốt,/images/dishes/Súp gà rau củ .png
+MN0377,12–23 tháng,12,23,Thừa cân,Bữa trưa,Cơm mềm đậu hũ sốt cà,½ bát cơm nhỏ + 35 g đậu hũ + 30 g cà chua,/images/dishes/Cơm mềm đậu hũ non sốt cà chua.png
+MN0378,12–23 tháng,12,23,Thừa cân,Bữa trưa,Cháo tôm bí xanh,25 g gạo khô + 25 g tôm + 30 g bí xanh,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0379,12–23 tháng,12,23,Thừa cân,Bữa chiều,Sữa chua chuối,50 g sữa chua nguyên chất + 40 g chuối,/images/dishes/Sữa chua chuối.png
+MN0380,12–23 tháng,12,23,Thừa cân,Bữa chiều,Bơ nghiền,50 g thịt bơ chín,/images/dishes/Cháo yến mạch bơ nghiền.png
+MN0381,12–23 tháng,12,23,Thừa cân,Bữa chiều,Khoai lang hấp,60 g khoai lang hấp chín,/images/dishes/Cháo cá hồi khoai lang.png
+MN0382,12–23 tháng,12,23,Thừa cân,Bữa chiều,Bánh chuối yến mạch mềm,25 g yến mạch + 40 g chuối + ½ quả trứng,/images/dishes/Bơ chuối nghiền.png
+MN0383,12–23 tháng,12,23,Thừa cân,Bữa chiều,Đu đủ chín,60 g đu đủ chín bỏ hạt,/images/dishes/Sữa chua không đường đu đủ.png
+MN0384,12–23 tháng,12,23,Thừa cân,Bữa chiều,Lê hấp mềm,"60 g lê gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0385,12–23 tháng,12,23,Thừa cân,Bữa chiều,Sữa chua xoài,50 g sữa chua nguyên chất + 40 g xoài chín,/images/dishes/Sữa chua xoài.png
+MN0386,12–23 tháng,12,23,Thừa cân,Bữa tối,Cơm mềm gà bí xanh,½ bát cơm nhỏ + 25 g thịt gà + 30 g bí xanh,/images/dishes/Bún gà.png
+MN0387,12–23 tháng,12,23,Thừa cân,Bữa tối,Cháo bò rau ngót,25 g gạo khô + 25 g thịt bò + 25 g rau ngót,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0388,12–23 tháng,12,23,Thừa cân,Bữa tối,Cơm mềm cá basa cà rốt,½ bát cơm nhỏ + 25 g cá basa + 30 g cà rốt,/images/dishes/Cơm mềm cá basa.png
+MN0389,12–23 tháng,12,23,Thừa cân,Bữa tối,Súp thịt heo khoai tây,25 g thịt heo + 60 g khoai tây + 30 g cà rốt,/images/dishes/Cháo thịt heo cà rốt khoai tây.png
+MN0390,12–23 tháng,12,23,Thừa cân,Bữa tối,Cơm mềm trứng hấp,½ bát cơm nhỏ + 1 quả trứng nhỏ + 25 g rau củ,/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0391,12–23 tháng,12,23,Thừa cân,Bữa tối,Nui gà bí đỏ,50 g nui đã luộc + 25 g thịt gà + 30 g bí đỏ,/images/dishes/Bún gà.png
+MN0392,12–23 tháng,12,23,Thừa cân,Bữa tối,Cơm mềm đậu hũ rau cải,½ bát cơm nhỏ + 35 g đậu hũ + 30 g rau cải,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0393,12–23 tháng,12,23,Béo phì,Bữa sáng,Cháo thịt bò bí đỏ,25 g gạo khô + 25 g thịt bò + 30 g bí đỏ,/images/dishes/Cháo thịt bò bí đỏ.png
+MN0394,12–23 tháng,12,23,Béo phì,Bữa sáng,Cháo gà nấm rơm,25 g gạo khô + 25 g thịt gà + 20 g nấm rơm,/images/dishes/Bún gà.png
+MN0395,12–23 tháng,12,23,Béo phì,Bữa sáng,Bánh yến mạch chuối mềm,25 g yến mạch + ½ quả chuối nhỏ + 1 quả trứng nhỏ,/images/dishes/Bơ chuối nghiền.png
+MN0396,12–23 tháng,12,23,Béo phì,Bữa sáng,Súp khoai tây thịt gà,60 g khoai tây + 25 g thịt gà + 20 g cà rốt,/images/dishes/Bún gà.png
+MN0397,12–23 tháng,12,23,Béo phì,Bữa sáng,Cháo cá hồi rau củ,25 g gạo khô + 25 g cá hồi + 30 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0398,12–23 tháng,12,23,Béo phì,Bữa sáng,Trứng hấp thịt băm,1 quả trứng nhỏ + 20 g thịt heo băm,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0399,12–23 tháng,12,23,Béo phì,Bữa sáng,Cháo đậu xanh thịt heo,20 g gạo + 10 g đậu xanh + 25 g thịt heo,/images/dishes/Cháo bò bí đỏ.png
+MN0400,12–23 tháng,12,23,Béo phì,Bữa trưa,Cơm mềm thịt heo sốt cà chua,½ bát cơm nhỏ + 25 g thịt heo băm + 25 g cà chua,/images/dishes/Cơm thịt gà sốt cà chua.png
+MN0401,12–23 tháng,12,23,Béo phì,Bữa trưa,Cơm mềm cá hồi bí đỏ,½ bát cơm nhỏ + 25 g cá hồi + 30 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0402,12–23 tháng,12,23,Béo phì,Bữa trưa,Cơm mềm gà xé rau củ,½ bát cơm nhỏ + 25 g thịt gà + 30 g rau củ,/images/dishes/Bún gà.png
+MN0403,12–23 tháng,12,23,Béo phì,Bữa trưa,Cơm mềm bò xào bông cải,½ bát cơm nhỏ + 25 g thịt bò + 30 g bông cải,/images/dishes/Cháo bò bí đỏ.png
+MN0404,12–23 tháng,12,23,Béo phì,Bữa trưa,Mì nui thịt heo rau củ,50 g nui đã luộc + 25 g thịt heo + 30 g cà rốt,/images/dishes/Súp gà rau củ .png
+MN0405,12–23 tháng,12,23,Béo phì,Bữa trưa,Cơm mềm đậu hũ sốt cà,½ bát cơm nhỏ + 35 g đậu hũ + 30 g cà chua,/images/dishes/Cơm mềm đậu hũ non sốt cà chua.png
+MN0406,12–23 tháng,12,23,Béo phì,Bữa trưa,Cháo tôm bí xanh,25 g gạo khô + 25 g tôm + 30 g bí xanh,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0407,12–23 tháng,12,23,Béo phì,Bữa chiều,Sữa chua chuối,50 g sữa chua nguyên chất + 40 g chuối,/images/dishes/Sữa chua chuối.png
+MN0408,12–23 tháng,12,23,Béo phì,Bữa chiều,Bơ nghiền,50 g thịt bơ chín,/images/dishes/Cháo yến mạch bơ nghiền.png
+MN0409,12–23 tháng,12,23,Béo phì,Bữa chiều,Khoai lang hấp,60 g khoai lang hấp chín,/images/dishes/Cháo cá hồi khoai lang.png
+MN0410,12–23 tháng,12,23,Béo phì,Bữa chiều,Bánh chuối yến mạch mềm,25 g yến mạch + 40 g chuối + ½ quả trứng,/images/dishes/Bơ chuối nghiền.png
+MN0411,12–23 tháng,12,23,Béo phì,Bữa chiều,Đu đủ chín,60 g đu đủ chín bỏ hạt,/images/dishes/Sữa chua không đường đu đủ.png
+MN0412,12–23 tháng,12,23,Béo phì,Bữa chiều,Lê hấp mềm,"60 g lê gọt vỏ, bỏ lõi, hấp chín",/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0413,12–23 tháng,12,23,Béo phì,Bữa chiều,Sữa chua xoài,50 g sữa chua nguyên chất + 40 g xoài chín,/images/dishes/Sữa chua xoài.png
+MN0414,12–23 tháng,12,23,Béo phì,Bữa tối,Cơm mềm gà bí xanh,½ bát cơm nhỏ + 25 g thịt gà + 30 g bí xanh,/images/dishes/Bún gà.png
+MN0415,12–23 tháng,12,23,Béo phì,Bữa tối,Cháo bò rau ngót,25 g gạo khô + 25 g thịt bò + 25 g rau ngót,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0416,12–23 tháng,12,23,Béo phì,Bữa tối,Cơm mềm cá basa cà rốt,½ bát cơm nhỏ + 25 g cá basa + 30 g cà rốt,/images/dishes/Cơm mềm cá basa.png
+MN0417,12–23 tháng,12,23,Béo phì,Bữa tối,Súp thịt heo khoai tây,25 g thịt heo + 60 g khoai tây + 30 g cà rốt,/images/dishes/Cháo thịt heo cà rốt khoai tây.png
+MN0418,12–23 tháng,12,23,Béo phì,Bữa tối,Cơm mềm trứng hấp,½ bát cơm nhỏ + 1 quả trứng nhỏ + 25 g rau củ,/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0419,12–23 tháng,12,23,Béo phì,Bữa tối,Nui gà bí đỏ,50 g nui đã luộc + 25 g thịt gà + 30 g bí đỏ,/images/dishes/Bún gà.png
+MN0420,12–23 tháng,12,23,Béo phì,Bữa tối,Cơm mềm đậu hũ rau cải,½ bát cơm nhỏ + 35 g đậu hũ + 30 g rau cải,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0421,24–36 tháng,24,36,Bình thường,Bữa sáng,Bánh mì trứng mềm,½ lát bánh mì mềm + 1 quả trứng + 30 ml sữa,/images/dishes/Cơm mềm cá basa hấp rau củ.png
+MN0422,24–36 tháng,24,36,Bình thường,Bữa sáng,Cháo sườn rau củ,30 g gạo khô + 30 g thịt heo nạc + 35 g cà rốt,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0423,24–36 tháng,24,36,Bình thường,Bữa sáng,Phở gà mềm,80 g bánh phở chín + 30 g thịt gà + 30 g rau,/images/dishes/Bún gà.png
+MN0424,24–36 tháng,24,36,Bình thường,Bữa sáng,Mì nui bò rau củ,60 g nui chín + 30 g thịt bò + 35 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0425,24–36 tháng,24,36,Bình thường,Bữa sáng,Bánh yến mạch chuối,30 g yến mạch + ½ quả chuối + 1 quả trứng,/images/dishes/Cháo yến mạch đậu hũ cải bó xôi.png
+MN0426,24–36 tháng,24,36,Bình thường,Bữa sáng,Cơm nắm cá hồi,½ bát cơm nhỏ + 30 g cá hồi chín + 25 g cà rốt,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0427,24–36 tháng,24,36,Bình thường,Bữa sáng,Súp gà khoai tây,30 g thịt gà + 70 g khoai tây + 30 g cà rốt,/images/dishes/Súp gà khoai tây kem.png
+MN0428,24–36 tháng,24,36,Bình thường,Bữa trưa,Cơm thịt heo sốt cà chua,½–¾ bát cơm nhỏ + 30 g thịt heo + 35 g cà chua,/images/dishes/Cơm thịt gà sốt cà chua.png
+MN0429,24–36 tháng,24,36,Bình thường,Bữa trưa,Cơm cá hồi bí đỏ,½–¾ bát cơm nhỏ + 30 g cá hồi + 40 g bí đỏ,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0430,24–36 tháng,24,36,Bình thường,Bữa trưa,Cơm gà xào rau củ mềm,½–¾ bát cơm nhỏ + 30 g thịt gà + 40 g rau củ,/images/dishes/Bún gà.png
+MN0431,24–36 tháng,24,36,Bình thường,Bữa trưa,Cơm bò sốt rau củ,½–¾ bát cơm nhỏ + 30 g thịt bò + 40 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0432,24–36 tháng,24,36,Bình thường,Bữa trưa,Cơm tôm hấp bí xanh,½–¾ bát cơm nhỏ + 30 g tôm + 40 g bí xanh,/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0433,24–36 tháng,24,36,Bình thường,Bữa trưa,Cơm trứng hấp thịt băm,½–¾ bát cơm nhỏ + 1 quả trứng + 20 g thịt heo,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0434,24–36 tháng,24,36,Bình thường,Bữa trưa,Cơm đậu hũ sốt nấm,½–¾ bát cơm nhỏ + 40 g đậu hũ + 30 g nấm,/images/dishes/Cháo yến mạch đậu hũ cải bó xôi.png
+MN0435,24–36 tháng,24,36,Bình thường,Bữa chiều,Sữa chua trái cây,60 g sữa chua nguyên chất + 50 g trái cây mềm,/images/dishes/Sữa chua trái cây.png
+MN0436,24–36 tháng,24,36,Bình thường,Bữa chiều,Chuối chín,½ quả chuối nhỏ,/images/dishes/Bơ chuối nghiền.png
+MN0437,24–36 tháng,24,36,Bình thường,Bữa chiều,Bơ dằm,50 g thịt bơ chín,/images/dishes/Bơ chuối nghiền.png
+MN0438,24–36 tháng,24,36,Bình thường,Bữa chiều,Khoai lang hấp,70 g khoai lang hấp chín,/images/dishes/Cháo cá hồi khoai lang.png
+MN0439,24–36 tháng,24,36,Bình thường,Bữa chiều,Bánh bí đỏ hấp,50 g bí đỏ + 20 g bột mì + ½ quả trứng,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0440,24–36 tháng,24,36,Bình thường,Bữa chiều,Sinh tố xoài sữa chua đặc,50 g xoài chín + 60 g sữa chua nguyên chất,/images/dishes/Sinh tố bơ sữa.png
+MN0441,24–36 tháng,24,36,Bình thường,Bữa chiều,Lê hấp,"70 g lê gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Lê hấp nghiền.png
+MN0442,24–36 tháng,24,36,Bình thường,Bữa tối,Cơm gà kho rau củ,½–¾ bát cơm nhỏ + 30 g thịt gà + 40 g rau củ,/images/dishes/Bún gà.png
+MN0443,24–36 tháng,24,36,Bình thường,Bữa tối,Cơm cá basa sốt cà,½–¾ bát cơm nhỏ + 30 g cá basa + 35 g cà chua,/images/dishes/Cơm cá basa sốt cà chua .png
+MN0444,24–36 tháng,24,36,Bình thường,Bữa tối,Cơm bò bí xanh,½–¾ bát cơm nhỏ + 30 g thịt bò + 40 g bí xanh,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0445,24–36 tháng,24,36,Bình thường,Bữa tối,Nui thịt heo rau củ,60 g nui chín + 30 g thịt heo + 40 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0446,24–36 tháng,24,36,Bình thường,Bữa tối,Cơm trứng hấp rau củ,½–¾ bát cơm nhỏ + 1 quả trứng + 35 g rau củ,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0447,24–36 tháng,24,36,Bình thường,Bữa tối,Súp cá hồi khoai tây,30 g cá hồi + 70 g khoai tây + 35 g cà rốt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0448,24–36 tháng,24,36,Bình thường,Bữa tối,Cơm đậu hũ sốt bí đỏ,½–¾ bát cơm nhỏ + 40 g đậu hũ + 40 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0449,24–36 tháng,24,36,Suy dinh dưỡng,Bữa sáng,Bánh mì trứng mềm,½ lát bánh mì mềm + 1 quả trứng + 30 ml sữa,/images/dishes/Cơm mềm cá basa hấp rau củ.png
+MN0450,24–36 tháng,24,36,Suy dinh dưỡng,Bữa sáng,Cháo sườn rau củ,30 g gạo khô + 30 g thịt heo nạc + 35 g cà rốt,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0451,24–36 tháng,24,36,Suy dinh dưỡng,Bữa sáng,Phở gà mềm,80 g bánh phở chín + 30 g thịt gà + 30 g rau,/images/dishes/Bún gà.png
+MN0452,24–36 tháng,24,36,Suy dinh dưỡng,Bữa sáng,Mì nui bò rau củ,60 g nui chín + 30 g thịt bò + 35 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0453,24–36 tháng,24,36,Suy dinh dưỡng,Bữa sáng,Bánh yến mạch chuối,30 g yến mạch + ½ quả chuối + 1 quả trứng,/images/dishes/Cháo yến mạch đậu hũ cải bó xôi.png
+MN0454,24–36 tháng,24,36,Suy dinh dưỡng,Bữa sáng,Cơm nắm cá hồi,½ bát cơm nhỏ + 30 g cá hồi chín + 25 g cà rốt,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0455,24–36 tháng,24,36,Suy dinh dưỡng,Bữa sáng,Súp gà khoai tây,30 g thịt gà + 70 g khoai tây + 30 g cà rốt,/images/dishes/Súp gà khoai tây kem.png
+MN0456,24–36 tháng,24,36,Suy dinh dưỡng,Bữa trưa,Cơm thịt heo sốt cà chua,½–¾ bát cơm nhỏ + 30 g thịt heo + 35 g cà chua,/images/dishes/Cơm thịt gà sốt cà chua.png
+MN0457,24–36 tháng,24,36,Suy dinh dưỡng,Bữa trưa,Cơm cá hồi bí đỏ,½–¾ bát cơm nhỏ + 30 g cá hồi + 40 g bí đỏ,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0458,24–36 tháng,24,36,Suy dinh dưỡng,Bữa trưa,Cơm gà xào rau củ mềm,½–¾ bát cơm nhỏ + 30 g thịt gà + 40 g rau củ,/images/dishes/Bún gà.png
+MN0459,24–36 tháng,24,36,Suy dinh dưỡng,Bữa trưa,Cơm bò sốt rau củ,½–¾ bát cơm nhỏ + 30 g thịt bò + 40 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0460,24–36 tháng,24,36,Suy dinh dưỡng,Bữa trưa,Cơm tôm hấp bí xanh,½–¾ bát cơm nhỏ + 30 g tôm + 40 g bí xanh,/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0461,24–36 tháng,24,36,Suy dinh dưỡng,Bữa trưa,Cơm trứng hấp thịt băm,½–¾ bát cơm nhỏ + 1 quả trứng + 20 g thịt heo,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0462,24–36 tháng,24,36,Suy dinh dưỡng,Bữa trưa,Cơm đậu hũ sốt nấm,½–¾ bát cơm nhỏ + 40 g đậu hũ + 30 g nấm,/images/dishes/Cháo yến mạch đậu hũ cải bó xôi.png
+MN0463,24–36 tháng,24,36,Suy dinh dưỡng,Bữa chiều,Sữa chua trái cây,60 g sữa chua nguyên chất + 50 g trái cây mềm,/images/dishes/Sữa chua trái cây.png
+MN0464,24–36 tháng,24,36,Suy dinh dưỡng,Bữa chiều,Chuối chín,½ quả chuối nhỏ,/images/dishes/Bơ chuối nghiền.png
+MN0465,24–36 tháng,24,36,Suy dinh dưỡng,Bữa chiều,Bơ dằm,50 g thịt bơ chín,/images/dishes/Bơ chuối nghiền.png
+MN0466,24–36 tháng,24,36,Suy dinh dưỡng,Bữa chiều,Khoai lang hấp,70 g khoai lang hấp chín,/images/dishes/Cháo cá hồi khoai lang.png
+MN0467,24–36 tháng,24,36,Suy dinh dưỡng,Bữa chiều,Bánh bí đỏ hấp,50 g bí đỏ + 20 g bột mì + ½ quả trứng,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0468,24–36 tháng,24,36,Suy dinh dưỡng,Bữa chiều,Sinh tố xoài sữa chua đặc,50 g xoài chín + 60 g sữa chua nguyên chất,/images/dishes/Sinh tố bơ sữa.png
+MN0469,24–36 tháng,24,36,Suy dinh dưỡng,Bữa chiều,Lê hấp,"70 g lê gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Lê hấp nghiền.png
+MN0470,24–36 tháng,24,36,Suy dinh dưỡng,Bữa tối,Cơm gà kho rau củ,½–¾ bát cơm nhỏ + 30 g thịt gà + 40 g rau củ,/images/dishes/Bún gà.png
+MN0471,24–36 tháng,24,36,Suy dinh dưỡng,Bữa tối,Cơm cá basa sốt cà,½–¾ bát cơm nhỏ + 30 g cá basa + 35 g cà chua,/images/dishes/Cơm cá basa sốt cà chua .png
+MN0472,24–36 tháng,24,36,Suy dinh dưỡng,Bữa tối,Cơm bò bí xanh,½–¾ bát cơm nhỏ + 30 g thịt bò + 40 g bí xanh,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0473,24–36 tháng,24,36,Suy dinh dưỡng,Bữa tối,Nui thịt heo rau củ,60 g nui chín + 30 g thịt heo + 40 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0474,24–36 tháng,24,36,Suy dinh dưỡng,Bữa tối,Cơm trứng hấp rau củ,½–¾ bát cơm nhỏ + 1 quả trứng + 35 g rau củ,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0475,24–36 tháng,24,36,Suy dinh dưỡng,Bữa tối,Súp cá hồi khoai tây,30 g cá hồi + 70 g khoai tây + 35 g cà rốt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0476,24–36 tháng,24,36,Suy dinh dưỡng,Bữa tối,Cơm đậu hũ sốt bí đỏ,½–¾ bát cơm nhỏ + 40 g đậu hũ + 40 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0477,24–36 tháng,24,36,Nhẹ cân,Bữa sáng,Bánh mì trứng mềm,½ lát bánh mì mềm + 1 quả trứng + 30 ml sữa,/images/dishes/Cơm mềm cá basa hấp rau củ.png
+MN0478,24–36 tháng,24,36,Nhẹ cân,Bữa sáng,Cháo sườn rau củ,30 g gạo khô + 30 g thịt heo nạc + 35 g cà rốt,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0479,24–36 tháng,24,36,Nhẹ cân,Bữa sáng,Phở gà mềm,80 g bánh phở chín + 30 g thịt gà + 30 g rau,/images/dishes/Bún gà.png
+MN0480,24–36 tháng,24,36,Nhẹ cân,Bữa sáng,Mì nui bò rau củ,60 g nui chín + 30 g thịt bò + 35 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0481,24–36 tháng,24,36,Nhẹ cân,Bữa sáng,Bánh yến mạch chuối,30 g yến mạch + ½ quả chuối + 1 quả trứng,/images/dishes/Cháo yến mạch đậu hũ cải bó xôi.png
+MN0482,24–36 tháng,24,36,Nhẹ cân,Bữa sáng,Cơm nắm cá hồi,½ bát cơm nhỏ + 30 g cá hồi chín + 25 g cà rốt,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0483,24–36 tháng,24,36,Nhẹ cân,Bữa sáng,Súp gà khoai tây,30 g thịt gà + 70 g khoai tây + 30 g cà rốt,/images/dishes/Súp gà khoai tây kem.png
+MN0484,24–36 tháng,24,36,Nhẹ cân,Bữa trưa,Cơm thịt heo sốt cà chua,½–¾ bát cơm nhỏ + 30 g thịt heo + 35 g cà chua,/images/dishes/Cơm thịt gà sốt cà chua.png
+MN0485,24–36 tháng,24,36,Nhẹ cân,Bữa trưa,Cơm cá hồi bí đỏ,½–¾ bát cơm nhỏ + 30 g cá hồi + 40 g bí đỏ,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0486,24–36 tháng,24,36,Nhẹ cân,Bữa trưa,Cơm gà xào rau củ mềm,½–¾ bát cơm nhỏ + 30 g thịt gà + 40 g rau củ,/images/dishes/Bún gà.png
+MN0487,24–36 tháng,24,36,Nhẹ cân,Bữa trưa,Cơm bò sốt rau củ,½–¾ bát cơm nhỏ + 30 g thịt bò + 40 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0488,24–36 tháng,24,36,Nhẹ cân,Bữa trưa,Cơm tôm hấp bí xanh,½–¾ bát cơm nhỏ + 30 g tôm + 40 g bí xanh,/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0489,24–36 tháng,24,36,Nhẹ cân,Bữa trưa,Cơm trứng hấp thịt băm,½–¾ bát cơm nhỏ + 1 quả trứng + 20 g thịt heo,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0490,24–36 tháng,24,36,Nhẹ cân,Bữa trưa,Cơm đậu hũ sốt nấm,½–¾ bát cơm nhỏ + 40 g đậu hũ + 30 g nấm,/images/dishes/Cháo yến mạch đậu hũ cải bó xôi.png
+MN0491,24–36 tháng,24,36,Nhẹ cân,Bữa chiều,Sữa chua trái cây,60 g sữa chua nguyên chất + 50 g trái cây mềm,/images/dishes/Sữa chua trái cây.png
+MN0492,24–36 tháng,24,36,Nhẹ cân,Bữa chiều,Chuối chín,½ quả chuối nhỏ,/images/dishes/Bơ chuối nghiền.png
+MN0493,24–36 tháng,24,36,Nhẹ cân,Bữa chiều,Bơ dằm,50 g thịt bơ chín,/images/dishes/Bơ chuối nghiền.png
+MN0494,24–36 tháng,24,36,Nhẹ cân,Bữa chiều,Khoai lang hấp,70 g khoai lang hấp chín,/images/dishes/Cháo cá hồi khoai lang.png
+MN0495,24–36 tháng,24,36,Nhẹ cân,Bữa chiều,Bánh bí đỏ hấp,50 g bí đỏ + 20 g bột mì + ½ quả trứng,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0496,24–36 tháng,24,36,Nhẹ cân,Bữa chiều,Sinh tố xoài sữa chua đặc,50 g xoài chín + 60 g sữa chua nguyên chất,/images/dishes/Sinh tố bơ sữa.png
+MN0497,24–36 tháng,24,36,Nhẹ cân,Bữa chiều,Lê hấp,"70 g lê gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Lê hấp nghiền.png
+MN0498,24–36 tháng,24,36,Nhẹ cân,Bữa tối,Cơm gà kho rau củ,½–¾ bát cơm nhỏ + 30 g thịt gà + 40 g rau củ,/images/dishes/Bún gà.png
+MN0499,24–36 tháng,24,36,Nhẹ cân,Bữa tối,Cơm cá basa sốt cà,½–¾ bát cơm nhỏ + 30 g cá basa + 35 g cà chua,/images/dishes/Cơm cá basa sốt cà chua .png
+MN0500,24–36 tháng,24,36,Nhẹ cân,Bữa tối,Cơm bò bí xanh,½–¾ bát cơm nhỏ + 30 g thịt bò + 40 g bí xanh,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0501,24–36 tháng,24,36,Nhẹ cân,Bữa tối,Nui thịt heo rau củ,60 g nui chín + 30 g thịt heo + 40 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0502,24–36 tháng,24,36,Nhẹ cân,Bữa tối,Cơm trứng hấp rau củ,½–¾ bát cơm nhỏ + 1 quả trứng + 35 g rau củ,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0503,24–36 tháng,24,36,Nhẹ cân,Bữa tối,Súp cá hồi khoai tây,30 g cá hồi + 70 g khoai tây + 35 g cà rốt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0504,24–36 tháng,24,36,Nhẹ cân,Bữa tối,Cơm đậu hũ sốt bí đỏ,½–¾ bát cơm nhỏ + 40 g đậu hũ + 40 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0505,24–36 tháng,24,36,Thừa cân,Bữa sáng,Bánh mì trứng mềm,½ lát bánh mì mềm + 1 quả trứng + 30 ml sữa,/images/dishes/Cơm mềm cá basa hấp rau củ.png
+MN0506,24–36 tháng,24,36,Thừa cân,Bữa sáng,Cháo sườn rau củ,30 g gạo khô + 30 g thịt heo nạc + 35 g cà rốt,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0507,24–36 tháng,24,36,Thừa cân,Bữa sáng,Phở gà mềm,80 g bánh phở chín + 30 g thịt gà + 30 g rau,/images/dishes/Bún gà.png
+MN0508,24–36 tháng,24,36,Thừa cân,Bữa sáng,Mì nui bò rau củ,60 g nui chín + 30 g thịt bò + 35 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0509,24–36 tháng,24,36,Thừa cân,Bữa sáng,Bánh yến mạch chuối,30 g yến mạch + ½ quả chuối + 1 quả trứng,/images/dishes/Cháo yến mạch đậu hũ cải bó xôi.png
+MN0510,24–36 tháng,24,36,Thừa cân,Bữa sáng,Cơm nắm cá hồi,½ bát cơm nhỏ + 30 g cá hồi chín + 25 g cà rốt,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0511,24–36 tháng,24,36,Thừa cân,Bữa sáng,Súp gà khoai tây,30 g thịt gà + 70 g khoai tây + 30 g cà rốt,/images/dishes/Súp gà khoai tây kem.png
+MN0512,24–36 tháng,24,36,Thừa cân,Bữa trưa,Cơm thịt heo sốt cà chua,½–¾ bát cơm nhỏ + 30 g thịt heo + 35 g cà chua,/images/dishes/Cơm thịt gà sốt cà chua.png
+MN0513,24–36 tháng,24,36,Thừa cân,Bữa trưa,Cơm cá hồi bí đỏ,½–¾ bát cơm nhỏ + 30 g cá hồi + 40 g bí đỏ,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0514,24–36 tháng,24,36,Thừa cân,Bữa trưa,Cơm gà xào rau củ mềm,½–¾ bát cơm nhỏ + 30 g thịt gà + 40 g rau củ,/images/dishes/Bún gà.png
+MN0515,24–36 tháng,24,36,Thừa cân,Bữa trưa,Cơm bò sốt rau củ,½–¾ bát cơm nhỏ + 30 g thịt bò + 40 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0516,24–36 tháng,24,36,Thừa cân,Bữa trưa,Cơm tôm hấp bí xanh,½–¾ bát cơm nhỏ + 30 g tôm + 40 g bí xanh,/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0517,24–36 tháng,24,36,Thừa cân,Bữa trưa,Cơm trứng hấp thịt băm,½–¾ bát cơm nhỏ + 1 quả trứng + 20 g thịt heo,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0518,24–36 tháng,24,36,Thừa cân,Bữa trưa,Cơm đậu hũ sốt nấm,½–¾ bát cơm nhỏ + 40 g đậu hũ + 30 g nấm,/images/dishes/Cháo yến mạch đậu hũ cải bó xôi.png
+MN0519,24–36 tháng,24,36,Thừa cân,Bữa chiều,Sữa chua trái cây,60 g sữa chua nguyên chất + 50 g trái cây mềm,/images/dishes/Sữa chua trái cây.png
+MN0520,24–36 tháng,24,36,Thừa cân,Bữa chiều,Chuối chín,½ quả chuối nhỏ,/images/dishes/Bơ chuối nghiền.png
+MN0521,24–36 tháng,24,36,Thừa cân,Bữa chiều,Bơ dằm,50 g thịt bơ chín,/images/dishes/Bơ chuối nghiền.png
+MN0522,24–36 tháng,24,36,Thừa cân,Bữa chiều,Khoai lang hấp,70 g khoai lang hấp chín,/images/dishes/Cháo cá hồi khoai lang.png
+MN0523,24–36 tháng,24,36,Thừa cân,Bữa chiều,Bánh bí đỏ hấp,50 g bí đỏ + 20 g bột mì + ½ quả trứng,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0524,24–36 tháng,24,36,Thừa cân,Bữa chiều,Sinh tố xoài sữa chua đặc,50 g xoài chín + 60 g sữa chua nguyên chất,/images/dishes/Sinh tố bơ sữa.png
+MN0525,24–36 tháng,24,36,Thừa cân,Bữa chiều,Lê hấp,"70 g lê gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Lê hấp nghiền.png
+MN0526,24–36 tháng,24,36,Thừa cân,Bữa tối,Cơm gà kho rau củ,½–¾ bát cơm nhỏ + 30 g thịt gà + 40 g rau củ,/images/dishes/Bún gà.png
+MN0527,24–36 tháng,24,36,Thừa cân,Bữa tối,Cơm cá basa sốt cà,½–¾ bát cơm nhỏ + 30 g cá basa + 35 g cà chua,/images/dishes/Cơm cá basa sốt cà chua .png
+MN0528,24–36 tháng,24,36,Thừa cân,Bữa tối,Cơm bò bí xanh,½–¾ bát cơm nhỏ + 30 g thịt bò + 40 g bí xanh,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0529,24–36 tháng,24,36,Thừa cân,Bữa tối,Nui thịt heo rau củ,60 g nui chín + 30 g thịt heo + 40 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0530,24–36 tháng,24,36,Thừa cân,Bữa tối,Cơm trứng hấp rau củ,½–¾ bát cơm nhỏ + 1 quả trứng + 35 g rau củ,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0531,24–36 tháng,24,36,Thừa cân,Bữa tối,Súp cá hồi khoai tây,30 g cá hồi + 70 g khoai tây + 35 g cà rốt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0532,24–36 tháng,24,36,Thừa cân,Bữa tối,Cơm đậu hũ sốt bí đỏ,½–¾ bát cơm nhỏ + 40 g đậu hũ + 40 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png
+MN0533,24–36 tháng,24,36,Béo phì,Bữa sáng,Bánh mì trứng mềm,½ lát bánh mì mềm + 1 quả trứng + 30 ml sữa,/images/dishes/Cơm mềm cá basa hấp rau củ.png
+MN0534,24–36 tháng,24,36,Béo phì,Bữa sáng,Cháo sườn rau củ,30 g gạo khô + 30 g thịt heo nạc + 35 g cà rốt,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0535,24–36 tháng,24,36,Béo phì,Bữa sáng,Phở gà mềm,80 g bánh phở chín + 30 g thịt gà + 30 g rau,/images/dishes/Bún gà.png
+MN0536,24–36 tháng,24,36,Béo phì,Bữa sáng,Mì nui bò rau củ,60 g nui chín + 30 g thịt bò + 35 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0537,24–36 tháng,24,36,Béo phì,Bữa sáng,Bánh yến mạch chuối,30 g yến mạch + ½ quả chuối + 1 quả trứng,/images/dishes/Cháo yến mạch đậu hũ cải bó xôi.png
+MN0538,24–36 tháng,24,36,Béo phì,Bữa sáng,Cơm nắm cá hồi,½ bát cơm nhỏ + 30 g cá hồi chín + 25 g cà rốt,/images/dishes/Cháo cá hồi bơ dầu oliu.png
+MN0539,24–36 tháng,24,36,Béo phì,Bữa sáng,Súp gà khoai tây,30 g thịt gà + 70 g khoai tây + 30 g cà rốt,/images/dishes/Súp gà khoai tây kem.png
+MN0540,24–36 tháng,24,36,Béo phì,Bữa trưa,Cơm thịt heo sốt cà chua,½–¾ bát cơm nhỏ + 30 g thịt heo + 35 g cà chua,/images/dishes/Cơm thịt gà sốt cà chua.png
+MN0541,24–36 tháng,24,36,Béo phì,Bữa trưa,Cơm cá hồi bí đỏ,½–¾ bát cơm nhỏ + 30 g cá hồi + 40 g bí đỏ,/images/dishes/Cháo loãng bí xanh nghiền.png
+MN0542,24–36 tháng,24,36,Béo phì,Bữa trưa,Cơm gà xào rau củ mềm,½–¾ bát cơm nhỏ + 30 g thịt gà + 40 g rau củ,/images/dishes/Bún gà.png
+MN0543,24–36 tháng,24,36,Béo phì,Bữa trưa,Cơm bò sốt rau củ,½–¾ bát cơm nhỏ + 30 g thịt bò + 40 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0544,24–36 tháng,24,36,Béo phì,Bữa trưa,Cơm tôm hấp bí xanh,½–¾ bát cơm nhỏ + 30 g tôm + 40 g bí xanh,/images/dishes/Cơm cá basa hấp gừng rau luộc .png
+MN0545,24–36 tháng,24,36,Béo phì,Bữa trưa,Cơm trứng hấp thịt băm,½–¾ bát cơm nhỏ + 1 quả trứng + 20 g thịt heo,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0546,24–36 tháng,24,36,Béo phì,Bữa trưa,Cơm đậu hũ sốt nấm,½–¾ bát cơm nhỏ + 40 g đậu hũ + 30 g nấm,/images/dishes/Cháo yến mạch đậu hũ cải bó xôi.png
+MN0547,24–36 tháng,24,36,Béo phì,Bữa chiều,Sữa chua trái cây,60 g sữa chua nguyên chất + 50 g trái cây mềm,/images/dishes/Sữa chua trái cây.png
+MN0548,24–36 tháng,24,36,Béo phì,Bữa chiều,Chuối chín,½ quả chuối nhỏ,/images/dishes/Bơ chuối nghiền.png
+MN0549,24–36 tháng,24,36,Béo phì,Bữa chiều,Bơ dằm,50 g thịt bơ chín,/images/dishes/Bơ chuối nghiền.png
+MN0550,24–36 tháng,24,36,Béo phì,Bữa chiều,Khoai lang hấp,70 g khoai lang hấp chín,/images/dishes/Cháo cá hồi khoai lang.png
+MN0551,24–36 tháng,24,36,Béo phì,Bữa chiều,Bánh bí đỏ hấp,50 g bí đỏ + 20 g bột mì + ½ quả trứng,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0552,24–36 tháng,24,36,Béo phì,Bữa chiều,Sinh tố xoài sữa chua đặc,50 g xoài chín + 60 g sữa chua nguyên chất,/images/dishes/Sinh tố bơ sữa.png
+MN0553,24–36 tháng,24,36,Béo phì,Bữa chiều,Lê hấp,"70 g lê gọt vỏ, bỏ lõi, hấp mềm",/images/dishes/Lê hấp nghiền.png
+MN0554,24–36 tháng,24,36,Béo phì,Bữa tối,Cơm gà kho rau củ,½–¾ bát cơm nhỏ + 30 g thịt gà + 40 g rau củ,/images/dishes/Bún gà.png
+MN0555,24–36 tháng,24,36,Béo phì,Bữa tối,Cơm cá basa sốt cà,½–¾ bát cơm nhỏ + 30 g cá basa + 35 g cà chua,/images/dishes/Cơm cá basa sốt cà chua .png
+MN0556,24–36 tháng,24,36,Béo phì,Bữa tối,Cơm bò bí xanh,½–¾ bát cơm nhỏ + 30 g thịt bò + 40 g bí xanh,/images/dishes/Cháo đậu hũ non bí xanh.png
+MN0557,24–36 tháng,24,36,Béo phì,Bữa tối,Nui thịt heo rau củ,60 g nui chín + 30 g thịt heo + 40 g rau củ,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0558,24–36 tháng,24,36,Béo phì,Bữa tối,Cơm trứng hấp rau củ,½–¾ bát cơm nhỏ + 1 quả trứng + 35 g rau củ,/images/dishes/Cơm mềm cá diêu hồng hấp cải ngọt.png
+MN0559,24–36 tháng,24,36,Béo phì,Bữa tối,Súp cá hồi khoai tây,30 g cá hồi + 70 g khoai tây + 35 g cà rốt,/images/dishes/Cháo thịt bò khoai lang dầu oliu.png
+MN0560,24–36 tháng,24,36,Béo phì,Bữa tối,Cơm đậu hũ sốt bí đỏ,½–¾ bát cơm nhỏ + 40 g đậu hũ + 40 g bí đỏ,/images/dishes/Cháo bò bí đỏ.png

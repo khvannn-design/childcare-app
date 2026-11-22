@@ -1,0 +1,698 @@
+.TRANG-THNG-TIN {
+    background-color: #ffffff;
+    width: 100%;
+    min-width: 430px;
+    min-height: 1554px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+/* THANH ĐIỀU HƯỚNG */
+.TRANG-THNG-TIN .iu-hng-chi-tit {
+    display: flex;
+    width: 354px;
+    height: 48px;
+    position: relative;
+    margin-top: 20px;
+    align-items: center;
+    gap: 12px;
+}
+
+.TRANG-THNG-TIN .quay-li {
+    position: relative;
+    width: 48px;
+    height: 48px;
+    border-radius: 50px;
+    overflow: hidden;
+    transform: translateX(25px);
+}
+
+.TRANG-THNG-TIN .mi-tn-quay-li {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    width: 16px;
+    height: 16px;
+}
+
+.TRANG-THNG-TIN .ba-n-v-ngy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.TRANG-THNG-TIN .t-n-m-n-h-nh {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+/* KHU VỰC NỘI DUNG */
+.TRANG-THNG-TIN .vng-ni-dung-clip {
+    display: flex;
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    position: relative;
+    flex-direction: column;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+.TRANG-THNG-TIN .ni-dung-y {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 8px 16px 24px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+/* THANH TÌM KIẾM */
+.TRANG-THNG-TIN .tm-kim {
+    display: flex;
+    min-height: 50px;
+    align-items: center;
+    gap: 10px;
+    padding: 14px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #fffcfe;
+    border-radius: 50px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #eedce9;
+}
+
+.TRANG-THNG-TIN .search {
+    position: relative;
+    width: 18px;
+    height: 18px;
+}
+
+.TRANG-THNG-TIN .vector {
+    position: absolute;
+    width: 92.22%;
+    height: 92.22%;
+    top: 7.78%;
+    left: 7.78%;
+}
+
+.TRANG-THNG-TIN .n-i-dung {
+    position: relative;
+    flex: 1;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #8a617f;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 18.6px;
+}
+
+/* BỘ LỌC THEO ĐỘ TUỔI */
+.TRANG-THNG-TIN .div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.TRANG-THNG-TIN .ti-u {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-THNG-TIN .danh-mc-b-lc {
+    display: flex;
+    flex-wrap: wrap;
+    width: 313px;
+    align-items: flex-start;
+    gap: 8px 8px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.TRANG-THNG-TIN .la-chn-b-lc {
+    display: inline-flex;
+    flex: 0 0 auto;
+    background-color: #ffd9ef;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 12px;
+    position: relative;
+    border-radius: 99px;
+    overflow: hidden;
+    border: none;
+}
+
+.TRANG-THNG-TIN .nh-n-b-l-c {
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-THNG-TIN .nh-n-b-l-c-wrapper {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 99px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #eedce9;
+}
+
+.TRANG-THNG-TIN .text-wrapper {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.TRANG-THNG-TIN .div-wrapper {
+    display: flex;
+    width: 110px;
+    background-color: #ffffff;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    position: relative;
+    border-radius: 99px;
+    overflow: hidden;
+    border: 1px solid #eedce9;
+    box-sizing: border-box;
+}
+
+.TRANG-THNG-TIN .la-chn-b-lc-2 {
+    display: flex;
+    width: 88px;
+    background-color: #ffffff;
+    border-color: #eedce9;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    position: relative;
+    border-radius: 99px;
+    overflow: hidden;
+    border: 1px solid #eedce9;
+}
+
+.TRANG-THNG-TIN .nh-n-b-l-c-2 {
+    margin-right: -1px;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-weight: 500;
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+/* THÔNG TIN THAM KHẢO */
+.TRANG-THNG-TIN .lu-d-liu {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #fff0f9;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.TRANG-THNG-TIN .info {
+    position: relative;
+    width: 16px;
+    height: 16px;
+}
+
+.TRANG-THNG-TIN .img {
+    position: absolute;
+    width: 96.98%;
+    height: 96.98%;
+    top: 3.02%;
+    left: 3.02%;
+}
+
+.TRANG-THNG-TIN .p {
+    position: relative;
+    flex: 1;
+    margin-top: -1px;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: 17px;
+}
+
+/* DANH SÁCH VẮC XIN */
+.TRANG-THNG-TIN .tiu-mc {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.TRANG-THNG-TIN .tiu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+/* NHÓM VẮC XIN THEO ĐỘ TUỔI */
+.TRANG-THNG-TIN .div-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.TRANG-THNG-TIN .text-wrapper-2 {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 22px;
+}
+
+.TRANG-THNG-TIN .div-3 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    padding: 12px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #fff8fc;
+    border-radius: 16px;
+    border: 1px solid;
+    border-color: #eedce9;
+}
+
+.TRANG-THNG-TIN .text-wrapper-3 {
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 22px;
+}
+
+.TRANG-THNG-TIN .text-wrapper-4 {
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 18px;
+}
+
+/* Existing style.css is injected here. */
+
+/* THIẾT LẬP BUTTON */
+.TRANG-THNG-TIN button {
+    appearance: none;
+    -webkit-appearance: none;
+    font: inherit;
+    color: inherit;
+    text-align: inherit;
+    cursor: pointer;
+}
+
+.TRANG-THNG-TIN .quay-li {
+    display: block;
+    padding: 0;
+    background: transparent;
+    border: 0;
+}
+
+/* THANH TÌM KIẾM */
+.TRANG-THNG-TIN .tm-kim {
+    cursor: text;
+}
+
+.TRANG-THNG-TIN .tm-kim .n-i-dung {
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.TRANG-THNG-TIN .tm-kim .n-i-dung::placeholder {
+    color: #8a617f;
+    opacity: 1;
+}
+
+.TRANG-THNG-TIN .tm-kim .n-i-dung::-webkit-search-cancel-button {
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+/* TRẠNG THÁI VÀ TƯƠNG TÁC */
+.TRANG-THNG-TIN .danh-mc-b-lc button {
+    font-family: "Montserrat-Medium", Helvetica;
+    font-size: 12px;
+    line-height: normal;
+}
+
+.TRANG-THNG-TIN .danh-mc-b-lc button:focus-visible,
+.TRANG-THNG-TIN .quay-li:focus-visible,
+.TRANG-THNG-TIN .tm-kim:focus-within {
+    outline: 2px solid #730364;
+    outline-offset: 2px;
+}
+
+.TRANG-THNG-TIN .danh-mc-b-lc button[aria-pressed="true"] {
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+}
+
+/* ẨN LABEL HỖ TRỢ TRÌNH ĐỌC MÀN HÌNH */
+.TRANG-THNG-TIN .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* =================================
+   CỐ ĐỊNH KÍCH THƯỚC NÚT BỘ LỌC
+================================= */
+
+.TRANG-THNG-TIN .danh-mc-b-lc {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+/* Đồng nhất kích thước và cách tính kích thước */
+.TRANG-THNG-TIN .danh-mc-b-lc button {
+    box-sizing: border-box;
+    flex-shrink: 0;
+    min-height: 34px;
+    padding: 8px 12px;
+    border: 1px solid #eedce9;
+    border-radius: 99px;
+    background-color: #ffffff;
+    color: #730364;
+    font-family: "Montserrat-Medium", Helvetica;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    transform: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Nút đang được chọn */
+.TRANG-THNG-TIN .danh-mc-b-lc button[aria-pressed="true"] {
+    background-color: #730364;
+    color: #ffffff;
+    border-color: #730364;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+}
+
+/* Chữ bên trong nút đang chọn */
+.TRANG-THNG-TIN .danh-mc-b-lc button[aria-pressed="true"] * {
+    color: #ffffff;
+}
+
+/* Không đổi kích thước khi rê chuột hoặc nhấn */
+.TRANG-THNG-TIN .danh-mc-b-lc button:hover,
+.TRANG-THNG-TIN .danh-mc-b-lc button:active {
+    transform: none;
+}
+
+/* CHỪA KHOẢNG TRỐNG CHO BOTTOM NAV */
+.TRANG-THNG-TIN .vng-ni-dung-clip {
+    padding-bottom: 90px;
+    box-sizing: border-box;
+}
+
+/* In đậm nhãn thông tin vắc xin */
+.TRANG-THNG-TIN .text-wrapper-4 strong {
+    font-family: "Montserrat-Bold", Helvetica !important;
+    font-weight: 700 !important;
+    color: #730364;
+}
+
+/* CĂN ĐỀU HAI BÊN NỘI DUNG */
+.TRANG-THNG-TIN .text-wrapper-4 {
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+
+/* =========================================
+   POPUP CHI TIẾT VẮC XIN - MOBILE APP
+========================================= */
+
+.vaccine-detail-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 16px;
+    box-sizing: border-box;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: opacity 0.2s ease,
+        visibility 0.2s ease;
+}
+
+.vaccine-detail-overlay.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* KHUNG POPUP */
+
+.vaccine-detail-popup {
+    position: relative;
+
+    width: 100%;
+    max-width: 398px;
+    max-height: calc(100dvh - 32px);
+
+    padding: 24px 18px 20px;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    border-radius: 18px;
+
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+
+    transform: translateY(10px);
+    transition: transform 0.2s ease;
+}
+
+.vaccine-detail-overlay.show .vaccine-detail-popup {
+    transform: translateY(0);
+}
+
+/* NÚT ĐÓNG HÌNH TRÒN */
+
+.vaccine-detail-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+
+    background: #f5eaf3;
+    color: #730364;
+
+    cursor: pointer;
+}
+
+/* TIÊU ĐỀ */
+
+.vaccine-detail-heading {
+    padding-right: 30px;
+    margin-bottom: 18px;
+}
+
+.vaccine-detail-label {
+    display: inline-block;
+    margin-bottom: 6px;
+
+    color: #730364;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.vaccine-detail-heading h2 {
+    margin: 0 0 6px;
+
+    color: #730364;
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 700;
+
+    overflow-wrap: anywhere;
+}
+
+.vaccine-detail-code {
+    margin: 0;
+    color: #730364;
+    font-size: 11px;
+}
+
+/* NỘI DUNG */
+
+.vaccine-detail-body {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.vaccine-detail-row {
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f0e7ef;
+}
+
+.vaccine-detail-row:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.vaccine-detail-row h4 {
+    margin: 0 0 5px;
+
+    color: #730364;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.vaccine-detail-row p {
+    margin: 0;
+
+    color: #730364;
+    font-size: 12px;
+    line-height: 1.6;
+
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* THẺ VẮC XIN */
+
+.vaccine-info-card {
+    cursor: pointer;
+}
+
+.vaccine-info-card:focus-visible {
+    outline: 2px solid #730364;
+    outline-offset: 3px;
+}
+
+/* MÀN HÌNH RẤT THẤP */
+
+@media (max-height: 600px) {
+    .vaccine-detail-popup {
+        max-height: calc(100dvh - 20px);
+    }
+}

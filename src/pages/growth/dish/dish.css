@@ -1,0 +1,583 @@
+.chi-tit-ba-tra {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    align-items: flex-start;
+    position: relative;
+    background-color: #fffbfe;
+}
+
+.chi-tit-ba-tra .u-trang {
+    display: flex;
+    flex-direction: column;
+    height: 78px;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 14px 20px 20px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+}
+
+.chi-tit-ba-tra .iu-hng-chi-tit {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    margin-bottom: -4px;
+}
+
+.chi-tit-ba-tra .quay-li {
+    position: relative;
+    width: 48px;
+    height: 48px;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.chi-tit-ba-tra .mi-tn-quay-li {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    width: 16px;
+    height: 16px;
+}
+
+.chi-tit-ba-tra .ba-n-v-ngy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.chi-tit-ba-tra .t-n-m-n-h-nh {
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    position: relative;
+    align-self: stretch;
+}
+
+.chi-tit-ba-tra .ni-dung-ba-n {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 4px 20px 120px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.chi-tit-ba-tra .div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    transform: translateY(-25px);
+}
+
+.chi-tit-ba-tra .tn-mn-n {
+    display: flex;
+    flex-direction: column;
+    height: 29px;
+    align-items: flex-start;
+    gap: 6px;
+    width: 100%;
+    position: relative;
+    align-self: stretch;
+}
+
+.chi-tit-ba-tra .m-n-ch-nh {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 22px;
+    letter-spacing: 0;
+    line-height: 28.6px;
+    transform: translateY(20px);
+}
+
+.chi-tit-ba-tra .khu-phn-gi {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 18px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #ffe8f7;
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.chi-tit-ba-tra .tiu-mc {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.chi-tit-ba-tra .vector-wrapper {
+    position: relative;
+    width: 20px;
+    height: 20px;
+}
+
+.chi-tit-ba-tra .vector {
+    position: absolute;
+    width: 91.75%;
+    height: 95.92%;
+    top: 4.08%;
+    left: 8.25%;
+}
+
+.chi-tit-ba-tra .ti-u {
+    position: relative;
+    flex: 1;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+    transform: translateY(3px);
+}
+
+.chi-tit-ba-tra .l-ng-m-n-ch-nh {
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 17px;
+    letter-spacing: 0;
+    line-height: 23.8px;
+}
+
+.chi-tit-ba-tra .n-i-dung {
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: 18.1px;
+    text-align: justify;
+    text-justify: inter-word;
+
+}
+
+.chi-tit-ba-tra .nguyn-liu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #ffffff;
+    border-radius: 22px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #f3ddec;
+    box-shadow: 0px 4px 16px #73036408;
+}
+
+.chi-tit-ba-tra .img {
+    position: absolute;
+    width: 95.92%;
+    height: 87.58%;
+    top: 12.42%;
+    left: 4.08%;
+}
+
+.chi-tit-ba-tra .danh-sch-nguyn-liu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.chi-tit-ba-tra .nguyn-liu-v-lng {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-color: #f3ddec;
+}
+
+.chi-tit-ba-tra .t-n-nguy-n-li-u {
+    position: relative;
+    flex: 1;
+    margin-top: -1px;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 19.5px;
+}
+
+.chi-tit-ba-tra .l-ng-tham-kh-o {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.chi-tit-ba-tra .cch-ch-bin {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.chi-tit-ba-tra .vector-2 {
+    position: absolute;
+    width: 91.76%;
+    height: 91.77%;
+    top: 8.23%;
+    left: 8.24%;
+}
+
+.chi-tit-ba-tra .text-wrapper {
+    position: relative;
+    flex: 1;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    transform: translateY(5px);
+}
+
+.chi-tit-ba-tra .bc-ch-bin {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    margin-bottom: 20px;
+}
+
+.chi-tit-ba-tra .s-bc {
+    display: flex;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #ffe8f7;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.chi-tit-ba-tra .b-c {
+    position: relative;
+    width: fit-content;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.chi-tit-ba-tra .hng-dn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.chi-tit-ba-tra .t-n-b-c {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.chi-tit-ba-tra .n-i-dung-2 {
+    position: relative;
+    align-self: stretch;
+    font-family: "Montserrat-Regular", Helvetica;
+    font-weight: 400;
+    color: #730364;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 21.4px;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+.chi-tit-ba-tra .hng-dn {
+    flex: 1;
+    min-width: 0;
+    padding-right: 12px;
+    box-sizing: border-box;
+}
+
+.chi-tit-ba-tra .n-i-dung-2 {
+    text-align: justify;
+    max-width: 100%;
+    line-height: 1.6;
+}
+
+.chi-tit-ba-tra .vector-3 {
+    position: absolute;
+    width: 87.58%;
+    height: 91.75%;
+    top: 8.25%;
+    left: 12.42%;
+}
+
+.chi-tit-ba-tra .nhm-dinh-dng {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px 10px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.chi-tit-ba-tra .nhm-cht {
+    display: flex;
+    flex-direction: column;
+    width: 190px;
+    min-height: 122px;
+    align-items: flex-start;
+    gap: 7px;
+    padding: 14px;
+    position: relative;
+    background-color: #f3eaf9;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.chi-tit-ba-tra .tn-nhm-cht {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.chi-tit-ba-tra .nh-m-ch-t {
+    position: relative;
+    flex: 1;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 16.8px;
+}
+
+.chi-tit-ba-tra .lu-d-ng-v-an-ton {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    background-color: #fff6ed;
+    border-radius: 22px;
+    overflow: hidden;
+    transform: translateY(-25px);
+}
+
+.chi-tit-ba-tra .vector-4 {
+    position: absolute;
+    width: 87.58%;
+    height: 95.92%;
+    top: 4.08%;
+    left: 12.42%;
+}
+
+.chi-tit-ba-tra .div-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.chi-tit-ba-tra .text-wrapper-2 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #bd4825;
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: 21.4px;
+    white-space: nowrap;
+}
+
+.chi-tit-ba-tra .lu-theo-tui {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+    margin-top: -20px;
+}
+
+.chi-tit-ba-tra .lu-theo-tui .n-i-dung {
+    margin-top: -5px;
+}
+
+
+.chi-tit-ba-tra .ph-m-vi-th-c-n {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Montserrat-Bold", Helvetica;
+    font-weight: 700;
+    color: #730364;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+    transform: translateY(-10px);
+}
+
+/* Existing style.css is injected here unchanged. */
+
+.chi-tit-ba-tra button.quay-li {
+    appearance: none;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.chi-tit-ba-tra button.quay-li:focus-visible {
+    outline: 2px solid #730364;
+    outline-offset: 3px;
+}
+
+.chi-tit-ba-tra ul,
+.chi-tit-ba-tra ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.chi-tit-ba-tra h1,
+.chi-tit-ba-tra h2,
+.chi-tit-ba-tra h3,
+.chi-tit-ba-tra p {
+    padding: 0;
+}
+
+.chi-tit-ba-tra .nhm-cht {
+    flex: 1 1 180px;
+}
+
+@media (max-width: 420px) {
+    .chi-tit-ba-tra .nhm-cht {
+        width: calc(50% - 5px);
+        flex-basis: calc(50% - 5px);
+    }
+}
+
+/* ẢNH MÓN ĂN */
+.khung-nh-mn-n {
+    width: 100%;
+    margin: 16px auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.anh-mon-an {
+    display: block;
+    width: 100%;
+    max-height: 260px;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 18px;
+}
+
+.anh-mon-an[hidden] {
+    display: none;
+}
