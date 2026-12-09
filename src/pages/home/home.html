@@ -41,6 +41,48 @@
                         </span>
                         <span class="ellipse" aria-hidden="true"></span>
                     </button>
+                    <!-- POPUP THÔNG BÁO -->
+                    <div class="home-notification-popup" id="home-notification-popup" role="dialog"
+                        aria-label="Thông báo" aria-modal="false" hidden>
+                        <div class="notification-header">
+                            <div class="notification-heading">
+                                <span>Thông báo</span>
+                                <span class="notification-count" id="notification-count">0 mới</span>
+                            </div>
+
+                            <button type="button" class="notification-close" id="notification-close"
+                                aria-label="Đóng thông báo">
+                                &times;
+                            </button>
+                        </div>
+
+                        <div class="notification-list" id="notification-list">
+                            <div class="notification-empty">
+                                <div class="notification-empty-icon">
+                                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#730364"
+                                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9" />
+                                        <path d="M10 21h4" />
+                                    </svg>
+                                </div>
+
+                                <p class="notification-empty-title">
+                                    Chưa có thông báo
+                                </p>
+
+                                <p class="notification-empty-description">
+                                    Những thông tin mới về bé sẽ được hiển thị tại đây.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="notification-footer">
+                            <button type="button" id="notification-read-all">
+                                Đánh dấu tất cả đã đọc
+                            </button>
+                        </div>
+                    </div>
+
                 </header>
 
                 <section class="lch-tim-chng-sp-ti" aria-labelledby="vaccination-title">
@@ -63,13 +105,12 @@
                     </div>
 
                     <div class="ni-dung-lch-nhc">
-                        <p class="p">Vắc-xin 5 trong 1 (mũi 3)</p>
+                        <p class="p"></p>
                         <p class="text-wrapper-2">
-                            Ngày dự kiến · 27/11/2026
                         </p>
 
                         <div class="cn-ngy">
-                            <div class="text-wrapper-3">Còn 7 ngày</div>
+                            <div class="text-wrapper-3"></div>
                         </div>
                     </div>
 
@@ -111,11 +152,11 @@
                             </div>
 
                             <div class="gi-tr-hin-ti">
-                                <strong class="text-wrapper-6">8.2</strong>
+                                <strong class="text-wrapper-6"></strong>
                                 <span class="text-wrapper-7">kg</span>
                             </div>
 
-                            <div class="text-wrapper-8">↑ 0.3 kg</div>
+                            <div class="text-wrapper-8"></div>
                             <div class="text-wrapper-9">so với lần đo trước</div>
                         </article>
 
@@ -135,11 +176,11 @@
                             </div>
 
                             <div class="gi-tr-hin-ti">
-                                <strong class="text-wrapper-6">71.5</strong>
+                                <strong class="text-wrapper-6"></strong>
                                 <span class="text-wrapper-7">cm</span>
                             </div>
 
-                            <div class="text-wrapper-10">↑ 1.2 cm</div>
+                            <div class="text-wrapper-10"></div>
                             <div class="text-wrapper-9">so với lần đo trước</div>
                         </article>
                     </div>
@@ -158,20 +199,20 @@
                         </figcaption>
 
                         <span class="ng-li" aria-hidden="true"></span>
-                        <span class="text-wrapper-13">8.5</span>
-                        <span class="text-wrapper-14">73</span>
+                        <span class="text-wrapper-13"></span>
+                        <span class="text-wrapper-14"></span>
 
                         <span class="ng-li-2" aria-hidden="true"></span>
-                        <span class="text-wrapper-15">8.0</span>
-                        <span class="text-wrapper-16">71</span>
+                        <span class="text-wrapper-15"></span>
+                        <span class="text-wrapper-16"></span>
 
                         <span class="ng-li-3" aria-hidden="true"></span>
-                        <span class="text-wrapper-17">7.5</span>
-                        <span class="text-wrapper-18">69</span>
+                        <span class="text-wrapper-17"></span>
+                        <span class="text-wrapper-18"></span>
 
                         <span class="ng-li-4" aria-hidden="true"></span>
-                        <span class="text-wrapper-19">7.0</span>
-                        <span class="text-wrapper-20">67</span>
+                        <span class="text-wrapper-19"></span>
+                        <span class="text-wrapper-20"></span>
 
                         <img class="ng-cn-nng" src="img/ng-c-n-n-ng.svg" alt="" aria-hidden="true">
 
@@ -187,10 +228,10 @@
                         <span class="chiu-cao-4" aria-hidden="true"></span>
                         <span class="chiu-cao-5" aria-hidden="true"></span>
 
-                        <span class="text-wrapper-21">20/08</span>
-                        <span class="text-wrapper-22">20/09</span>
-                        <span class="text-wrapper-23">20/10</span>
-                        <span class="text-wrapper-24">20/11</span>
+                        <span class="text-wrapper-21"></span>
+                        <span class="text-wrapper-22"></span>
+                        <span class="text-wrapper-23"></span>
+                        <span class="text-wrapper-24"></span>
                     </figure>
 
                     <div class="assessment-layout">
@@ -204,8 +245,6 @@
                             </div>
 
                             <p class="text-wrapper-25">
-                                Bé đang phát triển ổn định, cân nặng và chiều cao đều nằm trong mức bình thường so với
-                                độ tuổi.
                             </p>
                         </aside>
                     </div>
@@ -250,7 +289,6 @@
                             </button>
 
                             <time class="th" datetime="2026-11-20">
-                                Thứ 6, 20/11/2026
                             </time>
 
                             <button type="button" class="meal-nav-btn next-day" aria-label="Ngày tiếp theo">

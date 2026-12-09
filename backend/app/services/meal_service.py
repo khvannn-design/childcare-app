@@ -14,7 +14,7 @@ from app.models.child import ChildProfile
 from app.models.growth import GrowthMeasure
 from app.models.medical import ChildMedicalProfile
 from app.models.weekly_meal import WeeklyMealPlan, WeeklyMealItem
-
+from app.services.notification_service import create_notification
 
 # =========================================================
 # CẤU HÌNH
@@ -297,6 +297,7 @@ def generate_weekly_items(
 # LẤY / TỰ ĐỘNG TẠO THỰC ĐƠN TUẦN HIỆN TẠI
 # =========================================================
 
+
 def get_or_create_current_weekly_plan(
     db: Session,
     user_id: int,
@@ -304,12 +305,13 @@ def get_or_create_current_weekly_plan(
     """
     Lấy thực đơn tuần hiện tại.
 
-    Nếu chưa có thực đơn của tuần hiện tại:
+    Nếu chưa có thực đơn:
     - Tính tuổi của bé.
     - Lấy dị ứng.
     - Lấy tình trạng tăng trưởng mới nhất.
     - Lọc món.
     - Sinh 28 món.
+    - Tạo thông báo thực đơn tuần mới.
     - Lưu vào database.
 
     Thực đơn các tuần cũ được giữ nguyên.
@@ -387,6 +389,29 @@ def get_or_create_current_weekly_plan(
     try:
         db.add(new_plan)
         db.add_all(weekly_items)
+
+        # Tạo thông báo khi thực đơn tuần mới được tạo
+        create_notification(
+            db=db,
+            user_id=user_id,
+            child_id=child.child_id,
+            notification_type="meal",
+            title="Thực đơn tuần mới đã sẵn sàng!",
+            message=(
+                f"Thực đơn dinh dưỡng tuần "
+                f"{week_start.strftime('%d/%m')} – "
+                f"{week_end.strftime('%d/%m')} "
+                f"của bé đã được tạo. "
+                f"Ba mẹ hãy khám phá thực đơn mới nhé!"
+            ),
+            target="nutrition",
+            dedupe_key=(
+                f"weekly_menu:{child.child_id}:"
+                f"{week_start.isoformat()}"
+            ),
+        )
+
+        # Lưu thực đơn và thông báo cùng transaction
         db.commit()
 
         db.refresh(new_plan)

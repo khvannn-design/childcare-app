@@ -798,7 +798,7 @@ function injectVaccineOnboardingStyle() {
 }
 
 // Tạo popup
-function createVaccineOnboardingPopup(app, child, onSaved) {
+export function createVaccineOnboardingPopup(app, child, onSaved) {
     injectVaccineOnboardingStyle();
 
     document.querySelector("#vaccine-onboarding-overlay")?.remove();
@@ -2558,29 +2558,6 @@ export async function renderVaccineBoard() {
 
         renderUpcoming(scheduleData, app);
         renderScheduleList(scheduleData, app);
-
-        // Chỉ mở popup khi backend xác nhận bé chưa khai báo
-        if (scheduleData.onboarding_completed === false) {
-            createVaccineOnboardingPopup(
-                app,
-                scheduleData.child || null,
-                async () => {
-                    // Tải lại lịch tiêm sau khi khai báo thành công
-                    const updatedData = await getVaccineSchedule();
-
-                    if (!updatedData) {
-                        throw new Error(
-                            "Đã lưu khai báo nhưng API lịch tiêm trả về null."
-                        );
-                    }
-
-                    renderUpcoming(updatedData, app);
-                    renderScheduleList(updatedData, app);
-                    scheduleHeightUpdate(app);
-                }
-            );
-        }
-
         scheduleHeightUpdate(app);
 
     } catch (error) {

@@ -933,14 +933,23 @@
 }
 
 .HOME .notebook-paper {
+    width: 100%;
+    max-width: 390px;
+
+    min-height: 0;
+    height: auto;
+
+    margin: 0 auto;
+    padding: 0;
+
+    box-sizing: border-box;
     position: relative;
-    width: 390px;
-    height: 520px;
+
     background-color: #fffcff;
+    border: 1px solid #f0d7f3;
     border-radius: 32px;
-    border: 1px solid;
-    border-color: #f0d7f3;
-    box-shadow: 0px 8px 24px #7c3aed26;
+
+    overflow: visible;
 }
 
 .HOME .group-2 {
@@ -1594,4 +1603,652 @@
     .HOME .meal-list article {
         animation: none !important;
     }
+}
+
+/* =====================================================
+   INFANT NUTRITION - DINH DƯỠNG CHO BÉ DƯỚI 6 THÁNG
+   Wrapper riêng: .infant-nutrition
+===================================================== */
+
+.infant-nutrition {
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+    padding: 12px 16px 24px;
+    box-sizing: border-box;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+    grid-template-areas:
+        "header header"
+        "mascot intro"
+        "recommend recommend"
+        "care care"
+        "milestone milestone";
+
+    column-gap: 12px;
+    row-gap: 16px;
+
+    font-family: "Montserrat", sans-serif;
+    color: #3d263d;
+    transform: translateY(-10px);
+}
+
+/* =====================================================
+   1. TIÊU ĐỀ
+===================================================== */
+
+.infant-nutrition .meal-header {
+    grid-area: header;
+    width: 100%;
+    min-width: 0;
+}
+
+.infant-nutrition .meal-header .text-wrapper-26 {
+    margin: 0;
+}
+
+/* =====================================================
+   2. THỎ DINH DƯỠNG
+===================================================== */
+
+.infant-nutrition .meal-mascot-2 {
+    grid-area: mascot;
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.infant-nutrition .meal-mascot-2-image {
+    display: block;
+    width: 100%;
+    max-width: 146px;
+    height: auto;
+    object-fit: contain;
+    transform: translateY(40px);
+}
+
+/* =====================================================
+   3. GIỚI THIỆU DINH DƯỠNG
+===================================================== */
+
+.infant-nutrition .gii-thiu-dinh-dng {
+    grid-area: intro;
+    width: 100%;
+    min-width: 0;
+    min-height: 268px;
+    box-sizing: border-box;
+
+    padding: 16px 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(160deg,
+            #fff8fc 0%,
+            #fff0f8 100%);
+
+    border: 1px solid #f4d4e8;
+    border-radius: 28px;
+
+    box-shadow: 0 4px 12px rgba(115, 3, 100, 0.07);
+    transform: translateY(45px);
+}
+
+.infant-nutrition .li-gii-thiu {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    text-align: center;
+}
+
+.infant-nutrition .generated {
+    display: block;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.infant-nutrition .ti-u-gi-i-thi-u {
+    margin: 0;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 23px;
+
+    color: #730364;
+    text-align: center;
+}
+
+.infant-nutrition .m-t-giai-o-n-b-s-a {
+    margin: 0;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+
+    color: #730364;
+    text-align: center;
+}
+
+/* =====================================================
+   4. KHUYẾN NGHỊ DINH DƯỠNG
+===================================================== */
+
+.infant-nutrition .khuyn-ngh-dinh-dng {
+    grid-area: recommend;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 14px 16px;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    background: #f7f0fe;
+    border: 1px solid #e9ddf3;
+    border-radius: 22px;
+
+    box-shadow: 0 3px 10px rgba(115, 3, 100, 0.05);
+    transform: translateY(40px);
+}
+
+.infant-nutrition .biu-tng-tri-tim-chm {
+    display: block;
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}
+
+.infant-nutrition .khuyn-ngh-dinh-dng>.div {
+    flex: 1;
+    min-width: 0;
+    transform: translate(-30px, -20px);
+}
+
+.infant-nutrition .m-c-khuy-n-ngh {
+    margin: 0 0 4px;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 22px;
+
+    color: #730364;
+}
+
+.infant-nutrition .khuyn-ngh-dinh-dng .p {
+    margin: 0;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+
+    color: #730364;
+}
+
+/* =====================================================
+   5. HƯỚNG DẪN CHĂM SÓC
+===================================================== */
+
+.infant-nutrition .hng-dn-chm-sc {
+    grid-area: care;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 16px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    background: #ffffff;
+    border: 1px solid #f0d7f3;
+    border-radius: 22px;
+
+    box-shadow: 0 3px 12px rgba(115, 3, 100, 0.06);
+    transform: translateY(35px);
+}
+
+.infant-nutrition .div-2 {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.infant-nutrition .biu-tng-b-theo-nhu,
+.infant-nutrition .biu-tng-theo-di-c-b {
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.infant-nutrition .biu-tng-b-theo-nhu .vector-wrapper {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #FCE9F3;
+    border-radius: 16px;
+    flex-shrink: 0;
+    transform: translate(-12px, -15px);
+}
+
+.infant-nutrition .biu-tng-theo-di-c-b .vector-wrapper {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #FFC8CC;
+    border-radius: 16px;
+    flex-shrink: 0;
+    transform: translate(-12px, -75px);
+}
+
+.infant-nutrition .img,
+.infant-nutrition .vector-2 {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.infant-nutrition .div-2>.div {
+    flex: 1;
+    min-width: 0;
+}
+
+.infant-nutrition .ti-u-2 {
+    margin: 0 0 5px;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    transform: translate(-22px, -5px);
+}
+
+.infant-nutrition .ti-u-3 {
+    margin: 0 0 5px;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    transform: translate(-22px, -65px);
+}
+
+.infant-nutrition .ti-u-2 {
+    color: #730364;
+}
+
+.infant-nutrition .ti-u-3 {
+    color: #d84b72;
+}
+
+.infant-nutrition .hng-dn-chm-sc .p {
+    margin: 0;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 20px;
+
+    color: #730364;
+    transform: translate(-22px, -10px);
+}
+
+.infant-nutrition .m-t-2 {
+    margin: 0;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 20px;
+    transform: translate(-22px, -70px);
+}
+
+.infant-nutrition .m-t-2 {
+    color: #bd526e;
+}
+
+.infant-nutrition .ng-phn-cch {
+    width: 100%;
+    height: 1px;
+    flex-shrink: 0;
+
+    background: #f2e5ef;
+    margin: 40px 0;
+}
+
+/* =====================================================
+   6. CỘT MỐC ĂN DẶM
+===================================================== */
+
+.infant-nutrition .ct-mc-n-dm {
+    grid-area: milestone;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 16px 18px;
+
+    background: #ffd9ef;
+    border: 1px solid #f7c5e2;
+    border-radius: 22px;
+    transform: translateY(30px);
+}
+
+.infant-nutrition .ni-dung-ct-mc {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.infant-nutrition .ti-u {
+    margin: 0;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 23px;
+
+    color: #730364;
+}
+
+.infant-nutrition .m-t {
+    margin: 0;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+
+    color: #730364;
+}
+
+.infant-nutrition .span {
+    font-weight: 700;
+    color: #730364;
+}
+
+/* =====================================================
+   7. ACCESSIBILITY
+===================================================== */
+
+.infant-nutrition .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* =====================================================
+   8. RESPONSIVE - MÀN HÌNH NHỎ
+===================================================== */
+
+@media (max-width: 360px) {
+    .infant-nutrition {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "header"
+            "mascot"
+            "intro"
+            "recommend"
+            "care"
+            "milestone";
+
+        row-gap: 14px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .infant-nutrition .meal-mascot-2-image {
+        max-width: 130px;
+    }
+
+    .infant-nutrition .gii-thiu-dinh-dng {
+        min-height: auto;
+        padding: 18px 16px;
+    }
+}
+
+.biu-tng-tri-tim-chm {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background-color: #730364;
+    border-radius: 16px;
+}
+
+.biu-tng-tri-tim-chm svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+    transform: translate(13px, 15px);
+}
+
+.generated {
+    transform-origin: center bottom;
+    animation: bottle-rock 1s ease-in-out infinite;
+}
+
+@keyframes bottle-rock {
+
+    0%,
+    100% {
+        transform: rotate(-8deg);
+    }
+
+    50% {
+        transform: rotate(8deg);
+    }
+}
+
+/* =========================================
+   HOME NOTIFICATION POPUP
+========================================= */
+
+.HOME .li-cho-v-h-s-b {
+    position: relative;
+}
+
+.HOME .thng-bo {
+    cursor: pointer;
+}
+
+/* Khung popup */
+.HOME .home-notification-popup {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    z-index: 9999;
+
+    width: min(340px, calc(100vw - 32px));
+    max-height: 420px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #FFFBFF;
+    border: 1px solid #F0D8EA;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 28px rgba(80, 20, 75, 0.16);
+
+    overflow: hidden;
+
+    animation: notification-appear 0.18s ease-out;
+}
+
+.HOME .home-notification-popup[hidden] {
+    display: none !important;
+}
+
+@keyframes notification-appear {
+    from {
+        opacity: 0;
+        transform: translateY(-7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Header */
+.notification-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 16px;
+
+    border-bottom: 1px solid #F3E4EF;
+}
+
+.notification-heading {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #730364;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.notification-count {
+    padding: 3px 8px;
+
+    border-radius: 20px;
+    background: #FCE7F3;
+
+    color: #A00075;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.notification-close {
+    width: 28px;
+    height: 28px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: transparent;
+    color: #730364;
+
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* Danh sách */
+.notification-list {
+    flex: 1;
+    min-height: 100px;
+    max-height: 310px;
+
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+/* Trạng thái chưa có thông báo */
+.notification-empty {
+    padding: 30px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.notification-empty-icon {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #F8EAF5;
+}
+
+.notification-empty-title {
+    margin: 12px 0 5px;
+
+    color: #730364;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.notification-empty-description {
+    margin: 0;
+
+    color: #730364;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* Footer */
+.notification-footer {
+    padding: 11px 14px;
+
+    border-top: 1px solid #F3E4EF;
+    text-align: center;
+}
+
+.notification-footer button {
+    border: none;
+    background: transparent;
+
+    color: #730364;
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.notification-footer button:disabled {
+    opacity: 0.4;
+    cursor: default;
 }

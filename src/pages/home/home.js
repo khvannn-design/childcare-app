@@ -9,19 +9,27 @@ const API_BASE_URL = "http://127.0.0.1:8000";
 // API
 // =====================================================
 
-async function apiRequest(endpoint) {
+
+async function apiRequest(endpoint, options = {}) {
     const token = localStorage.getItem("access_token");
 
     if (!token) {
         throw new Error("Không tìm thấy access_token.");
     }
 
+    const method = options.method || "GET";
+
+    const headers = {
+        Authorization: `Bearer ${token}`,
+        Accept: "application/json",
+        ...(options.body ? { "Content-Type": "application/json" } : {}),
+        ...options.headers
+    };
+
     const response = await fetch(`${API_BASE_URL}${endpoint}`, {
-        method: "GET",
-        headers: {
-            Authorization: `Bearer ${token}`,
-            Accept: "application/json"
-        },
+        method,
+        headers,
+        ...(options.body ? { body: JSON.stringify(options.body) } : {}),
         cache: "no-store"
     });
 
@@ -31,6 +39,7 @@ async function apiRequest(endpoint) {
     try {
         result = text ? JSON.parse(text) : null;
     } catch {
+        if (response.ok) return null;
         throw new Error(`API ${endpoint} trả về dữ liệu không hợp lệ.`);
     }
 
@@ -44,6 +53,7 @@ async function apiRequest(endpoint) {
 
     return result;
 }
+
 
 // =====================================================
 // HÀM HỖ TRỢ
@@ -111,6 +121,37 @@ function setText(selector, value, root = document) {
 }
 
 // =====================================================
+// XÁC ĐỊNH ĐỘ TUỔI BÉ
+// =====================================================
+
+let homeChildAgeMonths = null;
+
+function calculateAgeInMonths(dateOfBirth) {
+    const dob = parseDate(dateOfBirth);
+
+    if (!dob) return null;
+
+    const today = new Date();
+
+    if (dob > today) return null;
+
+    let months =
+        (today.getFullYear() - dob.getFullYear()) * 12 +
+        (today.getMonth() - dob.getMonth());
+
+    if (today.getDate() < dob.getDate()) {
+        months--;
+    }
+
+    return Math.max(0, months);
+}
+
+function isBabyUnderSixMonths() {
+    return homeChildAgeMonths !== null &&
+        homeChildAgeMonths < 6;
+}
+
+// =====================================================
 // 1. LỊCH TIÊM
 // =====================================================
 
@@ -119,9 +160,52 @@ let homeUpcomingVaccineSchedule = null;
 async function loadHomeVaccines() {
     try {
         const response = await apiRequest("/vaccines/schedule");
+
         renderUpcomingVaccine(response);
+
+        // Lấy ngày sinh để xác định tuổi bé
+        homeChildAgeMonths = calculateAgeInMonths(
+            response?.child?.date_of_birth
+        );
+
+        console.log(
+            "[HOME] Tuổi bé (tháng):",
+            homeChildAgeMonths
+        );
+
+        renderNutritionByAge();
+
+        console.log(
+            "[HOME] onboarding_completed:",
+            response?.onboarding_completed
+        );
+
+        if (
+            response?.onboarding_completed === false &&
+            !document.querySelector("#vaccine-onboarding-overlay")
+        ) {
+            const { createVaccineOnboardingPopup } = await import(
+                "../vaccination/vaccine-board/vaccine-board.js"
+            );
+
+            createVaccineOnboardingPopup(
+                document.querySelector("#app"),
+                response.child || null,
+                async () => {
+                    await loadHomeVaccines();
+
+                    if (!isBabyUnderSixMonths()) {
+                        await loadHomeMeals();
+                    }
+                }
+            );
+        }
+
     } catch (error) {
-        console.error("[HOME] Lỗi tải lịch tiêm:", error);
+        console.error(
+            "[HOME] Lỗi tải lịch tiêm hoặc xác định tuổi:",
+            error
+        );
     }
 }
 
@@ -694,6 +778,185 @@ function renderGrowthChart(measurements, figure) {
 }
 
 // =====================================================
+// DINH DƯỠNG THEO ĐỘ TUỔI
+// =====================================================
+
+function renderNutritionByAge() {
+    const notebook = document.querySelector(".notebook-paper");
+
+    if (!notebook) return;
+
+    let infantContent = notebook.querySelector(
+        ".infant-feeding-content"
+    );
+
+    if (!infantContent) {
+        infantContent = document.createElement("div");
+
+        infantContent.className = "infant-feeding-content";
+
+        infantContent.innerHTML = `
+            <div class="infant-nutrition">
+
+                <!-- TIÊU ĐỀ -->
+                <div class="meal-header">
+                    <span class="vector-wrapper" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20px" height="20px"
+                            fill="#FFFFFF">
+                            <path
+                                d="M6.25,18V9.9Q5.27,9.65 4.64,8.85T4,7V2H5.5V7H6.25V2h1.5V7H8.5V2H10V7q0,1.06-0.64,1.85T7.75,9.9V18H6.25Zm8.25,0V11H12V6q0-1.66 1.17-2.83T16,2V18H14.5Z" />
+                        </svg>
+                    </span>
+
+                    <h1 class="text-wrapper-26" id="menu-title">
+                        Thực đơn hôm nay
+                    </h1>
+                </div>
+
+                <!-- THỎ DINH DƯỠNG -->
+                <div class="meal-mascot-2">
+                    <img
+                        src="/src/assets/images/thỏ dinh dưỡng.png"
+                        alt="Thỏ dinh dưỡng"
+                        class="meal-mascot-2-image"
+                    >
+                </div>
+
+                <!-- GIỚI THIỆU DINH DƯỠNG -->
+                <section
+                    class="gii-thiu-dinh-dng"
+                    aria-labelledby="introduction-title"
+                >
+                    <article class="li-gii-thiu">
+
+                        <img
+                            class="generated"
+                            src="/src/assets/images/bình sữa.png"
+                            alt="Bình sữa minh họa nguồn dinh dưỡng cho bé"
+                        >
+
+                        <h2 class="ti-u-gi-i-thi-u" id="introduction-title">
+                            Sữa mẹ là nguồn dinh dưỡng chính
+                        </h2>
+
+                        <p class="m-t-giai-o-n-b-s-a">
+                            Giai đoạn bú sữa hoàn toàn, chưa cần thực đơn ăn dặm
+                        </p>
+
+                    </article>
+                </section>
+
+                <!-- KHUYẾN NGHỊ DINH DƯỠNG -->
+                <section
+                    class="khuyn-ngh-dinh-dng"
+                    aria-labelledby="recommendation-title"
+                >
+                    <div class="biu-tng-tri-tim-chm" aria-hidden="true">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 24 24"
+                            width="24"
+                            height="24"
+                            fill="#FFFFFF"
+                        >
+                            <path d="M12,21l-1.45-1.3q-2.53-2.27-4.18-3.92q-1.65-1.65-2.63-2.96Q2.78,11.5 2.39,10.4T2,8.15Q2,5.8 3.58,4.22T7.5,2.65q1.3,0 2.48,0.55T12,4.75q0.85-1 2.03-1.55T16.5,2.65q2.35,0 3.93,1.57T22,8.15q0,1.15-0.39,2.25t-1.36,2.41q-0.97,1.31-2.63,2.96q-1.65,1.65-4.17,3.92L12,21Zm0-2.7q2.4-2.15 3.95-3.69t2.45-2.67t1.25-2.03Q20,9.02 20,8.15q0-1.5-1-2.5t-2.5-1q-1.17,0-2.17,0.66q-1,0.66-1.38,1.69h-1.9Q10.68,5.97 9.68,5.31T7.5,4.65q-1.5,0-2.5,1T4,8.15Q4,9.02 4.35,9.91T5.6,11.94t2.45,2.67T12,18.3Zm0-6.83Z"/>
+                        </svg>
+                    </div>
+
+                    <div class="div">
+                        <h2 class="m-c-khuy-n-ngh" id="recommendation-title">
+                            0–6 tháng
+                        </h2>
+
+                        <p class="p">
+                            Khuyến nghị nuôi con bằng sữa mẹ hoàn toàn trong 6 tháng đầu
+                        </p>
+                    </div>
+                </section>
+
+                <!-- HƯỚNG DẪN CHĂM SÓC -->
+                <section
+                    class="hng-dn-chm-sc"
+                    aria-labelledby="care-guidance-title"
+                >
+                    <h2 class="sr-only" id="care-guidance-title">
+                        Hướng dẫn chăm sóc
+                    </h2>
+
+                    <!-- BÚ THEO NHU CẦU -->
+                    <article class="div-2">
+
+                        <div class="biu-tng-b-theo-nhu" aria-hidden="true">
+                            <div class="vector-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#730364"><path d="M8,7Q7.58,7 7.29,6.71Q7,6.43 7,6T7.29,5.29T8,5h3V3q0-0.43 0.29-0.71T12,2t0.71,0.29T13,3V5h3q0.43,0 0.71,0.29T17,6T16.71,6.71T16,7H8ZM9,22q-0.82,0-1.41-0.59T7,20V11Q7,9.75 7.88,8.88T10,8h4q1.25,0 2.13,0.88T17,11v9q0,0.82-0.59,1.41T15,22H9Zm0-2h6V11q0-0.43-0.29-0.71T14,10H10q-0.42,0-0.71,0.29T9,11v1h2q0.43,0 0.71,0.29T12,13t-0.29,0.71T11,14H9v2h2q0.43,0 0.71,0.29T12,17t-0.29,0.71T11,18H9v2Zm0,0V11q0-0.43 0-0.71T9,10t0,0.29T9,11v1v2v2v2v2Z"/></svg>
+                            </div>
+                        </div>
+
+                        <div class="div">
+                            <h3 class="ti-u-2">
+                                Bú theo nhu cầu
+                            </h3>
+
+                            <p class="p">
+                                Cho bé bú khi có dấu hiệu đói, cả ngày và đêm. Đồng thời, kiểm soát thời gian và tình trạng bú của bé.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <div class="ng-phn-cch" aria-hidden="true"></div>
+
+                    <!-- LƯU Ý -->
+                    <article class="div-2">
+
+                        <div class="biu-tng-theo-di-c-b" aria-hidden="true">
+                            <div class="vector-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#9A0000"><path d="M1,21L12,2L23,21H1Zm3.45-2h15.1L12,6L4.45,19Zm8.26-1.29Q13,17.43 13,17t-0.29-0.71T12,16t-0.71,0.29T11,17t0.29,0.71T12,18t0.71-0.29ZM11,15h2V10H11v5Zm1-2.5Z"/></svg>
+                            </div>
+                        </div>
+
+                        <div class="div">
+                            <h3 class="ti-u-3">
+                                Lưu ý
+                            </h3>
+
+                            <p class="m-t-2">
+                                Không tự ý cho bé ăn dặm, uống nước lọc hoặc các loại nước khác
+                                trước 6 tháng tuổi, trừ trường hợp có chỉ định chuyên môn
+                            </p>
+                        </div>
+
+                    </article>
+                </section>
+
+            </div>
+        `;
+
+        notebook.appendChild(infantContent);
+    }
+
+    const mascot = notebook.querySelector(".meal-mascot");
+    const mealContent = notebook.querySelector(".meal-content");
+
+    if (isBabyUnderSixMonths()) {
+        infantContent.style.display = "flex";
+
+        if (mascot) mascot.style.display = "none";
+        if (mealContent) mealContent.style.display = "none";
+
+        console.log("[HOME] Hiển thị chế độ dinh dưỡng dưới 6 tháng.");
+
+    } else {
+        infantContent.style.display = "none";
+
+        if (mascot) mascot.style.display = "";
+        if (mealContent) mealContent.style.display = "";
+
+        console.log("[HOME] Hiển thị thực đơn ăn dặm từ 6 tháng.");
+    }
+}
+
+// =====================================================
 // 5. THỰC ĐƠN TUẦN
 // =====================================================
 
@@ -1061,32 +1324,479 @@ function setupHomeNavigation() {
 }
 
 // =====================================================
-// 7. RENDER HOME
+// 7. THÔNG BÁO HOME
 // =====================================================
+
+let homeNotifications = [];
+let homeNotificationLoading = false;
+
+// Lấy danh sách thông báo từ Backend
+async function loadHomeNotifications() {
+    if (homeNotificationLoading) return;
+
+    homeNotificationLoading = true;
+
+    const list = document.querySelector("#notification-list");
+
+    try {
+        const response = await apiRequest("/notifications?limit=50");
+
+        homeNotifications = Array.isArray(response?.notifications)
+            ? response.notifications
+            : [];
+
+        renderHomeNotifications(response);
+
+    } catch (error) {
+        console.error("[HOME] Lỗi tải thông báo:", error);
+
+        if (list) {
+            list.replaceChildren();
+
+            const message = document.createElement("p");
+            message.textContent = "Không thể tải thông báo. Ba mẹ vui lòng thử lại.";
+            message.style.textAlign = "center";
+            message.style.padding = "16px";
+
+            list.appendChild(message);
+        }
+    } finally {
+        homeNotificationLoading = false;
+    }
+}
+
+// Hiển thị số thông báo chưa đọc
+function renderNotificationCount(count) {
+    const badge = document.querySelector("#notification-count");
+
+    if (!badge) return;
+
+    const unreadCount = Math.max(0, Number(count) || 0);
+
+    badge.textContent = unreadCount > 99
+        ? "99+"
+        : String(unreadCount);
+
+    badge.hidden = unreadCount === 0;
+    badge.style.display = unreadCount > 0 ? "" : "none";
+}
+
+// Định dạng thời gian thông báo
+function formatNotificationDate(value) {
+    if (!value) return "";
+
+    let dateString = value;
+
+    // SQLite có thể trả datetime UTC nhưng không kèm ký hiệu Z
+    if (
+        typeof dateString === "string" &&
+        !dateString.endsWith("Z") &&
+        !/[+-]\d{2}:\d{2}$/.test(dateString)
+    ) {
+        dateString += "Z";
+    }
+
+    const date = new Date(dateString);
+
+    if (Number.isNaN(date.getTime())) return "";
+
+    return new Intl.DateTimeFormat("vi-VN", {
+        timeZone: "Asia/Ho_Chi_Minh",
+        hour: "2-digit",
+        minute: "2-digit",
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric"
+    }).format(date);
+}
+
+// Nội dung theo loại thông báo
+function getNotificationTypeInfo(type) {
+    switch (type) {
+        case "vaccine":
+            return {
+                label: "TIÊM CHỦNG",
+                color: "#730364"
+            };
+
+        case "growth":
+            return {
+                label: "TĂNG TRƯỞNG",
+                color: "#730364"
+            };
+
+        case "meal":
+            return {
+                label: "DINH DƯỠNG",
+                color: "#730364"
+            };
+
+        default:
+            return {
+                label: "THÔNG BÁO",
+                color: "#730364"
+            };
+    }
+}
+
+// Chuyển đến module tương ứng
+async function openNotificationTarget(notification) {
+    const target = String(notification?.target || "").toLowerCase();
+
+    try {
+        if (
+            target === "vaccination" ||
+            target.includes("vaccine")
+        ) {
+            const { renderVaccineBoard } = await import(
+                "../vaccination/vaccine-board/vaccine-board.js"
+            );
+
+            renderVaccineBoard();
+            return;
+        }
+
+        if (
+            target === "growth" ||
+            target.includes("growth")
+        ) {
+            const { renderGrowth } = await import(
+                "../growth/growth-board/growth.js"
+            );
+
+            renderGrowth();
+            return;
+        }
+
+        if (
+            target === "nutrition" ||
+            target.includes("meal")
+        ) {
+            const { renderGrowth } = await import(
+                "../growth/growth-board/growth.js"
+            );
+
+            renderGrowth();
+            return;
+        }
+
+        console.warn(
+            "[HOME] Chưa xác định được trang đích:",
+            notification?.target
+        );
+
+    } catch (error) {
+        console.error(
+            "[HOME] Không thể mở trang từ thông báo:",
+            error
+        );
+    }
+}
+
+// Đánh dấu một thông báo đã đọc
+async function markHomeNotificationRead(notification) {
+    if (!notification || notification.is_read) return true;
+
+    try {
+        await apiRequest(
+            `/notifications/${notification.notification_id}/read`,
+            { method: "PATCH" }
+        );
+
+        notification.is_read = true;
+
+        return true;
+
+    } catch (error) {
+        console.error(
+            "[HOME] Không thể đánh dấu thông báo đã đọc:",
+            error
+        );
+
+        return false;
+    }
+}
+
+// Đánh dấu tất cả thông báo đã đọc
+async function markAllHomeNotificationsRead() {
+    const button = document.querySelector("#notification-read-all");
+
+    if (button) button.disabled = true;
+
+    try {
+        await apiRequest(
+            "/notifications/read-all",
+            { method: "PATCH" }
+        );
+
+        await loadHomeNotifications();
+
+    } catch (error) {
+        console.error(
+            "[HOME] Không thể đánh dấu tất cả đã đọc:",
+            error
+        );
+
+        alert("Không thể cập nhật trạng thái thông báo. Vui lòng thử lại.");
+
+    } finally {
+        if (button) button.disabled = false;
+    }
+}
+
+// Hiển thị danh sách thông báo
+function renderHomeNotifications(response) {
+    const list = document.querySelector("#notification-list");
+
+    if (!list) {
+        console.warn("[HOME] Không tìm thấy #notification-list");
+        return;
+    }
+
+    renderNotificationCount(response?.unread_count);
+
+    list.replaceChildren();
+
+    if (!homeNotifications.length) {
+        const empty = document.createElement("div");
+
+        empty.className = "notification-empty";
+        empty.textContent = "Ba mẹ chưa có thông báo nào.";
+
+        empty.style.textAlign = "center";
+        empty.style.padding = "24px 12px";
+        empty.style.color = "#730364";
+
+        list.appendChild(empty);
+        return;
+    }
+
+    homeNotifications.forEach(notification => {
+        const info = getNotificationTypeInfo(
+            notification.notification_type
+        );
+
+        const item = document.createElement("button");
+
+        item.type = "button";
+        item.className = "home-notification-item";
+
+        item.style.width = "100%";
+        item.style.display = "flex";
+        item.style.alignItems = "flex-start";
+        item.style.gap = "12px";
+        item.style.padding = "13px";
+        item.style.border = "none";
+        item.style.borderBottom = "1px solid #F2E5EF";
+        item.style.background = notification.is_read
+            ? "#FFFFFF"
+            : "#FFF5FB";
+        item.style.textAlign = "left";
+        item.style.cursor = "pointer";
+        item.style.font = "inherit";
+
+        const icon = document.createElement("span");
+
+        icon.textContent = info.icon;
+        icon.style.fontSize = "23px";
+        icon.style.flexShrink = "0";
+
+        const content = document.createElement("div");
+
+        content.style.flex = "1";
+        content.style.minWidth = "0";
+
+        const heading = document.createElement("div");
+
+        heading.style.display = "flex";
+        heading.style.alignItems = "center";
+        heading.style.justifyContent = "space-between";
+        heading.style.gap = "8px";
+
+        const title = document.createElement("strong");
+
+        title.textContent = notification.title || "Thông báo";
+        title.style.color = "#730364";
+        title.style.fontSize = "13px";
+
+        heading.appendChild(title);
+
+        if (!notification.is_read) {
+            const unreadDot = document.createElement("span");
+
+            unreadDot.style.width = "8px";
+            unreadDot.style.height = "8px";
+            unreadDot.style.borderRadius = "50%";
+            unreadDot.style.background = "#E83E9B";
+            unreadDot.style.flexShrink = "0";
+
+            heading.appendChild(unreadDot);
+        }
+
+        const type = document.createElement("div");
+
+        type.textContent = info.label;
+        type.style.color = info.color;
+        type.style.fontSize = "10px";
+        type.style.fontWeight = "700";
+        type.style.marginTop = "5px";
+
+        const message = document.createElement("p");
+
+        message.textContent = notification.message || "";
+        message.style.color = "#730364";
+        message.style.fontSize = "12px";
+        message.style.lineHeight = "1.5";
+        message.style.margin = "5px 0";
+
+        const time = document.createElement("small");
+
+        time.textContent = formatNotificationDate(
+            notification.created_at
+        );
+
+        time.style.color = "#730364";
+        time.style.fontSize = "10px";
+
+        content.appendChild(heading);
+        content.appendChild(type);
+        content.appendChild(message);
+        content.appendChild(time);
+
+        item.appendChild(icon);
+        item.appendChild(content);
+
+        item.addEventListener("click", async () => {
+            const marked = await markHomeNotificationRead(notification);
+
+            if (!marked) return;
+
+            renderHomeNotifications({
+                unread_count: homeNotifications.filter(
+                    item => !item.is_read
+                ).length,
+                notifications: homeNotifications
+            });
+
+            await openNotificationTarget(notification);
+        });
+
+        list.appendChild(item);
+    });
+
+}
+
+// Gắn sự kiện popup thông báo
+function setupHomeNotifications() {
+    const notificationButton = document.querySelector(".thng-bo");
+    const popup = document.querySelector("#home-notification-popup");
+    const closeButton = document.querySelector("#notification-close");
+    const readAllButton = document.querySelector("#notification-read-all");
+
+    if (!notificationButton || !popup || !closeButton) {
+        console.warn("[HOME] Thiếu thành phần popup thông báo.");
+        return;
+    }
+
+    if (notificationButton.dataset.notificationBound === "true") {
+        return;
+    }
+
+    notificationButton.dataset.notificationBound = "true";
+
+    function openPopup() {
+        popup.hidden = false;
+
+        notificationButton.setAttribute("aria-expanded", "true");
+
+        loadHomeNotifications();
+    }
+
+    function closePopup() {
+        popup.hidden = true;
+
+        notificationButton.setAttribute("aria-expanded", "false");
+    }
+
+    notificationButton.setAttribute("aria-expanded", "false");
+
+    notificationButton.addEventListener("click", event => {
+        event.stopPropagation();
+
+        if (popup.hidden) {
+            openPopup();
+        } else {
+            closePopup();
+        }
+    });
+
+    closeButton.addEventListener("click", event => {
+        event.stopPropagation();
+        closePopup();
+    });
+
+    if (readAllButton) {
+        readAllButton.addEventListener("click", event => {
+            event.stopPropagation();
+            markAllHomeNotificationsRead();
+        });
+    }
+
+    popup.addEventListener("click", event => {
+        event.stopPropagation();
+    });
+
+    document.addEventListener("click", event => {
+        if (
+            !popup.hidden &&
+            !popup.contains(event.target) &&
+            !notificationButton.contains(event.target)
+        ) {
+            closePopup();
+        }
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && !popup.hidden) {
+            closePopup();
+        }
+    });
+
+    // Tải số thông báo chưa đọc ngay khi vào Home
+    loadHomeNotifications();
+}
+
 
 export function renderHome() {
     const app = document.querySelector("#app");
 
     if (!app) {
-        console.error("[HOME] Không tìm thấy #app.");
+        console.error("Không tìm thấy #app");
         return;
     }
 
     app.innerHTML = homeHTML;
 
     selectedMealDate = new Date();
+    homeChildAgeMonths = null;
 
     setupHomeNavigation();
     setupMealNavigation();
     setupHomeVaccinePopup();
     setupHomeGrowthPopup();
+    setupHomeNotifications();
 
     window.location.hash = "#home";
 
-    loadHomeVaccines();
+    // Hiện trang ngay, tải dữ liệu song song
     loadHomeGrowth();
-    loadHomeMeals();
+    loadHomeVaccines().then(() => {
+        if (!isBabyUnderSixMonths()) {
+            loadHomeMeals();
+        }
+    });
 }
+
 
 // =====================================================
 // 8. HIỆU ỨNG CHUYỂN THỰC ĐƠN

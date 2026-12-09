@@ -3810,3 +3810,543 @@
     opacity: 0.5;
     cursor: not-allowed;
 }
+
+/* =====================================================
+   GROWTH - DINH DƯỠNG CHO BÉ DƯỚI 6 THÁNG
+===================================================== */
+
+.PAGE-TNG-TRNG .infant-feeding-content {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 !important;
+    margin: -40px 0 0 !important;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng {
+    width: min(430px, 100%);
+    margin: 0 auto;
+    padding: 0 !important;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+
+    font-family: "Montserrat", Helvetica, sans-serif;
+    transform: none;
+}
+
+/* TIÊU ĐỀ VÀ ĐỘ TUỔI */
+
+.PAGE-TNG-TRNG .s-dinh-dng .tiu-v-tui {
+    display: flex;
+    width: calc(100% - 40px);
+    height: 34px;
+    max-height: 34px;
+    flex: 0 0 34px;
+
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+
+    margin: 39px 20px 0;
+    padding: 0 2px;
+    box-sizing: border-box;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .ti-u {
+    position: relative;
+    width: fit-content;
+    margin: -1px 0 0;
+
+    color: #730364;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.65px;
+    line-height: 34px;
+    white-space: nowrap;
+    transform: translateX(-25px);
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .nhn-tui {
+    position: relative;
+    width: 86px;
+    height: 30px;
+    flex: 0 0 86px;
+
+    border-radius: 15px;
+    background-color: #fbe3f1;
+    transform: translateX(20px);
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .s-p-n {
+    position: absolute;
+    top: 4px;
+    left: 9px;
+
+    color: #800064;
+    font-family: "Montserrat-SemiBold", Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18px;
+    white-space: nowrap;
+    transform: translate(5px, 3px);
+}
+
+/* GIỚI THIỆU DINH DƯỠNG */
+
+.PAGE-TNG-TRNG .s-dinh-dng .gii-thiu-dinh-dng {
+    display: flex;
+    width: 100%;
+    height: 146px;
+    max-height: 146px;
+    flex: 0 0 146px;
+
+    position: relative;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 16px;
+    box-sizing: border-box;
+
+    overflow: hidden;
+    border: 1px solid #f1cbdd;
+    border-radius: 28px;
+
+    background: linear-gradient(100deg,
+            rgba(255, 221, 238, 1) 0%,
+            rgba(255, 242, 248, 1) 100%);
+
+    box-shadow: 0 3px 12px #7303640d;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .minh-ha-bnh-sa {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    flex: 0 0 100px;
+    object-fit: contain;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .li-gii-thiu {
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+
+    position: relative;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .ti-u-gi-i-thi-u {
+    position: relative;
+    align-self: stretch;
+    margin: -1px 0 0;
+
+    color: #730364;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 26px;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .m-t-giai-o-n-b-s-a {
+    position: relative;
+    align-self: stretch;
+    margin: 0;
+
+    color: #730364;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+/* HƯỚNG DẪN CHĂM SÓC */
+
+.PAGE-TNG-TRNG .s-dinh-dng .hng-dn-chm-sc {
+    display: flex;
+    width: calc(100% - 40px);
+    height: 181px;
+    max-height: 181px;
+    flex: 0 0 181px;
+
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+
+    position: relative;
+    margin: 0 20px;
+    padding: 12px 16px;
+    box-sizing: border-box;
+
+    overflow: hidden;
+    border: 1px solid #f0ddf0;
+    border-radius: 22px;
+
+    background-color: #ffffff;
+    box-shadow: 0 3px 10px #7303640b;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .div {
+    display: flex;
+    width: 100%;
+    flex: 0 0 auto;
+
+    align-items: center;
+    gap: 12px;
+
+    position: relative;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .biu-tng-b-theo-nhu,
+.PAGE-TNG-TRNG .s-dinh-dng .biu-tng-theo-di-c-b,
+.PAGE-TNG-TRNG .s-dinh-dng .biu-tng-lu,
+.PAGE-TNG-TRNG .s-dinh-dng .biu-tng-cy-non {
+    display: flex;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .biu-tng-b-theo-nhu {
+    background-color: #fce9f3;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .biu-tng-theo-di-c-b {
+    background-color: #f2e9fc;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .vector-wrapper {
+    width: 24px;
+    height: 24px;
+    position: relative;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .vector,
+.PAGE-TNG-TRNG .s-dinh-dng .img,
+.PAGE-TNG-TRNG .s-dinh-dng .vector-2,
+.PAGE-TNG-TRNG .s-dinh-dng .vector-3 {
+    position: absolute;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .vector {
+    width: 72.92%;
+    height: 87.5%;
+    top: 12.5%;
+    left: 27.08%;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .img {
+    width: 83.33%;
+    height: 87.5%;
+    top: 12.5%;
+    left: 16.67%;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .div-2,
+.PAGE-TNG-TRNG .s-dinh-dng .ni-dung-lu {
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+
+    flex-direction: column;
+    align-items: flex-start;
+
+    position: relative;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .div-2 {
+    gap: 3px;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .text-wrapper {
+    position: relative;
+    align-self: stretch;
+    margin: -1px 0 0;
+
+    color: #730364;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 22px;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .m-t {
+    position: relative;
+    align-self: stretch;
+    margin: 0;
+
+    color: var(--baby-caretextsecondary, #765e75);
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .ng-phn-cch {
+    width: 100%;
+    height: 1px;
+    flex: 0 0 1px;
+
+    position: relative;
+    background-color: #efe4ee;
+}
+
+/* LƯU Ý DINH DƯỠNG */
+
+.PAGE-TNG-TRNG .s-dinh-dng .lu-dinh-dng {
+    display: flex;
+    width: 100%;
+    flex: 0 0 auto;
+
+    align-items: flex-start;
+    gap: 12px;
+
+    position: relative;
+    padding: 12px 16px;
+    box-sizing: border-box;
+
+    overflow: hidden;
+    border-radius: 22px;
+    background-color: #fff7e7;
+
+    box-shadow: 0 3px 10px #7303640b;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .biu-tng-lu {
+    background-color: #fbe9bf;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .vector-2 {
+    width: 90%;
+    height: 85.19%;
+    top: 14.81%;
+    left: 10%;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .ni-dung-lu {
+    gap: 4px;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .ti-u-2,
+.PAGE-TNG-TRNG .s-dinh-dng .ti-u-3 {
+    position: relative;
+    align-self: stretch;
+    margin: -1px 0 0;
+
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 23px;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .ti-u-2 {
+    color: #6b411a;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .p {
+    position: relative;
+    align-self: stretch;
+    margin: 0;
+
+    color: #664e34;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+/* CỘT MỐC ĂN DẶM */
+
+.PAGE-TNG-TRNG .s-dinh-dng .ct-mc-n-dm {
+    display: flex;
+    width: 100%;
+    flex: 0 0 auto;
+
+    align-items: center;
+    gap: 12px;
+
+    position: relative;
+    padding: 12px 16px;
+    box-sizing: border-box;
+
+    overflow: hidden;
+    border-radius: 22px;
+    background-color: #fc6cc03d;
+
+    box-shadow: 0 3px 10px #7303640b;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .biu-tng-cy-non {
+    background-color: #730364;
+    transform: translateY(-12px);
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .vector-3 {
+    width: 86.67%;
+    height: 75%;
+    top: 25%;
+    left: 13.33%;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .ni-dung-ct-mc {
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+
+    position: relative;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .ti-u-3 {
+    color: #730364;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .m-t-2 {
+    position: relative;
+    align-self: stretch;
+    margin: 0;
+
+    color: #730364;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .span {
+    color: #730364;
+    font-family: "Montserrat-Regular", Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.PAGE-TNG-TRNG .s-dinh-dng .text-wrapper-2 {
+    color: #730364;
+    font-family: "Montserrat-Bold", Helvetica, sans-serif;
+    font-weight: 700;
+}
+
+/* ACCESSIBILITY */
+
+.PAGE-TNG-TRNG .s-dinh-dng .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 429px) {
+    .PAGE-TNG-TRNG .s-dinh-dng .gii-thiu-dinh-dng {
+        gap: 10px;
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .PAGE-TNG-TRNG .s-dinh-dng .minh-ha-bnh-sa {
+        width: 88px;
+        height: 88px;
+        flex-basis: 88px;
+    }
+
+    .PAGE-TNG-TRNG .s-dinh-dng .ti-u-gi-i-thi-u {
+        font-size: 17px;
+        line-height: 24px;
+    }
+
+    .PAGE-TNG-TRNG .s-dinh-dng .m-t-giai-o-n-b-s-a {
+        font-size: 13px;
+        line-height: 20px;
+    }
+}
+
+@media (max-width: 360px) {
+    .PAGE-TNG-TRNG .s-dinh-dng .ti-u {
+        font-size: 18px;
+    }
+
+    .PAGE-TNG-TRNG .s-dinh-dng .gii-thiu-dinh-dng {
+        gap: 8px;
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+
+    .PAGE-TNG-TRNG .s-dinh-dng .minh-ha-bnh-sa {
+        width: 76px;
+        height: 76px;
+        flex-basis: 76px;
+    }
+
+    .PAGE-TNG-TRNG .s-dinh-dng .ti-u-gi-i-thi-u {
+        font-size: 15px;
+        line-height: 21px;
+    }
+
+    .PAGE-TNG-TRNG .s-dinh-dng .m-t-giai-o-n-b-s-a {
+        font-size: 12px;
+        line-height: 18px;
+    }
+}
+
+/* Bình sữa lắc nhẹ */
+.PAGE-TNG-TRNG .minh-ha-bnh-sa {
+    transform-origin: center bottom;
+    animation: bottle-rock-growth 1s ease-in-out infinite;
+}
+
+@keyframes bottle-rock-growth {
+
+    0%,
+    100% {
+        transform: rotate(-7deg);
+    }
+
+    50% {
+        transform: rotate(7deg);
+    }
+}
+
+.PAGE-TNG-TRNG .minh-hoa-tre-duoi-6-thang {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.PAGE-TNG-TRNG .minh-hoa-tre-duoi-6-thang img {
+    display: block;
+    width: 100%;
+    max-width: 390px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+.PAGE-TNG-TRNG {
+    visibility: hidden;
+}
+
+.PAGE-TNG-TRNG.is-loaded {
+    visibility: visible;
+}

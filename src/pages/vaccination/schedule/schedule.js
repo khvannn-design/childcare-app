@@ -291,20 +291,6 @@ function createVaccineCard(vaccine) {
                     ${escapeHTML(statusInfo.text)}
                 </span>
             </span>
-
-            <button
-                class="chevron-right"
-                type="button"
-                aria-label="Xem ${escapeHTML(title)}"
-            >
-                <svg xmlns="http://www.w3.org/2000/svg"
-                    viewBox="1 1 18 18"
-                    height="18px"
-                    width="18px"
-                    fill="#730364">
-                    <path d="M10.88,10L6.94,6.06L8,5l5,5L8,15L6.94,13.94L10.88,10Z"/>
-                </svg>
-            </button>
         </article>
     `;
 }

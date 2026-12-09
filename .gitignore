@@ -28,3 +28,17 @@ dist-ssr
 !.env.example
 
 backend/.env
+# Python environment and cache
+backend/venv/
+**/__pycache__/
+*.py[cod]
+
+# Local database
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Environment secrets
+.env
+.env.*
+!.env.example

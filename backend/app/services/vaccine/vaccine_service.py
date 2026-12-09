@@ -12,6 +12,7 @@ from app.models.vaccine import (
     RegimenDoseDependency,
     ImmunizationRecord,
     PatientVaccineSchedule,
+    VaccineOnboarding,
 )
 
 
@@ -417,6 +418,25 @@ def generate_or_recalculate_schedule(
 ):
     today = today or date.today()
 
+    # Mốc chuẩn bị 14 ngày sau khi phụ huynh hoàn tất onboarding.
+    onboarding = (
+        db.query(VaccineOnboarding)
+        .filter(
+            VaccineOnboarding.child_id == child_id,
+        )
+        .first()
+    )
+
+    preparation_until = None
+
+    if onboarding and onboarding.completed_at:
+        preparation_until = (
+            onboarding.completed_at.date()
+            + timedelta(days=14)
+        )
+
+    preparation_applied = False
+
     child = (
         db.query(ChildProfile)
         .filter(ChildProfile.child_id == child_id)
@@ -605,9 +625,12 @@ def generate_or_recalculate_schedule(
             )
         )
 
+
         candidate_date, _, selected_id, calculation = candidates[0]
 
+        # Lấy thông tin lịch tiêm hiện tại
         old_schedule = existing_schedules.get(selected_id)
+
         is_postponed = (
             old_schedule is not None
             and getattr(old_schedule, "is_postponed", False)
@@ -625,7 +648,35 @@ def generate_or_recalculate_schedule(
             )
         )
 
-        # Không phân bổ lại ngày của mũi đang hoãn.
+        # Chỉ áp dụng thời gian chuẩn bị cho mũi đầu tiên
+        # còn cần tiêm sau khi phụ huynh khai báo lịch sử.
+        is_preparation_dose = False
+
+        if (
+            not preparation_applied
+            and preparation_until is not None
+            and candidate_date is not None
+            and calculation["status"] != "completed"
+            and not is_postponed
+            and not same_day_dependency
+        ):
+            candidate_date = max(
+                candidate_date,
+                preparation_until,
+            )
+
+            calculation["scheduled_date"] = candidate_date
+
+            calculation["calculation_note"] = (
+                (calculation["calculation_note"] or "")
+                + " Mũi đầu tiên sau khi khai báo lịch sử "
+                "được bố trí thêm 14 ngày để phụ huynh chuẩn bị."
+            )
+
+            is_preparation_dose = True
+            preparation_applied = True
+
+        # Không phân bổ lại ngày của mũi đang hoãn
         if (
             candidate_date is not None
             and calculation["status"] != "completed"
@@ -640,10 +691,12 @@ def generate_or_recalculate_schedule(
             )
 
             calculation["scheduled_date"] = allocated_date
-            calculation["earliest_date"] = max_date(
-                calculation["earliest_date"],
-                allocated_date,
-            )
+
+            if not is_preparation_dose:
+                calculation["earliest_date"] = max_date(
+                    calculation["earliest_date"],
+                    allocated_date,
+                )
 
             if allocated_date != candidate_date:
                 calculation["calculation_note"] = (
@@ -652,7 +705,7 @@ def generate_or_recalculate_schedule(
                     "giữa các cuộc hẹn tiêm."
                 )
 
-        # Thêm lịch đã phân bổ vào danh sách cuộc hẹn.
+        # Thêm lịch đã phân bổ vào danh sách cuộc hẹn
         add_appointment(
             appointments=appointments,
             dose_id=selected_id,
@@ -662,6 +715,7 @@ def generate_or_recalculate_schedule(
 
         calculated_schedules[selected_id] = calculation
         processed_ids.add(selected_id)
+
 
     # Lưu kết quả
     results = []

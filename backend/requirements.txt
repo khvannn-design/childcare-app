@@ -8,3 +8,5 @@ email-validator
 google-genai
 pandas
 openpyxl
+APScheduler==3.11.0
+tzdata

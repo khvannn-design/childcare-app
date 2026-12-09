@@ -27,3 +27,5 @@ from app.models.vaccine import (
     PatientVaccineSchedule,
     VaccineOnboarding,
 )
+
+from app.models.notification import Notification
